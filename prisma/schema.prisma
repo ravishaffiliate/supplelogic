@@ -1,0 +1,111 @@
+generator client {
+  provider = "prisma-client-js"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider  = "postgresql"
+  url       = env("DATABASE_URL")
+  directUrl = env("DIRECT_URL")
+}
+
+model Post {
+  id                    Int            @id @default(autoincrement())
+  title                 String
+  slug                  String         @unique
+  meta_description      String
+  featured_image_prompt String
+  reading_time          String
+  created_at            DateTime       @default(now())
+  published_at          DateTime?
+  status                String         @default("draft")
+  categories            Category[]
+  images                Image[]
+  internal_links        InternalLink[]
+  keywords              Keyword[]
+  products              Product[]
+  sections              Section[]
+
+  @@map("posts")
+}
+
+model Category {
+  id      Int    @id @default(autoincrement())
+  post_id Int
+  name    String
+  post    Post   @relation(fields: [post_id], references: [id], onDelete: Cascade)
+
+  @@map("categories")
+}
+
+model Product {
+  id          Int     @id @default(autoincrement())
+  post_id     Int
+  name        String
+  price       String?
+  url         String?
+  description String?
+  post        Post    @relation(fields: [post_id], references: [id], onDelete: Cascade)
+
+  @@map("products")
+}
+
+model Section {
+  id           Int     @id @default(autoincrement())
+  post_id      Int
+  heading      String
+  content_html String
+  order_index  Int
+  images       Image[]
+  post         Post    @relation(fields: [post_id], references: [id], onDelete: Cascade)
+
+  @@map("sections")
+}
+
+model Image {
+  id         Int      @id @default(autoincrement())
+  post_id    Int
+  section_id Int?
+  prompt     String
+  alt_text   String
+  post       Post     @relation(fields: [post_id], references: [id], onDelete: Cascade)
+  section    Section? @relation(fields: [section_id], references: [id])
+
+  @@map("images")
+}
+
+model InternalLink {
+  id          Int    @id @default(autoincrement())
+  post_id     Int
+  anchor_text String
+  target_slug String
+  post        Post   @relation(fields: [post_id], references: [id], onDelete: Cascade)
+
+  @@map("internal_links")
+}
+
+model Keyword {
+  id      Int    @id @default(autoincrement())
+  post_id Int
+  keyword String
+  post    Post   @relation(fields: [post_id], references: [id], onDelete: Cascade)
+
+  @@map("keywords")
+}
+
+model AutomationTask {
+  id            Int       @id @default(autoincrement())
+  niche         String
+  category      String
+  products      String
+  target_url    String?
+  tone          String    @default("Professional & Informative")
+  audience      String
+  status        String    @default("PENDING")
+  posts_per_day Int       @default(2)
+  last_run      DateTime?
+  next_run      DateTime?
+  created_at    DateTime  @default(now())
+
+  @@map("automation_tasks")
+}

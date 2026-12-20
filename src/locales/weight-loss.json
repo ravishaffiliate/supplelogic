@@ -1,0 +1,669 @@
+{
+  "weightLoss": {
+    "seo": {
+      "title": "Best Weight Loss Supplements | Natural Fat Burners & Metabolism Support – SuppleLogic",
+      "description": "Explore the best weight loss supplements featuring natural fat burners, appetite control, and metabolism support to help you manage weight safely and effectively worldwide",
+      "keywords": [
+        "weight loss supplements",
+        "best weight loss supplements",
+        "natural weight loss supplements",
+        "fat burner supplements",
+        "appetite suppressant supplements",
+        "metabolism booster supplements",
+        "herbal weight loss support",
+        "weight management supplements"
+      ]
+    },
+    "title": "Best Weight Loss Supplements",
+    "intro": "Finding the best weight loss supplements can be overwhelming, especially with so many options on the market. The truth is, not all products are created equal — and the ones that deliver results are often those backed by science and real customer experiences. Whether you’re looking for the best natural weight loss supplements, the best female weight loss supplements, or the best men’s weight loss supplements, this guide will help you explore the most trusted options available today. On this page, we highlight safe and effective choices, including the popular Mitolyn supplement, to support your weight loss journey.",
+    "trustBadges": {
+      "title": "Certified Quality You Can Trust",
+      "items": [
+        {
+          "image": "https://res.cloudinary.com/ddywjrr08/image/upload/v1758422485/made-in-usa_go4j19.webp",
+          "alt": "Made in USA"
+        },
+        {
+          "image": "https://res.cloudinary.com/ddywjrr08/image/upload/v1758422484/fda-approved_jrawwr.webp",
+          "alt": "FDA-Registered Facility"
+        },
+        {
+          "image": "https://res.cloudinary.com/ddywjrr08/image/upload/v1758422491/natural_dpkfxs.webp",
+          "alt": "100% Natural"
+        }
+      ]
+    },
+    "genderSpecific": {
+      "women": {
+        "title": "Best Weight Loss Supplements for Women",
+        "description": "Women often face unique challenges with hormones, cravings, and metabolism. The best female weight loss supplements are designed to:",
+        "items": [
+          "Balance energy throughout the day.",
+          "Support fat loss without extreme dieting.",
+          "Target stubborn areas like belly and hips."
+        ],
+        "footer": "If you’re looking for weight loss supplements for women that actually work, you’ll find carefully reviewed options on this page, including Mitolyn."
+      },
+      "men": {
+        "title": "Best Weight Loss Supplements for Men",
+        "description": "Men usually aim for fat loss while maintaining muscle and strength. The top weight loss supplements for men and the best men’s weight loss supplements focus on:",
+        "items": [
+          "Boosting metabolism.",
+          "Increasing energy and endurance.",
+          "Supporting lean muscle preservation."
+        ]
+      }
+    },
+    "selectionProcess": {
+      "title": "How We Select the Best Supplements",
+      "items": [
+        "Ingredients – safe, natural, and effective.",
+        "Customer feedback – what real users say.",
+        "Value – fair pricing and refund policies.",
+        "Company trust – official websites, transparency, and support."
+      ]
+    },
+    "benefits": {
+      "title": "Why Consider Weight Loss Supplements?",
+      "items": [
+        "Support metabolism and energy levels.",
+        "Control appetite and reduce cravings.",
+        "Enhance fat-burning for visible results.",
+        "Help both men and women achieve long-term success."
+      ],
+      "footer": "These weight loss supplements for women that actually work and the top weight loss supplements for men are designed to complement diet and exercise, not replace them."
+    },
+    "finalThoughts": {
+      "text": "Choosing the right supplement depends on your lifestyle, body type, and goals. Whether you’re searching for the best female weight loss supplements, the top weight loss supplements for men, or simply the best natural weight loss supplements, this page will guide you toward trusted options. Supplements like Mitolyn offer science-backed benefits and positive reviews, making them worth considering in your journey to better health and confidence."
+    },
+    "common": {
+      "buyNow": "Buy Now",
+      "premiumMemberSuffix": "for Premium Members"
+    },
+    "reviews": {
+      "title": "Real Customer Reviews",
+      "description": "See what real people are saying about our top weight loss supplements",
+      "stats": [
+        {
+          "icon": "Users",
+          "value": "50,000+",
+          "label": "Happy Customers"
+        },
+        {
+          "icon": "Star",
+          "value": "4.8/5",
+          "label": "Average Rating"
+        },
+        {
+          "icon": "TrendingUp",
+          "value": "92%",
+          "label": "Success Rate"
+        },
+        {
+          "icon": "Award",
+          "value": "15,000+",
+          "label": "5-Star Reviews"
+        }
+      ],
+      "items": [
+        {
+          "name": "Sarah Johnson",
+          "location": "Mumbai, India",
+          "rating": 5,
+          "date": "2 weeks ago",
+          "title": "Amazing Results in Just 30 Days!",
+          "content": "I've tried countless weight loss supplements, but MITOLYN is different. Within 30 days, I lost 8 kg and feel more energetic than ever. The natural ingredients make all the difference!",
+          "verified": true,
+          "product": "MITOLYN Basic Package"
+        },
+        {
+          "name": "Rajesh Kumar",
+          "location": "Delhi, India",
+          "rating": 5,
+          "date": "1 month ago",
+          "title": "Life-Changing Experience",
+          "content": "After struggling with weight for years, MITOLYN helped me lose 15 kg in 3 months. My confidence is back, and I feel healthier than I have in decades. Highly recommend!",
+          "verified": true,
+          "product": "MITOLYN Basic Package"
+        },
+        {
+          "name": "Rahul S.",
+          "location": "Mumbai, India",
+          "rating": 5,
+          "date": "2 weeks ago",
+          "title": "Better Sleep and Weight Loss",
+          "content": "I started using Sleep Lean because my sleep cycle was completely disturbed. Within a few days, I was sleeping deeper and waking up refreshed.",
+          "verified": true,
+          "product": "Sleep Lean Basic Package"
+        },
+        {
+          "name": "Sarah M.",
+          "location": "California, USA",
+          "rating": 5,
+          "date": "2 weeks ago",
+          "title": "Bloating Gone",
+          "content": "After a week of using BellyFlush, my bloating was almost gone. My stomach feels lighter and digestion is much better.",
+          "verified": true,
+          "product": "BellyFlush Basic Package"
+        },
+        {
+          "name": "Michelle R.",
+          "location": "California, USA",
+          "rating": 5,
+          "date": "3 weeks ago",
+          "title": "Amazing for Gut Health",
+          "content": "LeanBiome has been amazing for my digestion and weight loss. I feel lighter and less bloated after just a few weeks of use. My cravings have reduced significantly.",
+          "verified": true,
+          "product": "LeanBiome"
+        }
+      ]
+    }
+  },
+  "oralProbiotics": {
+    "seo": {
+      "title": "Top Dental Health Supplements | Oral Care Support & Healthy Teeth – SuppleLogic",
+      "description": "Discover top dental health supplements that support oral hygiene, gum strength, fresh breath, and healthy teeth — natural formulas for everyday oral care",
+      "keywords": [
+        "dental health supplements",
+        "oral health supplements",
+        "supplements for healthy teeth",
+        "gum health support",
+        "oral hygiene supplements",
+        "dental health supplements",
+        "natural dental supplements",
+        "fresh breath support",
+        "oral care vitamins"
+      ]
+    },
+    "title": "Best Probiotics for Teeth & Gums – Improve Your Dental Health Naturally",
+    "intro": "Maintaining strong teeth, healthy gums, and fresh breath goes far beyond brushing and flossing. Modern research proves that the true foundation of oral health lies in your mouth microbiome — the balance of good and harmful bacteria. If harmful bacteria dominate, you may experience gum bleeding, plaque buildup, bad breath, sensitivity, or cavities. The good news? The solution is simple, natural, and scientifically backed: oral probiotics. Welcome to your trusted resource for discovering the best probiotics for teeth and gums, the most effective oral health supplements, and evidence-backed solutions to naturally improve your dental hygiene. ⭐ Why Oral Probiotics Matter for Dental Health Oral probiotics are beneficial bacteria that work inside your mouth to restore bacterial balance. While gut probiotics improve digestion, oral health probiotics specifically target: Gum health Plaque formation Bad breath Tooth enamel strength Teeth whitening Cavities Inflammation If you’ve tried countless toothpastes, mouthwashes, or expensive dental cleaning and still struggle with dental issues — probiotics may be the missing link.",
+    "productsSection": {
+      "title": "What Are the Best Probiotics for Teeth and Gums?",
+      "description": "Not all probiotics are designed for your mouth. Specific strains like Streptococcus salivarius K12 and M18 are proven to: Reduce bad breath Strengthen enamel Reduce plaque Support gum repair Fight cavity-causing bacteria Other powerful strains include: Lactobacillus reuteri Lactobacillus paracasei Bifidobacterium lactis These strains are essential when choosing the best dental probiotics or oral probiotics for teeth.",
+      "products": [
+        {
+          "id": 1,
+          "name": "PRODENTIM - Basic Package",
+          "price": "$69",
+          "originalPrice": "$99",
+          "image": "https://res.cloudinary.com/dpqnfjpdw/image/upload/v1765645308/ravish/ProDentim-main-1--1-_gnicns.png",
+          "supply": "30-Day Supply",
+          "link": "https://0a98begum1on1vckxni-ylxdc3.hop.clickbank.net/?&traffic_source=website",
+          "badge": "BASIC - 1 BOTTLE",
+          "badgeColor": "bg-gradient-to-r from-teal-500 to-teal-600",
+          "shipping": "* Free Shipping",
+          "rating": 4.8,
+          "reviews": 2847,
+          "premiumPrice": "$49 for Premium Members",
+          "discount": "30% OFF",
+          "slug": "prodentim",
+          "categorySlug": "dental-health-supplements"
+        },
+        {
+          "id": 2,
+          "name": "PRODENTIM - Duo Package",
+          "price": "$59",
+          "originalPrice": "$198",
+          "image": "https://res.cloudinary.com/dpqnfjpdw/image/upload/v1765645307/ravish/prodentim-929x793_seuqca.png",
+          "supply": "60-Day Supply",
+          "link": "https://prodentim-official.com/duo-package",
+          "badge": "DUO - 2 BOTTLES",
+          "badgeColor": "bg-gradient-to-r from-green-500 to-green-600",
+          "shipping": "* Free Shipping",
+          "rating": 4.7,
+          "reviews": 2356,
+          "premiumPrice": "$45 for Premium Members",
+          "discount": "40% OFF",
+          "slug": "prodentim-2",
+          "categorySlug": "dental-health-supplements"
+        },
+        {
+          "id": 3,
+          "name": "PRODENTIM - Popular",
+          "price": "$59",
+          "originalPrice": "$297",
+          "image": "https://res.cloudinary.com/dpqnfjpdw/image/upload/v1765645311/ravish/prodentim-official-website-993x720_s4yrzn.webp",
+          "supply": "90-Day Supply",
+          "link": "https://prodentim-official.com/popular",
+          "badge": "POPULAR - 3 BOTTLES",
+          "badgeColor": "bg-gradient-to-r from-teal-600 to-teal-700",
+          "shipping": "* Free Shipping + Free eBooks",
+          "popular": true,
+          "rating": 4.9,
+          "reviews": 3921,
+          "premiumPrice": "$45 for Premium Members",
+          "discount": "40% OFF",
+          "slug": "prodentim-3",
+          "categorySlug": "dental-health-supplements"
+        }
+      ]
+    },
+    "trustBadges": {
+      "title": "Certified Quality You Can Trust",
+      "items": [
+        {
+          "image": "https://res.cloudinary.com/ddywjrr08/image/upload/v1758422485/made-in-usa_go4j19.webp",
+          "alt": "Made in USA"
+        },
+        {
+          "image": "https://res.cloudinary.com/ddywjrr08/image/upload/v1758422484/fda-approved_jrawwr.webp",
+          "alt": "FDA-Registered Facility"
+        },
+        {
+          "image": "https://res.cloudinary.com/ddywjrr08/image/upload/v1758422491/natural_dpkfxs.webp",
+          "alt": "100% Natural"
+        }
+      ]
+    },
+    "genderSpecific": {
+      "women": {
+        "title": "Best Oral Probiotics for Women",
+        "description": "Women may experience unique oral health challenges due to hormonal changes affecting gum sensitivity.",
+        "items": [
+          "Support gum health during hormonal shifts.",
+          "Reduce plaque and inflammation naturally.",
+          "Promote overall oral hygiene and fresh breath."
+        ],
+        "footer": "For women seeking effective probiotics for teeth and gums, explore our reviewed options tailored for natural dental wellness."
+      },
+      "men": {
+        "title": "Best Oral Probiotics for Men",
+        "description": "Men often face higher risks of gum disease from lifestyle factors.",
+        "items": [
+          "Strengthening enamel and reducing cavities.",
+          "Combating bad breath and plaque buildup.",
+          "Enhancing long-term dental repair and health."
+        ]
+      }
+    },
+    "selectionProcess": {
+      "title": "How to Choose the Best Oral Probiotic Supplement",
+      "items": [
+        "Clinically proven strains (K12 & M18)",
+        "Chewable or lozenge format",
+        "Sugar-free formula",
+        "GMP-certified manufacturing",
+        "Added vitamins/minerals"
+      ]
+    },
+    "benefits": {
+      "title": "Benefits of Using the Best Probiotics for Teeth and Gums",
+      "items": [
+        "Gum Repair & Strength",
+        "Natural Teeth Whitening",
+        "Fresh Breath Support",
+        "Improved Enamel Health"
+      ],
+      "footer": "Oral probiotics are beneficial bacteria that work inside your mouth to restore bacterial balance. While gut probiotics improve digestion, oral health probiotics specifically target gum health, plaque formation, bad breath, tooth enamel strength, teeth whitening, cavities, and inflammation."
+    },
+    "finalThoughts": {
+      "text": "💎 Your Journey to Better Dental Health Starts Here. Whether you’re looking to fix gum problems, whiten your teeth naturally, or strengthen your enamel, oral probiotics offer a powerful and natural way to restore dental health."
+    },
+    "common": {
+      "buyNow": "Buy Now",
+      "premiumMemberSuffix": "for Premium Members"
+    },
+    "reviews": {
+      "title": "Real Customer Reviews",
+      "description": "See what real people are saying about our top weight loss supplements",
+      "stats": [
+        {
+          "icon": "Users",
+          "value": "50,000+",
+          "label": "Happy Customers"
+        },
+        {
+          "icon": "Star",
+          "value": "4.8/5",
+          "label": "Average Rating"
+        },
+        {
+          "icon": "TrendingUp",
+          "value": "92%",
+          "label": "Success Rate"
+        },
+        {
+          "icon": "Award",
+          "value": "15,000+",
+          "label": "5-Star Reviews"
+        }
+      ],
+      "items": [
+        {
+          "name": "Anjalina S.",
+          "location": "Mumbai, India",
+          "rating": 5,
+          "date": "3 weeks ago",
+          "title": "Amazing Results in Just Three Weeks!",
+          "content": "I started using ProDentim about three weeks ago, and the results are amazing. My gums feel healthier, bleeding has stopped, and my breath stays fresh all day. I’ve tried many dental supplements, but this is the only one that actually worked. Highly recommended!",
+          "verified": true,
+          "product": "PRODENTIM - Basic Package"
+        },
+        {
+          "name": "Rick Smith",
+          "location": "Delhi, India",
+          "rating": 5,
+          "date": "1 month ago",
+          "title": "Completely Changed My Dental Routine",
+          "content": "ProDentim has completely changed my dental routine. I noticed a big reduction in plaque and sensitivity within the first month. My dentist even asked what I was using! This probiotic is definitely worth the money.",
+          "verified": true,
+          "product": "PRODENTIM - Basic Package"
+        },
+        {
+          "name": "Sofia v.",
+          "location": "California, USA",
+          "rating": 5,
+          "date": "2 weeks ago",
+          "title": "Teeth Look Cleaner and Gums Stronger",
+          "content": "I bought ProDentim after reading so many good reviews, and I’m glad I did. My teeth look cleaner, my breath is fresher, and my gums feel stronger than ever. I just ordered another 3-bottle pack. Love this product!",
+          "verified": true,
+          "product": "PRODENTIM - Basic Package"
+        }
+      ]
+    }
+  },
+  "dietarySupplements": {
+    "seo": {
+      "title": "Dietary Supplements – Benefits, Types, Safety & How to Choose | SuppleLogic",
+      "description": "Learn everything about dietary supplements, including benefits, types, safety, and how to choose the right one. Complete beginner-friendly guide for better health.",
+      "keywords": [
+        "dietary supplements",
+        "supplements guide",
+        "vitamins and minerals",
+        "herbal supplements",
+        "probiotic supplements",
+        "weight loss supplements",
+        "supplement benefits",
+        "supplement safety",
+        "how to choose supplements",
+        "best dietary supplements",
+        "natural supplements",
+        "health supplements guide"
+      ]
+    },
+    "title": "Dietary Supplements – Complete Guide to Benefits, Types & Safety",
+    "intro": "Dietary supplements have become extremely popular worldwide as people look for easier ways to improve their health, boost energy, and fill nutritional gaps. From vitamins and minerals to herbal extracts and probiotics, these products are designed to support overall wellness. On this page, we highlight trusted options including Pineal XT and ProstaVive to support your health journey.",
+    "trustBadges": {
+      "title": "Certified Quality You Can Trust",
+      "items": [
+        {
+          "image": "https://res.cloudinary.com/ddywjrr08/image/upload/v1758422485/made-in-usa_go4j19.webp",
+          "alt": "Made in USA"
+        },
+        {
+          "image": "https://res.cloudinary.com/ddywjrr08/image/upload/v1758422484/fda-approved_jrawwr.webp",
+          "alt": "FDA-Registered Facility"
+        },
+        {
+          "image": "https://res.cloudinary.com/ddywjrr08/image/upload/v1758422491/natural_dpkfxs.webp",
+          "alt": "100% Natural"
+        }
+      ]
+    },
+    "productsSection": {
+      "title": "Best Dietary Supplements for Health & Wellness",
+      "description": "Dietary supplements are products taken orally to add nutrients or other beneficial substances to your daily diet. They can include vitamins, minerals, herbs, amino acids, enzymes, and other compounds that support health. Available in tablets, capsules, powders, and liquids, they are not meant to replace food but to supplement your diet when you're not getting enough nutrients from regular meals.",
+      "products": [
+        {
+          "id": 1,
+          "name": "Pineal XT - Brain Support",
+          "price": "$69",
+          "originalPrice": "$99",
+          "image": "https://pinealxt.supplelogic.com/assets/images/pinealxt-buy-460x411.webp",
+          "supply": "30-Day Supply",
+          "link": "https://a5563qdql8gz3t9fam7hvs5z24.hop.clickbank.net/",
+          "badge": "BRAIN HEALTH",
+          "badgeColor": "bg-gradient-to-r from-purple-500 to-purple-600",
+          "shipping": "* Free Shipping",
+          "rating": 4.8,
+          "reviews": 3200,
+          "premiumPrice": "$49 for Premium Members",
+          "discount": "30% OFF",
+          "slug": "pineal-xt",
+          "categorySlug": "dietary-supplements"
+        },
+        {
+          "id": 2,
+          "name": "ProstaVive - Prostate Support",
+          "price": "$69",
+          "originalPrice": "$99",
+          "image": "https://prostavive.supplelogic.com/assets/images/prostavive.webp",
+          "supply": "30-Day Supply",
+          "link": "https://eed96gnfw7ikfncg3n-9w35z97.hop.clickbank.net/",
+          "badge": "PROSTATE HEALTH",
+          "badgeColor": "bg-gradient-to-r from-blue-500 to-blue-600",
+          "shipping": "* Free Shipping",
+          "rating": 4.8,
+          "reviews": 2900,
+          "premiumPrice": "$49 for Premium Members",
+          "discount": "30% OFF",
+          "slug": "prostavive",
+          "categorySlug": "dietary-supplements"
+        },
+        {
+          "id": 3,
+          "name": "GlucoBerry - Blood Sugar Support",
+          "price": "$59",
+          "originalPrice": "$99",
+          "image": "https://glucoberry.supplelogic.com/assets/images/glucoberry-best-value-pack.webp",
+          "supply": "30-Day Supply",
+          "link": "https://0d8a7jjswbgk9taemjrjpc5ece.hop.clickbank.net/",
+          "badge": "BLOOD SUGAR",
+          "badgeColor": "bg-gradient-to-r from-red-500 to-red-600",
+          "shipping": "* Free Shipping",
+          "rating": 4.8,
+          "reviews": 2800,
+          "premiumPrice": "$49 for Premium Members",
+          "discount": "40% OFF",
+          "slug": "glucoberry",
+          "categorySlug": "dietary-supplements"
+        },
+        {
+          "id": 4,
+          "name": "Joint Genesis - Joint Support",
+          "price": "$59",
+          "originalPrice": "$99",
+          "image": "https://jointgenesis.supplelogic.com/assets/images/joint-genesis-join.webp",
+          "supply": "30-Day Supply",
+          "link": "https://f2809fqoldir9ud8p7rfs3swc9.hop.clickbank.net/",
+          "badge": "JOINT HEALTH",
+          "badgeColor": "bg-gradient-to-r from-orange-500 to-orange-600",
+          "shipping": "* Free Shipping",
+          "rating": 4.8,
+          "reviews": 3000,
+          "premiumPrice": "$49 for Premium Members",
+          "discount": "40% OFF",
+          "slug": "joint-genesis",
+          "categorySlug": "dietary-supplements"
+        },
+        {
+          "id": 5,
+          "name": "Sugar Defender - Blood Sugar Support",
+          "price": "$69",
+          "originalPrice": "$99",
+          "image": "https://sugardefender.supplelogic.com/assets/images/sugar-defender-1bottle-fruits.webp",
+          "supply": "30-Day Supply",
+          "link": "https://bb13fmnrxfmyby2n98kgs3mr1n.hop.clickbank.net/",
+          "badge": "BLOOD SUGAR",
+          "badgeColor": "bg-gradient-to-r from-red-500 to-red-600",
+          "shipping": "* Free Shipping",
+          "rating": 4.8,
+          "reviews": 2900,
+          "premiumPrice": "$49 for Premium Members",
+          "discount": "30% OFF",
+          "slug": "sugar-defender",
+          "categorySlug": "dietary-supplements"
+        },
+        {
+          "id": 6,
+          "name": "ZenCortex - Hearing Support",
+          "price": "$69",
+          "originalPrice": "$99",
+          "image": "https://zencortex.supplelogic.com/assets/images/zencortex-order-500x578.webp",
+          "supply": "30-Day Supply",
+          "link": "https://f12c7heg-5pnemeyifjk4lonb4.hop.clickbank.net/",
+          "badge": "HEARING HEALTH",
+          "badgeColor": "bg-gradient-to-r from-indigo-500 to-indigo-600",
+          "shipping": "* Free Shipping",
+          "rating": 4.8,
+          "reviews": 2700,
+          "premiumPrice": "$49 for Premium Members",
+          "discount": "30% OFF",
+          "slug": "zencortex",
+          "categorySlug": "dietary-supplements"
+        }
+      ]
+    },
+    "selectionProcess": {
+      "title": "How to Choose the Right Supplement",
+      "items": [
+        "Choose trusted brands",
+        "Check ingredient labels",
+        "Avoid \"miracle cure\" claims",
+        "Stick to recommended dosage",
+        "Look for third-party testing"
+      ]
+    },
+    "benefits": {
+      "title": "Benefits of Dietary Supplements",
+      "items": [
+        "Help correct nutrient deficiencies",
+        "Support immune system function",
+        "Improve energy and metabolism",
+        "Aid digestion and gut health",
+        "Support specific health goals (joints, heart, brain)"
+      ],
+      "footer": "Dietary supplements are especially helpful for people who have restricted diets, are older adults, or have certain health conditions."
+    },
+    "faqs": {
+      "title": "Frequently Asked Questions About Dietary Supplements",
+      "items": [
+        {
+          "question": "Are dietary supplements necessary?",
+          "answer": "Not always. They are helpful if your diet lacks certain nutrients or if you have specific health goals."
+        },
+        {
+          "question": "Can supplements replace food?",
+          "answer": "No, they are meant to support — not replace — a healthy diet."
+        },
+        {
+          "question": "Are natural supplements safe?",
+          "answer": "Not always. 'Natural' does not guarantee safety. Always choose trusted brands and follow recommended dosages."
+        },
+        {
+          "question": "Can I take multiple supplements together?",
+          "answer": "Yes, but be careful of interactions and overdose. Always consult a healthcare professional."
+        },
+        {
+          "question": "How long should I take supplements?",
+          "answer": "It depends on your health goal and doctor's advice. Some supplements are meant for short-term use, while others can be taken long-term."
+        }
+      ]
+    },
+    "finalThoughts": {
+      "text": "Choosing the right supplement depends on your lifestyle, body type, and goals. Whether you're looking for brain support, prostate health, or general wellness supplements, this page will guide you toward trusted options. Supplements like Pineal XT and ProstaVive offer science-backed benefits and positive reviews, making them worth considering in your journey to better health."
+    },
+    "common": {
+      "buyNow": "Buy Now",
+      "premiumMemberSuffix": "for Premium Members"
+    },
+    "reviews": {
+      "title": "Real Customer Reviews",
+      "description": "See what real people are saying about our top dietary supplements",
+      "stats": [
+        {
+          "icon": "Users",
+          "value": "30,000+",
+          "label": "Happy Customers"
+        },
+        {
+          "icon": "Star",
+          "value": "4.8/5",
+          "label": "Average Rating"
+        },
+        {
+          "icon": "TrendingUp",
+          "value": "90%",
+          "label": "Success Rate"
+        },
+        {
+          "icon": "Award",
+          "value": "10,000+",
+          "label": "5-Star Reviews"
+        }
+      ],
+      "items": [
+        {
+          "name": "David P.",
+          "location": "New York, USA",
+          "rating": 5,
+          "date": "2 weeks ago",
+          "title": "Mental Clarity Like Never Before",
+          "content": "After using Pineal XT for a few weeks, I noticed a huge improvement in my focus and mental clarity. Brain fog is gone and I feel more productive throughout the day.",
+          "verified": true,
+          "product": "Pineal XT"
+        },
+        {
+          "name": "Robert M.",
+          "location": "Florida, USA",
+          "rating": 5,
+          "date": "1 month ago",
+          "title": "Finally Sleeping Through the Night",
+          "content": "ProstaVive has been a game changer. I no longer wake up multiple times at night. My urinary flow has improved significantly and I feel more energetic during the day.",
+          "verified": true,
+          "product": "ProstaVive"
+        },
+        {
+          "name": "James W.",
+          "location": "California, USA",
+          "rating": 5,
+          "date": "3 weeks ago",
+          "title": "Great Brain Support Supplement",
+          "content": "I started taking Pineal XT to support cognitive health and the results have been amazing. Better focus, improved memory, and increased mental energy.",
+          "verified": true,
+          "product": "Pineal XT"
+        },
+        {
+          "name": "Patricia M.",
+          "location": "Florida, USA",
+          "rating": 5,
+          "date": "2 weeks ago",
+          "title": "Steady Energy All Day",
+          "content": "GlucoBerry has helped me maintain steadier energy levels throughout the day. My cravings for sweets have noticeably decreased.",
+          "verified": true,
+          "product": "GlucoBerry"
+        },
+        {
+          "name": "Richard B.",
+          "location": "California, USA",
+          "rating": 5,
+          "date": "1 month ago",
+          "title": "Moving Freely Again",
+          "content": "Joint Genesis has made a real difference in my mobility. My knees feel much better and I can walk without stiffness.",
+          "verified": true,
+          "product": "Joint Genesis"
+        },
+        {
+          "name": "Carol W.",
+          "location": "Ohio, USA",
+          "rating": 5,
+          "date": "3 weeks ago",
+          "title": "Better Blood Sugar Control",
+          "content": "Sugar Defender has helped me maintain more stable energy throughout the day. My cravings for sweets have definitely reduced.",
+          "verified": true,
+          "product": "Sugar Defender"
+        },
+        {
+          "name": "Edward R.",
+          "location": "New York, USA",
+          "rating": 5,
+          "date": "2 weeks ago",
+          "title": "Hearing Clarity Improved",
+          "content": "ZenCortex has helped improve my hearing clarity. Background noise feels less intrusive and I can follow conversations better.",
+          "verified": true,
+          "product": "ZenCortex"
+        }
+      ]
+    }
+  }
+}

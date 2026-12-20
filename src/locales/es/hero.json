@@ -1,0 +1,531 @@
+{
+  "hero": {
+    "title": "Transforma tu salud con",
+    "description": "Descubre el poder de los suplementos naturales para aumentar la energía, apoyar la pérdida de peso, mejorar la salud bucal y el bienestar general.",
+    "guarantee": "Garantía de devolución de dinero de 60 días",
+    "fdaRegistered": "Instalaciones registradas ante la FDA",
+    "freeShipping": "Envío gratuito a todo el mundo",
+    "mainHeading": "Suplementos naturales de salud premium",
+    "slides": [
+      {
+        "category": "Suplementos para perder peso",
+        "categorySlug": "weight-loss-supplements",
+        "name": "Paquete Básico MITOLYN",
+        "image": "https://res.cloudinary.com/ddywjrr08/image/upload/v1758422485/mitolyn-bottle_dj1mxc.webp",
+        "supply": "Suministro para 30 días",
+        "rating": 4.9,
+        "reviews": 2847,
+        "learnMoreUrl": "/weight-loss-supplements",
+        "buyNow": "Comprar ahora",
+        "buyUrl": "https://39390fnq-9hr1w8auptd0m1z8y.hop.clickbank.net/?&traffic_source=website",
+        "isNew": true,
+        "slug": "metolyn"
+      },
+      {
+        "category": "Suplementos para perder peso",
+        "categorySlug": "weight-loss-supplements",
+        "name": "Paquete Básico Sleep Lean",
+        "image": "https://res.cloudinary.com/dpqnfjpdw/image/upload/v1766323389/sleep-lean-supplement_naj8ag.png",
+        "supply": "Suministro para 30 días",
+        "rating": 4.9,
+        "reviews": 2847,
+        "learnMoreUrl": "https://sleeplean-official.com/learn-more",
+        "buyNow": "Comprar ahora",
+        "buyUrl": "https://9fe84fnru1my4rbqz7qhx3oecj.hop.clickbank.net/?&traffic_source=website",
+        "isNew": true,
+        "slug": "sleep-lean"
+      },
+      {
+        "category": "Suplementos para perder peso",
+        "categorySlug": "weight-loss-supplements",
+        "name": "Paquete Básico BellyFlush",
+        "image": "https://res.cloudinary.com/dpqnfjpdw/image/upload/v1766323113/bellyflush/BellyFlush-Bottle-Graphic-500px-1_lihmwp.png",
+        "supply": "Suministro para 30 días",
+        "rating": 4.9,
+        "reviews": 2847,
+        "learnMoreUrl": "https://bellyflush-official.com/learn-more",
+        "buyNow": "Comprar ahora",
+        "buyUrl": "https://4b196jnlxefz5qf6q5zov4fs8k.hop.clickbank.net/?&traffic_source=website",
+        "isNew": true,
+        "slug": "bellyflush"
+      },
+      {
+        "category": "Suplementos para perder peso",
+        "categorySlug": "weight-loss-supplements",
+        "name": "Paquete Básico CitrusBurn",
+        "image": "https://s.yimg.com/ny/api/res/1.2/fsdq9j0IRe_4F09uzxkI2g--/YXBwaWQ9aGlnaGxhbmRlcjt3PTY0MDtoPTQ4MA--/https://media.zenfs.com/en/globenewswire.com/ee4631932df839d5039a4410d640d444",
+        "supply": "Suministro para 30 días",
+        "rating": 4.9,
+        "reviews": 2847,
+        "learnMoreUrl": "https://citrusburn-official.com/learn-more",
+        "buyNow": "Comprar ahora",
+        "buyUrl": "https://b04f5nmuo7ky5sa4vh1hz42jq0.hop.clickbank.net/?&traffic_source=website",
+        "isNew": true,
+        "slug": "citrusburn"
+      },
+      {
+        "category": "Suplementos de salud bucal",
+        "categorySlug": "dental-health-supplements",
+        "name": "Paquete Básico PRODENTIM",
+        "image": "https://res.cloudinary.com/dpqnfjpdw/image/upload/v1765645308/ravish/ProDentim-main-1--1-_gnicns.png",
+        "supply": "Suministro para 30 días",
+        "rating": 4.8,
+        "reviews": 95000,
+        "learnMoreUrl": "https://prodentim-official.com/learn-more",
+        "buyNow": "Comprar ahora",
+        "buyUrl": "https://0a98begum1on1vckxni-ylxdc3.hop.clickbank.net/?&traffic_source=website",
+        "isNew": true,
+        "slug": "prodentim"
+      },
+      {
+        "category": "Suplementos Dietéticos",
+        "categorySlug": "dietary-supplements",
+        "name": "Pineal XT Suplemento de Apoyo Cerebral",
+        "image": "https://pinealxt.supplelogic.com/assets/images/pinealxt-buy-460x411.webp",
+        "supply": "Suministro para 30 días",
+        "rating": 4.8,
+        "reviews": 3200,
+        "learnMoreUrl": "/dietary-supplements",
+        "buyNow": "Comprar ahora",
+        "buyUrl": "#",
+        "isNew": true,
+        "slug": "pineal-xt"
+      },
+      {
+        "category": "Suplementos Dietéticos",
+        "categorySlug": "dietary-supplements",
+        "name": "ProstaVive Suplemento de Apoyo Prostático",
+        "image": "https://prostavive.supplelogic.com/assets/images/prostavive.webp",
+        "supply": "Suministro para 30 días",
+        "rating": 4.8,
+        "reviews": 2900,
+        "learnMoreUrl": "/dietary-supplements",
+        "buyNow": "Comprar ahora",
+        "buyUrl": "#",
+        "isNew": true,
+        "slug": "prostavive"
+      },
+      {
+        "category": "Suplementos para perder peso",
+        "categorySlug": "weight-loss-supplements",
+        "name": "LeanBiome Suplemento Probiótico para Perder Peso",
+        "image": "https://leanbiome.supplelogic.com/assets/images/lean-biome-front-478x501.webp",
+        "supply": "Suministro para 30 días",
+        "rating": 4.8,
+        "reviews": 3100,
+        "learnMoreUrl": "/weight-loss-supplements",
+        "buyNow": "Comprar ahora",
+        "buyUrl": "#",
+        "isNew": true,
+        "slug": "leanbiome"
+      },
+      {
+        "category": "Suplementos Dietéticos",
+        "categorySlug": "dietary-supplements",
+        "name": "GlucoBerry Apoyo para el Azúcar en Sangre",
+        "image": "https://glucoberry.supplelogic.com/assets/images/glucoberry-best-value-pack.webp",
+        "supply": "Suministro para 30 días",
+        "rating": 4.8,
+        "reviews": 2800,
+        "learnMoreUrl": "/dietary-supplements",
+        "buyNow": "Comprar ahora",
+        "buyUrl": "#",
+        "isNew": true,
+        "slug": "glucoberry"
+      },
+      {
+        "category": "Suplementos Dietéticos",
+        "categorySlug": "dietary-supplements",
+        "name": "Joint Genesis Apoyo Articular",
+        "image": "https://jointgenesis.supplelogic.com/assets/images/joint-genesis-join.webp",
+        "supply": "Suministro para 30 días",
+        "rating": 4.8,
+        "reviews": 3000,
+        "learnMoreUrl": "/dietary-supplements",
+        "buyNow": "Comprar ahora",
+        "buyUrl": "#",
+        "isNew": true,
+        "slug": "joint-genesis"
+      },
+      {
+        "category": "Suplementos Dietéticos",
+        "categorySlug": "dietary-supplements",
+        "name": "Sugar Defender Apoyo para el Azúcar en Sangre",
+        "image": "https://sugardefender.supplelogic.com/assets/images/sugar-defender-1bottle-fruits.webp",
+        "supply": "Suministro para 30 días",
+        "rating": 4.8,
+        "reviews": 2900,
+        "learnMoreUrl": "/dietary-supplements",
+        "buyNow": "Comprar ahora",
+        "buyUrl": "#",
+        "isNew": true,
+        "slug": "sugar-defender"
+      },
+      {
+        "category": "Suplementos Dietéticos",
+        "categorySlug": "dietary-supplements",
+        "name": "ZenCortex Apoyo Auditivo",
+        "image": "https://zencortex.supplelogic.com/assets/images/zencortex-order-500x578.webp",
+        "supply": "Suministro para 30 días",
+        "rating": 4.8,
+        "reviews": 2700,
+        "learnMoreUrl": "/dietary-supplements",
+        "buyNow": "Comprar ahora",
+        "buyUrl": "#",
+        "isNew": true,
+        "slug": "zencortex"
+      }
+    ]
+  },
+  "categories": {
+    "weightLoss": "Suplementos para perder peso",
+    "energy": "Suplementos de energía",
+    "oralProbiotics": "Suplementos de salud bucal",
+    "weightLossDescription": "Suplementos naturales premium formulados científicamente para obtener resultados óptimos en la pérdida de peso",
+    "energyDescription": "Potenciadores de energía natural y mejoradores del rendimiento para un estilo de vida activo y vitalidad diaria",
+    "oralProbioticsDescription": "Probióticos orales naturales premium formulados científicamente para una salud óptima de dientes y encías, reduciendo la placa, mejorando la higiene y apoyando el blanqueamiento natural",
+    "dietarySupplements": "Suplementos Dietéticos",
+    "dietarySupplementsDescription": "Suplementos dietéticos naturales premium para la salud cerebral, apoyo prostático y bienestar general con ingredientes respaldados por la ciencia",
+    "products": [
+      {
+        "category": "Suplementos para perder peso",
+        "items": [
+          {
+            "name": "Paquete Básico MITOLYN",
+            "price": "$59",
+            "originalPrice": "$70",
+            "discount": "16% de descuento",
+            "image": "https://res.cloudinary.com/ddywjrr08/image/upload/v1758422485/mitolyn-bottle_dj1mxc.webp",
+            "supply": "Suministro para 30 días",
+            "link": "https://39390fnq-9hr1w8auptd0m1z8y.hop.clickbank.net/?&traffic_source=website",
+            "buyNow": "Comprar ahora",
+            "rating": 4.8,
+            "reviews": 2847,
+            "premiumPrice": "$49",
+            "id": 1,
+            "slug": "metolyn"
+          },
+          {
+            "name": "Paquete Básico Sleep Lean",
+            "price": "$39",
+            "originalPrice": "$46",
+            "discount": "16% de descuento",
+            "image": "https://res.cloudinary.com/dpqnfjpdw/image/upload/v1766323389/sleep-lean-supplement_naj8ag.png",
+            "supply": "Suministro para 30 días",
+            "link": "https://9fe84fnru1my4rbqz7qhx3oecj.hop.clickbank.net/?&traffic_source=website",
+            "buyNow": "Comprar ahora",
+            "rating": 4.9,
+            "reviews": 2847,
+            "premiumPrice": "$29",
+            "id": 7,
+            "slug": "sleep-lean"
+          },
+          {
+            "name": "Paquete Básico BellyFlush",
+            "price": "$33",
+            "originalPrice": "$39",
+            "discount": "16% de descuento",
+            "image": "https://res.cloudinary.com/dpqnfjpdw/image/upload/v1766323113/bellyflush/BellyFlush-Bottle-Graphic-500px-1_lihmwp.png",
+            "supply": "Suministro para 30 días",
+            "link": "https://4b196jnlxefz5qf6q5zov4fs8k.hop.clickbank.net/?&traffic_source=website",
+            "buyNow": "Comprar ahora",
+            "rating": 4.9,
+            "reviews": 2847,
+            "premiumPrice": "$25",
+            "id": 10,
+            "slug": "bellyflush"
+          },
+          {
+            "name": "Paquete Básico CitrusBurn",
+            "price": "$49",
+            "originalPrice": "$58",
+            "discount": "16% de descuento",
+            "image": "/assets/citrusburn/citrus-burn-offer.png",
+            "supply": "Suministro para 30 días",
+            "link": "https://b04f5nmuo7ky5sa4vh1hz42jq0.hop.clickbank.net/?&traffic_source=website",
+            "buyNow": "Comprar ahora",
+            "rating": 4.9,
+            "reviews": 2847,
+            "premiumPrice": "$39",
+            "id": 11,
+            "slug": "citrusburn"
+          },
+          {
+            "name": "LeanBiome ",
+            "price": "$59",
+            "originalPrice": "$99",
+            "discount": "40% de descuento",
+            "image": "https://leanbiome.supplelogic.com/assets/images/lean-biome-front-478x501.webp",
+            "supply": "Suministro para 30 días",
+            "link": "https://41137ldox5cs6pd9t6z5ycy1cg.hop.clickbank.net/",
+            "buyNow": "Comprar ahora",
+            "rating": 4.8,
+            "reviews": 3100,
+            "premiumPrice": "$49",
+            "id": 22,
+            "slug": "leanbiome"
+          }
+        ]
+      },
+      {
+        "category": "Suplementos de salud bucal",
+        "items": [
+          {
+            "name": "Paquete Básico PRODENTIM",
+            "price": "$49",
+            "originalPrice": "$58",
+            "discount": "16% de descuento",
+            "image": "https://res.cloudinary.com/dpqnfjpdw/image/upload/v1765645308/ravish/ProDentim-main-1--1-_gnicns.png",
+            "supply": "Suministro para 30 días",
+            "link": "https://0a98begum1on1vckxni-ylxdc3.hop.clickbank.net/?&traffic_source=website",
+            "buyNow": "Comprar ahora",
+            "rating": 4.8,
+            "reviews": 95000,
+            "premiumPrice": "$39",
+            "id": 4,
+            "slug": "prodentim"
+          },
+          {
+            "name": "ProvaDent",
+            "price": "$49",
+            "originalPrice": "$58",
+            "discount": "16% de descuento",
+            "image": "/assets/provadent/provadent%203%20bottles.png",
+            "supply": "Suministro para 30 días",
+            "link": "https://f8d0eejkzdcu5kaeuf6wk8pd2g.hop.clickbank.net/?&traffic_source=website",
+            "buyNow": "Comprar ahora",
+            "rating": 4.8,
+            "reviews": 91000,
+            "premiumPrice": "$39",
+            "id": 8,
+            "slug": "provadent"
+          },
+          {
+            "name": "Dentolyn",
+            "price": "$49",
+            "originalPrice": "$58",
+            "discount": "16% de descuento",
+            "image": "/assets/Dentolyn/dentolyn.png",
+            "supply": "Suministro para 30 días",
+            "link": "https://abcc6nqix6iueubzii0cww2p6p.hop.clickbank.net/?&traffic_source=website",
+            "buyNow": "Comprar ahora",
+            "rating": 4.8,
+            "reviews": 90000,
+            "premiumPrice": "$39",
+            "id": 18,
+            "slug": "dentolyn"
+          },
+          {
+            "name": "DentalPrime",
+            "price": "$49",
+            "originalPrice": "$58",
+            "discount": "16% de descuento",
+            "image": "/assets/dentalprime/dentalprime.webp",
+            "supply": "Suministro para 30 días",
+            "link": "https://d03ebngsx2irdlc0k7u7u0u3c0.hop.clickbank.net/?&traffic_source=website",
+            "buyNow": "Comprar ahora",
+            "rating": 4.9,
+            "reviews": 90000,
+            "premiumPrice": "$39",
+            "id": 19,
+            "slug": "dentalprime"
+          }
+        ]
+      },
+      {
+        "category": "Suplementos Dietéticos",
+        "items": [
+          {
+            "name": "Pineal XT ",
+            "price": "$69",
+            "originalPrice": "$99",
+            "discount": "30% de descuento",
+            "image": "https://pinealxt.supplelogic.com/assets/images/pinealxt-buy-460x411.webp",
+            "supply": "Suministro para 30 días",
+            "link": "https://a5563qdql8gz3t9fam7hvs5z24.hop.clickbank.net/",
+            "buyNow": "Comprar ahora",
+            "rating": 4.8,
+            "reviews": 3200,
+            "premiumPrice": "$49",
+            "id": 20,
+            "slug": "pineal-xt"
+          },
+          {
+            "name": "ProstaVive ",
+            "price": "$69",
+            "originalPrice": "$99",
+            "discount": "30% de descuento",
+            "image": "https://prostavive.supplelogic.com/assets/images/prostavive.webp",
+            "supply": "Suministro para 30 días",
+            "link": "https://eed96gnfw7ikfncg3n-9w35z97.hop.clickbank.net/",
+            "buyNow": "Comprar ahora",
+            "rating": 4.8,
+            "reviews": 2900,
+            "premiumPrice": "$49",
+            "id": 21,
+            "slug": "prostavive"
+          },
+          {
+            "name": "GlucoBerry ",
+            "price": "$59",
+            "originalPrice": "$99",
+            "discount": "40% de descuento",
+            "image": "https://glucoberry.supplelogic.com/assets/images/glucoberry-best-value-pack.webp",
+            "supply": "Suministro para 30 días",
+            "link": "https://0d8a7jjswbgk9taemjrjpc5ece.hop.clickbank.net/",
+            "buyNow": "Comprar ahora",
+            "rating": 4.8,
+            "reviews": 2800,
+            "premiumPrice": "$49",
+            "id": 23,
+            "slug": "glucoberry"
+          },
+          {
+            "name": "Joint Genesis ",
+            "price": "$59",
+            "originalPrice": "$99",
+            "discount": "40% de descuento",
+            "image": "https://jointgenesis.supplelogic.com/assets/images/joint-genesis-join.webp",
+            "supply": "Suministro para 30 días",
+            "link": "https://f2809fqoldir9ud8p7rfs3swc9.hop.clickbank.net/",
+            "buyNow": "Comprar ahora",
+            "rating": 4.8,
+            "reviews": 3000,
+            "premiumPrice": "$49",
+            "id": 24,
+            "slug": "joint-genesis"
+          },
+          {
+            "name": "Sugar Defender ",
+            "price": "$69",
+            "originalPrice": "$99",
+            "discount": "30% de descuento",
+            "image": "https://sugardefender.supplelogic.com/assets/images/sugar-defender-1bottle-fruits.webp",
+            "supply": "Suministro para 30 días",
+            "link": "https://bb13fmnrxfmyby2n98kgs3mr1n.hop.clickbank.net/",
+            "buyNow": "Comprar ahora",
+            "rating": 4.8,
+            "reviews": 2900,
+            "premiumPrice": "$49",
+            "id": 25,
+            "slug": "sugar-defender"
+          },
+          {
+            "name": "ZenCortex ",
+            "price": "$69",
+            "originalPrice": "$99",
+            "discount": "30% de descuento",
+            "image": "https://zencortex.supplelogic.com/assets/images/zencortex-order-500x578.webp",
+            "supply": "Suministro para 30 días",
+            "link": "https://f12c7heg-5pnemeyifjk4lonb4.hop.clickbank.net/",
+            "buyNow": "Comprar ahora",
+            "rating": 4.8,
+            "reviews": 2700,
+            "premiumPrice": "$49",
+            "id": 26,
+            "slug": "zencortex"
+          }
+        ]
+      }
+    ]
+  },
+  "trust": {
+    "title": "Calidad de confianza",
+    "description": "Nuestros productos están elaborados con los más altos estándares para garantizar seguridad y eficacia.",
+    "badges": [
+      {
+        "image": "https://res.cloudinary.com/ddywjrr08/image/upload/v1758422485/made-in-usa_go4j19.webp",
+        "alt": "Hecho en EE. UU."
+      },
+      {
+        "image": "https://res.cloudinary.com/ddywjrr08/image/upload/v1758422484/fda-approved_jrawwr.webp",
+        "alt": "Instalaciones registradas ante la FDA"
+      },
+      {
+        "image": "https://res.cloudinary.com/ddywjrr08/image/upload/v1758422485/gmp-certified_z81hqh.webp",
+        "alt": "Certificación GMP"
+      },
+      {
+        "image": "https://res.cloudinary.com/ddywjrr08/image/upload/v1758422491/natural_dpkfxs.webp",
+        "alt": "100% Natural"
+      }
+    ]
+  },
+  "reviews": {
+    "title": "Lo que dicen nuestros clientes",
+    "subtitle": "Historias reales de personas reales que transformaron sus vidas con nuestros suplementos.",
+    "verifiedBuyer": "Comprador Verificado",
+    "reviews": [
+      {
+        "id": 1,
+        "name": "Sarah M.",
+        "location": "California, EE. UU.",
+        "rating": 5,
+        "text": "Después de solo unas pocas semanas de tomar Mitolyn, noté un gran aumento en mi energía diaria. Me siento más ligera, más concentrada y el peso persistente finalmente comenzó a desaparecer. ¡Recomiendo mucho este suplemento!",
+        "verified": true
+      },
+      {
+        "id": 2,
+        "name": "James R.",
+        "location": "Texas, EE. UU.",
+        "rating": 5,
+        "text": "He probado innumerables suplementos para perder peso, pero nada funcionó hasta Mitolyn. No solo me ayudó con la pérdida de grasa, sino que también me siento más agudo mentalmente. Un verdadero cambio de vida.",
+        "verified": true
+      },
+      {
+        "id": 3,
+        "name": "Anjalina S.",
+        "location": "California, EE. UU.",
+        "rating": 5,
+        "text": "Comencé a usar ProDentim hace unas tres semanas y los resultados son increíbles. Mis encías se sienten más saludables, el sangrado se detuvo y mi aliento se mantiene fresco todo el día.",
+        "verified": true
+      },
+      {
+        "id": 4,
+        "name": "Rick Smith",
+        "location": "Texas, EE. UU.",
+        "rating": 5,
+        "text": "ProDentim ha cambiado completamente mi rutina dental. Noté una gran reducción en la placa y la sensibilidad durante el primer mes.",
+        "verified": true
+      },
+      {
+        "id": 5,
+        "name": "Rahul S.",
+        "location": "Mumbai, India",
+        "rating": 5,
+        "text": "Comencé a usar Sleep Lean porque mi ciclo de sueño estaba completamente alterado. En pocos días, estaba durmiendo más profundamente y despertando renovado.",
+        "verified": true
+      },
+      {
+        "id": 6,
+        "name": "Jason M.",
+        "location": "California, EE. UU.",
+        "rating": 5,
+        "text": "Comencé a usar CitrusBurn para apoyar mi metabolismo y, después de unas semanas, noté mejores niveles de energía y menos antojos. No se siente fuerte como otros suplementos de peso que he probado antes. Es fácil de tomar y se adapta bien a mi rutina diaria.",
+        "verified": true
+      },
+      {
+        "id": 7,
+        "name": "Amanda L.",
+        "location": "Texas, EE. UU.",
+        "rating": 5,
+        "text": "CitrusBurn ha sido una gran adición a mi plan de control de peso. Lo uso junto con dieta y caminatas, y me ayuda a ser constante. Me gusta que sea a base de plantas y no cause nerviosismo.",
+        "verified": true
+      },
+      {
+        "id": 8,
+        "name": "Robert S.",
+        "location": "Florida, EE. UU.",
+        "rating": 5,
+        "text": "He estado tomando CitrusBurn durante aproximadamente un mes. Los resultados fueron graduales, pero me siento más ligero y con más control de mi apetito. No es una píldora mágica, pero definitivamente apoya mis metas de peso saludable.",
+        "verified": true
+      }
+    ]
+  },
+  "common": {
+    "buyNow": "Comprar ahora",
+    "learnMore": "Más información",
+    "addToCart": "Añadir al carrito",
+    "premiumMemberSuffix": "para Miembros Premium"
+  }
+}

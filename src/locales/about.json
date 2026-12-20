@@ -1,0 +1,177 @@
+{
+  "about": {
+    "title": "About SuppleLogic | Trusted Supplement Reviews & Wellness Insights",
+    "description": "Learn about SuppleLogic, a trusted supplement review platform providing unbiased wellness insights, ingredient research, and educational health content worldwide.",
+    "hero": {
+      "badge": "About SuppleLogic",
+      "title": "Honest Supplement Reviews &",
+      "titleHighlight": "Wellness Education",
+      "description": "Welcome to SuppleLogic — your trusted destination for honest, research-driven supplement reviews and wellness insights. At SuppleLogic, our mission is simple: to help people make smarter, safer, and more informed decisions about dietary supplements. With thousands of products on the market and bold claims everywhere, choosing the right supplement can feel confusing. That’s where we come in."
+    },
+    "story": {
+      "title": "Who We Are",
+      "content": [
+        "SuppleLogic is an independent supplement review and information platform dedicated to analyzing health, fitness, and wellness supplements from around the world. We focus on popular categories such as weight management, dental health, immunity, digestion, sleep, and overall well-being.",
+        "We are not manufacturers. We don’t create or sell supplements. Our role is to research, review, and simplify supplement information so you can understand what a product is, how it works, and whether it may suit your lifestyle."
+      ]
+    },
+    "values": {
+      "title": "Our Review Process",
+      "description": "Every product featured on SuppleLogic is evaluated using a structured and transparent approach, including:",
+      "items": [
+        {
+          "title": "Ingredient research and formulation analysis",
+          "description": "",
+          "icon": "Leaf"
+        },
+        {
+          "title": "Review of manufacturer claims and product positioning",
+          "description": "",
+          "icon": "Shield"
+        },
+        {
+          "title": "Assessment of publicly available user feedback",
+          "description": "",
+          "icon": "Award"
+        },
+        {
+          "title": "Safety considerations and usage information",
+          "description": "",
+          "icon": "Users"
+        },
+        {
+          "title": "Comparison with similar products in the same category",
+          "description": "",
+          "icon": "Heart"
+        },
+        {
+          "title": "Our goal is to present balanced, easy-to-understand reviews without hype or fear-based marketing.",
+          "description": "",
+          "icon": "CheckCircle"
+        }
+      ]
+    },
+    "certifications": {
+      "title": "Why Trust SuppleLogic?",
+      "description": "We believe supplements should support a healthy lifestyle — not replace professional medical advice, a balanced diet, or proper exercise.",
+      "items": [
+        {
+          "image": "https://res.cloudinary.com/ddywjrr08/image/upload/v1758422484/fda-approved_jrawwr.webp",
+          "alt": "Unbiased and educational content",
+          "label": "Unbiased and educational content"
+        },
+        {
+          "image": "https://res.cloudinary.com/ddywjrr08/image/upload/v1758422485/gmp-certified_z81hqh.webp",
+          "alt": "Focus on science-backed ingredients",
+          "label": "Focus on science-backed ingredients"
+        },
+        {
+          "image": "https://res.cloudinary.com/ddywjrr08/image/upload/v1758422491/natural_dpkfxs.webp",
+          "alt": "Simple language, no medical jargon",
+          "label": "Simple language, no medical jargon"
+        },
+        {
+          "image": "https://res.cloudinary.com/ddywjrr08/image/upload/v1758422485/made-in-usa_go4j19.webp",
+          "alt": "Global perspective on wellness products",
+          "label": "Global perspective on wellness products"
+        }
+      ]
+    },
+    "faq": {
+      "title": "Frequently Asked Questions",
+      "description": "Answers to the most common questions about SuppleLogic and our reviews.",
+      "items": [
+        {
+          "question": "Is SuppleLogic a supplement manufacturer?",
+          "answer": "No. We are an independent review platform. We don’t create or sell supplements. Our role is to research, review, and simplify supplement information."
+        },
+        {
+          "question": "How do you ensure your reviews are unbiased?",
+          "answer": "Our reviews are based on a transparent process including ingredient analysis, user feedback, and safety considerations. Affiliate relationships do not influence our reviews or recommendations."
+        },
+        {
+          "question": "Does SuppleLogic provide medical advice?",
+          "answer": "No. The information provided on SuppleLogic is for educational and informational purposes only and is not intended as medical advice. Always consult a qualified healthcare professional."
+        },
+        {
+          "question": "What is your affiliate disclosure?",
+          "answer": "Some links on SuppleLogic may be affiliate links, which means we may earn a small commission if you choose to make a purchase through them — at no additional cost to you. These commissions help us maintain the website."
+        }
+      ]
+    }
+  },
+  "reviews": {
+    "title": "Customer's Reviews",
+    "subtitle": "Real stories from real people who transformed their lives with our supplements.",
+    "verifiedBuyer": "Verified Buyer",
+    "reviews": [
+      {
+        "id": 1,
+        "name": "Sarah M.",
+        "location": "California, USA",
+        "rating": 5,
+        "text": "After just a few weeks of taking Mitolyn, I noticed a huge boost in my daily energy. I feel lighter, more focused, and the stubborn weight finally started coming off. Highly recommend this supplement!",
+        "verified": true
+      },
+      {
+        "id": 2,
+        "name": "James R.",
+        "location": "Texas, USA",
+        "rating": 5,
+        "text": "I’ve tried countless supplements for weight loss, but nothing worked until Mitolyn. Not only did it help with fat loss, but I also feel sharper mentally. A real game-changer.",
+        "verified": true
+      },
+
+      {
+        "id": 3,
+        "name": "Anjalina S.",
+        "location": "California, USA",
+        "rating": 5,
+        "text": "I started using ProDentim about three weeks ago, and the results are amazing. My gums feel healthier, bleeding has stopped, and my breath stays fresh all day. I’ve tried many dental supplements, but this is the only one that actually worked. Highly recommended!",
+        "verified": true
+      },
+      {
+        "id": 4,
+        "name": "Rick Smith",
+        "location": "Texas, USA",
+        "rating": 5,
+        "text": "ProDentim has completely changed my dental routine. I noticed a big reduction in plaque and sensitivity within the first month. My dentist even asked what I was using! This probiotic is definitely worth the money.",
+        "verified": true
+      },
+
+      {
+        "id": 5,
+        "name": "Rahul S.",
+        "location": "Mumbai, India",
+        "rating": 5,
+        "text": "I started using Sleep Lean because my sleep cycle was completely disturbed. Within a few days, I was sleeping deeper and waking up refreshed. After a few weeks, I noticed reduced cravings and gradual weight loss. It feels like a clean, natural sleep supplement.",
+        "verified": true
+      },
+      {
+        "id": 6,
+        "name": "Emily R.",
+        "location": "Austin, Texas, USA",
+        "rating": 5,
+        "text": "Sleep Lean helped me fall asleep faster without making me feel drowsy in the morning. My stress levels went down, and I slowly started losing weight without changing much in my routine. I like that it’s non-habit forming and gentle.",
+        "verified": true
+      },
+
+      {
+        "id": 7,
+        "name": "Sarah M.",
+        "location": "California, USA",
+        "rating": 5,
+        "text": "After a week of using BellyFlush, my bloating was almost gone. My stomach feels lighter and digestion is much better.",
+        "verified": true
+      },
+      {
+        "id": 8,
+        "name": "Daniel R.",
+        "location": "Texas, USA",
+        "rating": 5,
+        "text": "I’ve tried many gut cleanse products, but BellyFlush worked gently without cramps. I feel more comfortable daily.",
+        "verified": true
+      }
+    ]
+  }
+}

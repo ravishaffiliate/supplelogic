@@ -1,0 +1,1610 @@
+{
+    "products": {
+        "metolyn": {
+            "id": "metolyn",
+            "name": "Mitolyn",
+            "subtitle": "Paquete Básico",
+            "price": 59,
+            "originalPrice": 197,
+            "perBottleSuffix": "/Por botella",
+            "supply": "Suministro para 30 días",
+            "rating": 4.9,
+            "reviews": 2847,
+            "image": "https://res.cloudinary.com/ddywjrr08/image/upload/v1758422485/mitolyn-bottle_dj1mxc.webp",
+            "gallery": [
+                "https://res.cloudinary.com/ddywjrr08/image/upload/v1758422485/mitolyn-bottle_dj1mxc.webp",
+                "https://res.cloudinary.com/ddywjrr08/image/upload/v1758422485/mitolyn-3-bottles_jtgdh8.png",
+                "https://res.cloudinary.com/ddywjrr08/image/upload/v1758422492/mitolyn-offer_azyjj3.png"
+            ],
+            "badges": [
+                {
+                    "text": "Básico",
+                    "color": "bg-blue-500"
+                },
+                {
+                    "text": "Garantía de 90 días",
+                    "color": "bg-emerald-600"
+                },
+                {
+                    "text": "Instalación registrada ante la FDA",
+                    "color": "bg-gray-900"
+                }
+            ],
+            "affiliateUrl": "https://39390fnq-9hr1w8auptd0m1z8y.hop.clickbank.net/?&traffic_source=website",
+            "description": "Si te sientes con poca energía, luchas por perder ese peso rebelde o lidias con la fatiga diaria, tus mitocondrias podrían ser la causa raíz. Estas pequeñas centrales eléctricas dentro de tus células son responsables de la producción de energía y el metabolismo. Mitolyn es una fórmula revolucionaria diseñada para restaurar la salud mitocondrial, mejorar la quema de grasa y aumentar la vitalidad general. Respaldado por reseñas positivas de Mitolyn y en el que confían miles de personas, este potente suplemento ofrece una forma natural de recuperar tu energía, enfoque y confianza.",
+            "whyChoose": [
+                "Formulado científicamente para apoyar la salud mitocondrial",
+                "Promueve los beneficios naturales de Mitolyn para la pérdida de peso",
+                "Mejora el enfoque, la memoria y la claridad mental",
+                "Mejora la energía celular y el metabolismo",
+                "Respaldado por una garantía de devolución de dinero de 90 días del sitio oficial de Mitolyn"
+            ],
+            "whatIs": "El suplemento Mitolyn es una fórmula de salud premium que combate la disfunción mitocondrial, un factor oculto detrás de la fatiga, el aumento de peso rebelde y el metabolismo lento. Al optimizar la forma en que tus células producen energía, Mitolyn ayuda a restaurar el equilibrio en tu cuerpo, facilitando mantenerte activo, perder kilos de más y disfrutar de agudeza mental.",
+            "howItWorks": [
+                "Reactivación de la función mitocondrial: apoyando una mejor producción de energía celular.",
+                "Impulso del metabolismo: ayudando en la descomposición de grasas y el control natural del peso.",
+                "Mejora del flujo sanguíneo y la entrega de nutrientes: ayudando a tus células a rendir al máximo.",
+                "Apoyo a la función cerebral: reduciendo la fatiga mental y mejorando el enfoque."
+            ],
+            "benefits": [
+                "Aumenta la energía natural y la resistencia",
+                "Apoya una pérdida de peso saludable y sostenible con Mitolyn",
+                "Mejora el enfoque, la memoria y la salud cerebral",
+                "Promueve la vitalidad juvenil y la renovación celular",
+                "Reduce la fatiga y el aletargamiento",
+                "100% natural, seguro y no crea hábito"
+            ],
+            "ingredients": [
+                {
+                    "name": "Coenzima Q10 (CoQ10)",
+                    "note": "Aumenta la energía mitocondrial y reduce la fatiga"
+                },
+                {
+                    "name": "Resveratrol",
+                    "note": "Apoya el antienvejecimiento y la reparación celular"
+                },
+                {
+                    "name": "Extracto de Té Verde",
+                    "note": "Promueve la quema de grasa y el metabolismo"
+                },
+                {
+                    "name": "Ácido Alfa Lipoico",
+                    "note": "Un poderoso antioxidante que mejora la eficiencia energética"
+                },
+                {
+                    "name": "Otros nutrientes de apoyo",
+                    "note": "Diseñados para mejorar la pérdida de peso y la energía de forma natural"
+                }
+            ],
+            "howToUse": [
+                "Tomar 1 cápsula diaria con un vaso de agua",
+                "Se recomienda tomar por la mañana con alimentos",
+                "Mantenerse hidratado durante todo el día"
+            ],
+            "bonuses": [
+                {
+                    "title": "Detox de inicio rápido en 1 día (Digital)",
+                    "image": "/images/bonus-detox.jpeg"
+                },
+                {
+                    "title": "Renuévate (Digital)",
+                    "image": "/images/bonus-renew.jpeg"
+                }
+            ],
+            "trust": [
+                {
+                    "image": "https://res.cloudinary.com/ddywjrr08/image/upload/v1758422484/fda-approved_jrawwr.webp",
+                    "alt": "Instalación registrada ante la FDA"
+                },
+                {
+                    "image": "https://res.cloudinary.com/ddywjrr08/image/upload/v1758422485/gmp-certified_z81hqh.webp",
+                    "alt": "Certificado GMP"
+                },
+                {
+                    "image": "https://res.cloudinary.com/ddywjrr08/image/upload/v1758422485/made-in-usa_go4j19.webp",
+                    "alt": "Hecho en EE. UU."
+                },
+                {
+                    "image": "https://res.cloudinary.com/ddywjrr08/image/upload/v1758422491/natural_dpkfxs.webp",
+                    "alt": "100% Natural"
+                }
+            ],
+            "pros": [
+                "Fórmula libre de estimulantes que apoya energía constante, enfoque y metabolismo.",
+                "Ataca la salud mitocondrial: aborda la raíz de la baja energía y la quema lenta de grasa.",
+                "Respaldado por muchas reseñas positivas de Mitolyn de usuarios reales.",
+                "Fabricado en instalaciones registradas ante la FDA y certificadas por GMP.",
+                "Garantía de devolución de dinero de 90 días a través del sitio oficial de Mitolyn.",
+                "Los paquetes de oferta y descuentos frecuentes de Mitolyn hacen que el uso de varios meses sea más asequible."
+            ],
+            "cons": [
+                "Los resultados varían; los mejores resultados suelen requerir de 6 a 8 semanas de uso constante.",
+                "Precio premium en comparación con vitaminas genéricas.",
+                "Vendido solo en línea (principalmente a través del sitio oficial de Mitolyn).",
+                "La evidencia se basa principalmente en los ingredientes; ensayos clínicos limitados específicos del producto.",
+                "No recomendado para mujeres embarazadas/lactantes o personas con ciertas condiciones sin orientación médica."
+            ],
+            "faqs": [
+                {
+                    "q": "¿Para qué se utiliza Mitolyn?",
+                    "a": "Mitolyn está diseñado para mejorar la función mitocondrial, aumentar la energía, mejorar el enfoque y apoyar la pérdida de peso natural."
+                },
+                {
+                    "q": "¿Dónde puedo comprar Mitolyn?",
+                    "a": "El lugar más seguro para realizar pedidos es a través del sitio web oficial de Mitolyn, que ofrece botellas genuinas y una garantía de devolución de dinero de 90 días."
+                },
+                {
+                    "q": "¿Cuánto tiempo se tarda en ver resultados?",
+                    "a": "La mayoría de los usuarios notan mejoras en la energía y el enfoque en 2-4 semanas, mientras que los beneficios de pérdida de peso de Mitolyn pueden tardar de 6-8 semanas con un uso constante."
+                },
+                {
+                    "q": "¿Es seguro usar Mitolyn?",
+                    "a": "Sí, Mitolyn está hecho con ingredientes naturales y se considera seguro. Sin embargo, si estás bajo medicación, consulta a tu médico antes de usarlo."
+                },
+                {
+                    "q": "¿Mitolyn realmente funciona para bajar de peso?",
+                    "a": "Sí, al mejorar la eficiencia mitocondrial, Mitolyn ayuda a tu cuerpo a quemar grasa de manera más efectiva, facilitando el control del peso."
+                },
+                {
+                    "q": "¿Existe una política de reembolso?",
+                    "a": "Sí, cada pedido del sitio oficial de Mitolyn viene con una garantía de devolución de dinero de 90 días."
+                },
+                {
+                    "q": "¿Hay ofertas de venta de Mitolyn disponibles?",
+                    "a": "Sí, el sitio web oficial de Mitolyn a menudo ofrece descuentos, ofertas por volumen y envíos gratuitos."
+                }
+            ],
+            "seo": {
+                "title": "Suplemento Mitolyn – Reseñas, Beneficios y Pérdida de Peso",
+                "description": "Cómo el suplemento Mitolyn apoya la pérdida de peso, aumenta la energía y mejora el metabolismo. Lee reseñas de Mitolyn y aprovecha la oferta oficial.",
+                "keywords": [
+                    "mitolyn",
+                    "suplemento mitolyn",
+                    "reseñas mitolyn",
+                    "mitolyn pérdida de peso",
+                    "mitolyn oferta",
+                    "mitolyn oficial"
+                ]
+            },
+            "productReviews": [
+                {
+                    "id": 1,
+                    "name": "Sarah M.",
+                    "location": "California, EE. UU.",
+                    "rating": 5,
+                    "text": "Después de solo unas semanas de tomar Mitolyn, noté un gran aumento en mi energía diaria. Me siento más ligera, más concentrada y el peso rebelde finalmente comenzó a bajar. ¡Recomiendo mucho este suplemento!",
+                    "verified": true
+                },
+                {
+                    "id": 2,
+                    "name": "James R.",
+                    "location": "Texas, EE. UU.",
+                    "rating": 5,
+                    "text": "He probado innumerables suplementos para perder peso, pero nada funcionó hasta Mitolyn. No solo me ayudó con la pérdida de grasa, sino que también me siento más agudo mentalmente. Un verdadero cambio de juego.",
+                    "verified": true
+                },
+                {
+                    "id": 3,
+                    "name": "Linda P.",
+                    "location": "Florida, EE. UU.",
+                    "rating": 5,
+                    "text": "Al principio era escéptica, pero Mitolyn ha superado mis expectativas. Más energía, mejor estado de ánimo y ya he perdido 12 libras en 2 meses. Lo mejor es que se siente natural.",
+                    "verified": true
+                }
+            ]
+        },
+        "prodentim": {
+            "id": "prodentim",
+            "name": "ProDentim",
+            "subtitle": "Paquete Básico",
+            "price": 49,
+            "originalPrice": 99,
+            "perBottleSuffix": "/Por botella",
+            "supply": "Suministro para 30 días",
+            "rating": 4.9,
+            "reviews": 2847,
+            "image": "https://res.cloudinary.com/dpqnfjpdw/image/upload/v1765645308/ravish/ProDentim-main-1--1-_gnicns.png",
+            "gallery": [
+                "https://res.cloudinary.com/dpqnfjpdw/image/upload/v1765645059/prodentim-supplement_yljv2j.webp",
+                "https://res.cloudinary.com/dpqnfjpdw/image/upload/v1765645306/ravish/prodentim-6-bottles-317x878_l2r9i7.png",
+                "https://res.cloudinary.com/dpqnfjpdw/image/upload/v1765645311/ravish/prodentim-official-website-993x720_s4yrzn.webp",
+                "https://res.cloudinary.com/dpqnfjpdw/image/upload/v1765645309/ravish/prodentim-money-back-guarantee-612x612_kebi7n.png"
+            ],
+            "badges": [
+                {
+                    "text": "Básico",
+                    "color": "bg-blue-500"
+                },
+                {
+                    "text": "Garantía de 60 días",
+                    "color": "bg-emerald-600"
+                },
+                {
+                    "text": "Instalación registrada ante la FDA",
+                    "color": "bg-gray-900"
+                }
+            ],
+            "affiliateUrl": "https://0a98begum1on1vckxni-ylxdc3.hop.clickbank.net/?&traffic_source=website",
+            "description": "Si buscas una forma natural de mejorar la salud de tus encías, tener un aliento fresco, fortalecer el esmalte y mejorar la higiene dental general, ProDentim es la fórmula líder en la que confían en todo el mundo. A diferencia de los productos dentales comunes que se enfocan solo en la limpieza superficial, el probiótico ProDentim trabaja desde el interior de tu boca, atacando la causa raíz de los problemas dentales: el desequilibrio de las bacterias orales buenas y malas. Esta página contiene todo lo que necesitas saber antes de comprar ProDentim, consultar reseñas o visitar el sitio oficial de ProDentim.",
+            "whyChoose": [
+                "La mayor fuerza probiótica con 3.5 mil millones de UFC",
+                "Cepas científicamente respaldadas para la salud bucal",
+                "Fórmula natural para un aliento fresco",
+                "Ingredientes aprobados por dentistas",
+                "Respaldado por miles de reseñas positivas y una garantía de devolución de dinero de 60 días"
+            ],
+            "whatIs": "ProDentim es una fórmula probiótica oral única diseñada para crear un ambiente más saludable en tu boca. Contiene 3.5 mil millones de UFC de probióticos clínicamente probados, lo que lo convierte en uno de los mejores probióticos dentales disponibles hoy en día. Ayuda a: fortalecer encías, blanqueamiento dental, aliento fresco, control de placa, protección del esmalte y equilibrio del microbioma oral. Esto lo convierte en el suplemento dental en el que los usuarios de ProDentim confían para el cuidado dental a largo plazo.",
+            "howItWorks": [
+                "Restaura el equilibrio de las bacterias buenas en tu boca para combatir las cepas dañinas.",
+                "Apoya la salud de las encías reduciendo la inflamación y previniendo infecciones.",
+                "Promueve la limpieza y el blanqueamiento dental natural reduciendo la placa y las manchas.",
+                "Elimina el mal aliento desde la fuente con probióticos que combaten los olores.",
+                "Fortalece el esmalte mediante la remineralización y el soporte mineral."
+            ],
+            "benefits": [
+                "Fortalece los dientes y protege el esmalte",
+                "Mejora la salud de las encías",
+                "Elimina el mal aliento de forma natural",
+                "Promueve la limpieza dental natural",
+                "Equilibra el microbioma oral",
+                "100% natural, seguro y libre de transgénicos (non-GMO)"
+            ],
+            "ingredients": [
+                {
+                    "name": "Lactobacillus Paracasei",
+                    "note": "Apoya la salud de las encías"
+                },
+                {
+                    "name": "Lactobacillus Reuteri",
+                    "note": "Reduce la placa y las bacterias dañinas"
+                },
+                {
+                    "name": "Lactobacillus Salivarius",
+                    "note": "Refresca el aliento y apoya la respuesta inflamatoria"
+                },
+                {
+                    "name": "Hierbabuena y Menta",
+                    "note": "Aliento fresco y soporte antibacteriano"
+                },
+                {
+                    "name": "Fibra de inulina",
+                    "note": "Alimento para las bacterias buenas"
+                },
+                {
+                    "name": "Ácido Málico",
+                    "note": "Promueve el blanqueamiento dental natural"
+                },
+                {
+                    "name": "Fosfato tricálcico",
+                    "note": "Mineral para fortalecer el esmalte"
+                }
+            ],
+            "howToUse": [
+                "Tomar una tableta masticable suave diariamente, preferiblemente por la mañana.",
+                "Dejar que se disuelva en la boca para una mejor absorción de los probióticos.",
+                "No tragar entera; permitir la disolución completa."
+            ],
+            "bonuses": [
+                {
+                    "title": "Dientes blancos de Hollywood en casa (Digital)",
+                    "image": "/images/bonus-teeth-whitening.jpeg"
+                },
+                {
+                    "title": "Respira tranquilo (Digital)",
+                    "image": "/images/bonus-breathe-easy.jpeg"
+                }
+            ],
+            "trust": [
+                {
+                    "image": "https://res.cloudinary.com/ddywjrr08/image/upload/v1758422484/fda-approved_jrawwr.webp",
+                    "alt": "Instalación registrada ante la FDA"
+                },
+                {
+                    "image": "https://res.cloudinary.com/ddywjrr08/image/upload/v1758422485/gmp-certified_z81hqh.webp",
+                    "alt": "Certificado GMP"
+                },
+                {
+                    "image": "https://res.cloudinary.com/ddywjrr08/image/upload/v1758422485/made-in-usa_go4j19.webp",
+                    "alt": "Hecho en EE. UU."
+                },
+                {
+                    "image": "https://res.cloudinary.com/ddywjrr08/image/upload/v1758422491/natural_dpkfxs.webp",
+                    "alt": "100% Natural"
+                }
+            ],
+            "pros": [
+                "El recuento de UFC más alto para un equilibrio efectivo del microbioma oral.",
+                "Cepas clínicamente probadas que atacan la salud de las encías, el aliento y el esmalte.",
+                "Ingredientes naturales sin químicos agresivos ni transgénicos.",
+                "Reseñas positivas de ProDentim de miles de usuarios verificados.",
+                "Fabricado en instalaciones registradas ante la FDA y certificadas por GMP.",
+                "Garantía de devolución de dinero de 60 días a través del sitio oficial de ProDentim.",
+                "Formato masticable para un uso diario fácil y una mejor absorción."
+            ],
+            "cons": [
+                "Los resultados pueden variar; los beneficios óptimos se ven después de 2-3 meses de uso.",
+                "Solo disponible en línea a través del sitio web oficial de ProDentim.",
+                "Precio premium en comparación con los enjuagues bucales estándar.",
+                "No apto para menores de 18 años sin consulta.",
+                "Disponibilidad limitada durante períodos de alta demanda."
+            ],
+            "faqs": [
+                {
+                    "q": "¿Qué es ProDentim?",
+                    "a": "ProDentim es un suplemento probiótico avanzado para la salud bucal que contiene 3.5 mil millones de UFC de bacterias beneficiosas. Ayuda a mejorar la salud de las encías, fortalecer el esmalte, reducir la placa y refrescar el aliento de forma natural."
+                },
+                {
+                    "q": "¿Cómo funciona ProDentim?",
+                    "a": "ProDentim restaura el equilibrio de las bacterias buenas en tu boca. Estos probióticos ayudan a combatir las bacterias dañinas, apoyan encías más saludables, protegen el esmalte y promueven un aliento fresco duradero. Por eso se considera uno de los mejores probióticos para dientes y encías."
+                },
+                {
+                    "q": "¿Es seguro usar ProDentim?",
+                    "a": "Sí. ProDentim está hecho con ingredientes naturales, libre de transgénicos, libre de químicos y fabricado en una instalación registrada ante la FDA y certificada por GMP. Es seguro para uso diario."
+                },
+                {
+                    "q": "¿Cómo tomo ProDentim?",
+                    "a": "Toma una tableta masticable diariamente por la mañana. Deja que se disuelva en tu boca para maximizar la absorción de los probióticos."
+                },
+                {
+                    "q": "¿Dónde puedo comprar ProDentim?",
+                    "a": "Solo debes comprar ProDentim en el sitio web oficial para evitar productos falsos o no autorizados. Busca 'comprar ProDentim', 'pedir ProDentim' o visita el enlace oficial."
+                },
+                {
+                    "q": "¿Realmente ProDentim ayuda con los problemas de encías?",
+                    "a": "Sí. Las cepas probióticas en ProDentim, como L. paracasei y L. reuteri, han demostrado clínicamente que apoyan la salud de las encías, reducen la inflamación y previenen el crecimiento de bacterias dañinas."
+                },
+                {
+                    "q": "¿Puede ProDentim ayudar con el mal aliento?",
+                    "a": "Absolutamente. ProDentim contiene bacterias beneficiosas que combaten los microbios causantes del mal olor. Los usuarios reportan un aliento notablemente más fresco en pocos días."
+                },
+                {
+                    "q": "¿ProDentim blanquea los dientes?",
+                    "a": "Aunque ProDentim no es un producto blanqueador, los probióticos ayudan a equilibrar el pH oral, reducir manchas y apoyar el blanqueamiento dental natural con el tiempo."
+                },
+                {
+                    "q": "¿Hay efectos secundarios?",
+                    "a": "ProDentim no tiene efectos secundarios reportados. Al ser natural y basado en probióticos, la mayoría de los usuarios lo toleran bien."
+                },
+                {
+                    "q": "¿Cuánto tiempo tardaré en ver resultados?",
+                    "a": "La mayoría de los usuarios notan un aliento más fresco en 3-5 días y una mejora en la salud de encías/dientes en 2-4 semanas. Los mejores resultados se obtienen con 2-3 meses de uso constante."
+                },
+                {
+                    "q": "¿Es ProDentim el mejor probiótico oral?",
+                    "a": "Sí. ProDentim está ampliamente clasificado entre los mejores probióticos dentales y orales debido a su alto recuento de UFC, cepas potentes y resultados reales de los clientes."
+                },
+                {
+                    "q": "¿Puedo tomar ProDentim con otros suplementos?",
+                    "a": "Sí. ProDentim es seguro de combinar con otros suplementos o medicamentos, pero puedes consultar a tu médico si tienes inquietudes médicas."
+                },
+                {
+                    "q": "¿Existe una garantía de devolución de dinero?",
+                    "a": "Sí, el sitio oficial de ProDentim ofrece una garantía de satisfacción del 100%, asegurando que tu compra sea libre de riesgo."
+                },
+                {
+                    "q": "¿Quién debería usar ProDentim?",
+                    "a": "Cualquier persona con: sensibilidad de encías, mal aliento, acumulación de placa, esmalte débil, problemas dentales frecuentes, boca seca o que busque los mejores probióticos para la salud bucal."
+                },
+                {
+                    "q": "¿Es ProDentim apto para adultos de todas las edades?",
+                    "a": "Sí. ProDentim está diseñado para adultos de todas las edades que desean mejorar su salud bucal y dental de forma natural."
+                }
+            ],
+            "seo": {
+                "title": "ProDentim – El Mejor Probiótico Oral para Dientes y Encías | Oficial",
+                "description": "Compra ProDentim en el sitio web oficial. El probiótico oral #1 para dientes, encías, aliento fresco y salud del esmalte. Lee reseñas y pide hoy.",
+                "keywords": [
+                    "prodentim",
+                    "comprar prodentim",
+                    "pedir prodentim",
+                    "reseñas prodentim",
+                    "sitio oficial prodentim",
+                    "probiótico prodentim",
+                    "suplemento dental prodentim",
+                    "cuidado dental prodentim",
+                    "mejores probióticos para dientes y encías",
+                    "mejores probióticos dentales",
+                    "mejores probióticos orales"
+                ]
+            },
+            "productReviews": [
+                {
+                    "id": 1,
+                    "name": "Anjalina S.",
+                    "location": "Nueva York, EE. UU.",
+                    "rating": 5,
+                    "text": "Empecé a usar ProDentim hace unas tres semanas y los resultados son increíbles. Mis encías se sienten más sanas, el sangrado se ha detenido y mi aliento se mantiene fresco todo el día. He probado muchos suplementos dentales, pero este es el único que realmente funcionó. ¡Muy recomendado!",
+                    "verified": true
+                },
+                {
+                    "id": 2,
+                    "name": "Rick Smith.",
+                    "location": "Los Ángeles, EE. UU.",
+                    "rating": 5,
+                    "text": "ProDentim ha cambiado completamente mi rutina dental. Noté una gran reducción en la placa y la sensibilidad durante el primer mes. ¡Incluso mi dentista me preguntó qué estaba usando! Este probiótico definitivamente vale la pena.",
+                    "verified": true
+                },
+                {
+                    "id": 3,
+                    "name": "Sofia V.",
+                    "location": "Miami, EE. UU.",
+                    "rating": 5,
+                    "text": "Compré ProDentim después de leer tantas buenas reseñas y me alegro de haberlo hecho. Mis dientes se ven más limpios, mi aliento es más fresco y mis encías se sienten más fuertes que nunca. Acabo de pedir otro paquete de 3 botellas. ¡Me encanta este producto!",
+                    "verified": true
+                }
+            ]
+        },
+        "sleep-lean": {
+            "id": "sleep-lean",
+            "name": "Sleep Lean",
+            "subtitle": "Paquete Básico",
+            "price": 39,
+            "originalPrice": 197,
+            "perBottleSuffix": "/Por botella",
+            "supply": "Suministro para 30 días",
+            "rating": 4.9,
+            "reviews": 2847,
+            "image": "https://res.cloudinary.com/dpqnfjpdw/image/upload/v1766323389/sleep-lean-supplement_naj8ag.png",
+            "gallery": [
+                "https://res.cloudinary.com/dpqnfjpdw/image/upload/v1766323389/sleep-lean-supplement_naj8ag.png",
+                "https://res.cloudinary.com/dpqnfjpdw/image/upload/v1766323389/sleep-lean-price-972x668_axiqb9.webp",
+                "https://res.cloudinary.com/dpqnfjpdw/image/upload/v1766323387/sleep-lean-6-bottles.png-596x324_f29cvg.png",
+                "https://res.cloudinary.com/dpqnfjpdw/image/upload/v1766323387/sleep-lean-buy.png-352x478_ettzat.png"
+            ],
+            "badges": [
+                {
+                    "text": "Básico",
+                    "color": "bg-blue-500"
+                },
+                {
+                    "text": "Garantía de 60 días",
+                    "color": "bg-emerald-600"
+                },
+                {
+                    "text": "Instalación registrada ante la FDA",
+                    "color": "bg-gray-900"
+                }
+            ],
+            "affiliateUrl": "https://9fe84fnru1my4rbqz7qhx3oecj.hop.clickbank.net/?&traffic_source=website",
+            "description": "¿Luchas por perder peso a pesar de la dieta y el ejercicio? El verdadero problema puede ser la mala calidad del sueño. Sleep Lean™ es un suplemento de sueño nocturno avanzado diseñado para ayudar a tu cuerpo a quemar grasa mientras duermes de forma natural. A diferencia de las pastillas para adelgazar basadas en estimulantes, Sleep Lean mejora el sueño profundo y reparador, activando tu metabolismo, equilibrando las hormonas quema-grasa y reduciendo los antojos nocturnos. Si buscas uno de los mejores suplementos para perder peso que apoye un mejor sueño y resultados a largo plazo, Sleep Lean ofrece una solución respaldada por la ciencia.",
+            "whyChoose": [
+                "Apoya el sueño profundo e ininterrumpido para la quema natural de grasa",
+                "Fórmula libre de estimulantes que equilibra hormonas y reduce antojos",
+                "Promueve energía renovada y metabolismo sin aturdimiento",
+                "No crea hábito y está respaldado por resultados de usuarios reales",
+                "Garantía de devolución de dinero de 60 días del sitio oficial de Sleep Lean"
+            ],
+            "whatIs": "Sleep Lean es un suplemento de sueño nocturno y pérdida de peso diseñado para ayudar a tu cuerpo a quemar grasa mientras duermes. A diferencia de las pastillas para adelgazar comunes, Sleep Lean se enfoca en mejorar el sueño profundo, que juega un papel crítico en el metabolismo, el equilibrio hormonal y la pérdida de grasa. Al apoyar ciclos de sueño saludables, Sleep Lean ayuda a tu cuerpo a activar naturalmente los procesos de quema de grasa durante la noche.",
+            "howItWorks": [
+                "Regula los ciclos de sueño-vigilia para promover el sueño profundo REM",
+                "Equilibra hormonas como la leptina y grelina para una mejor oxidación de grasas",
+                "Reduce las hormonas del estrés para minimizar el almacenamiento de grasa abdominal",
+                "Mejora el metabolismo nocturno y la recuperación de nutrientes para una pérdida de peso sostenible"
+            ],
+            "benefits": [
+                "Apoya el sueño profundo e ininterrumpido",
+                "Ayuda a quemar grasa almacenada durante la noche",
+                "Reduce los antojos de comida tarde por la noche",
+                "Apoya un metabolismo saludable",
+                "Ayuda a equilibrar las hormonas del estrés",
+                "Promueve energía renovada por la mañana",
+                "No crea hábito y es libre de estimulantes"
+            ],
+            "ingredients": [
+                {
+                    "name": "Melatonina",
+                    "note": "Regula los ciclos de sueño-vigilia"
+                },
+                {
+                    "name": "Magnesio",
+                    "note": "Apoya la relajación y recuperación muscular"
+                },
+                {
+                    "name": "L-Teanina",
+                    "note": "Calma la mente y reduce el estrés"
+                },
+                {
+                    "name": "Extractos de plantas naturales",
+                    "note": "Apoyan el metabolismo y la oxidación de grasas"
+                }
+            ],
+            "howToUse": [
+                "Tomar una porción de Sleep Lean antes de acostarse",
+                "Usar consistentemente todas las noches",
+                "Evitar comidas pesadas y pantallas antes de dormir",
+                "Combinar con una dieta equilibrada y actividad ligera para mejores resultados"
+            ],
+            "bonuses": [
+                {
+                    "title": "Guía de Sueño Profundo (Digital)",
+                    "image": "/images/bonus-sleep-guide.jpeg"
+                },
+                {
+                    "title": "Recetas Potenciadoras del Metabolismo (Digital)",
+                    "image": "/images/bonus-recipes.jpeg"
+                }
+            ],
+            "trust": [
+                {
+                    "image": "https://res.cloudinary.com/ddywjrr08/image/upload/v1758422484/fda-approved_jrawwr.webp",
+                    "alt": "Instalación registrada ante la FDA"
+                },
+                {
+                    "image": "https://res.cloudinary.com/ddywjrr08/image/upload/v1758422485/gmp-certified_z81hqh.webp",
+                    "alt": "Certificado GMP"
+                },
+                {
+                    "image": "https://res.cloudinary.com/ddywjrr08/image/upload/v1758422485/made-in-usa_go4j19.webp",
+                    "alt": "Hecho en EE. UU."
+                },
+                {
+                    "image": "https://res.cloudinary.com/ddywjrr08/image/upload/v1758422491/natural_dpkfxs.webp",
+                    "alt": "100% Natural"
+                }
+            ],
+            "pros": [
+                "Se enfoca en el sueño como la clave para la pérdida de peso natural y el equilibrio hormonal",
+                "Libre de estimulantes, sin nerviosismo ni aturdimiento matutino",
+                "Respaldado por reseñas positivas de Sleep Lean de usuarios reales",
+                "Fabricado en instalaciones registradas ante la FDA y certificadas por GMP",
+                "Garantía de devolución de dinero de 60 días a través del sitio oficial de Sleep Lean",
+                "Ofertas frecuentes y descuentos en paquetes para suministros de varios meses"
+            ],
+            "cons": [
+                "Los resultados varían; mejores resultados tras 4–6 semanas de uso constante",
+                "Precio premium en comparación con ayudas para dormir básicas",
+                "Vendido solo en línea a través del sitio web oficial de Sleep Lean",
+                "Ensayos clínicos limitados en la fórmula completa; beneficios derivados de los ingredientes",
+                "Consultar al médico si está embarazada, amamantando o tomando medicamentos para dormir"
+            ],
+            "faqs": [
+                {
+                    "q": "¿Es Sleep Lean una pastilla para dormir?",
+                    "a": "No, es un suplemento natural de apoyo al sueño que también promueve la pérdida de grasa."
+                },
+                {
+                    "q": "¿Cuánto tiempo se tarda en ver resultados?",
+                    "a": "Muchos usuarios reportan un mejor sueño en pocos días y resultados de pérdida de peso en unas pocas semanas."
+                },
+                {
+                    "q": "¿Puedo tomar Sleep Lean todas las noches?",
+                    "a": "Sí, está diseñado para uso diario."
+                },
+                {
+                    "q": "¿Crea dependencia Sleep Lean?",
+                    "a": "No, la fórmula no crea hábito."
+                },
+                {
+                    "q": "¿Se puede usar Sleep Lean con otros suplementos?",
+                    "a": "Sí, generalmente se puede usar junto con la mayoría de las vitaminas y suplementos. Sin embargo, si ya toma medicamentos para dormir u otros productos para perder peso, es mejor consultar a un profesional de la salud."
+                },
+                {
+                    "q": "¿Sleep Lean me hará sentir somnoliento a la mañana siguiente?",
+                    "a": "No, está diseñado para apoyar los ciclos naturales del sueño. La mayoría de los usuarios reportan despertar renovados y con energía sin aturdimiento matutino."
+                },
+                {
+                    "q": "¿Es Sleep Lean adecuado para hombres y mujeres?",
+                    "a": "Sí, está formulado tanto para hombres como para mujeres que desean mejorar la calidad del sueño y apoyar la pérdida de peso saludable."
+                },
+                {
+                    "q": "¿Necesito seguir una dieta estricta mientras uso Sleep Lean?",
+                    "a": "No se requiere una dieta estricta. Sin embargo, para mejores resultados, funciona bien cuando se combina con una nutrición equilibrada y actividad física ligera."
+                },
+                {
+                    "q": "¿Cuánto tiempo debo usar Sleep Lean para ver todos los beneficios?",
+                    "a": "Aunque se nota una mejora en el sueño en pocos días, se recomienda el uso constante durante varias semanas para experimentar todos los beneficios de pérdida de peso y apoyo metabólico."
+                }
+            ],
+            "seo": {
+                "title": "Sitio Oficial Sleep Lean™ | Suplemento Nocturno para Perder Peso",
+                "description": "Sleep Lean es un suplemento natural nocturno para dormir y perder peso. Mejora el sueño profundo, acelera el metabolismo y quema grasa mientras duermes.",
+                "keywords": [
+                    "Sleep Lean",
+                    "reseñas Sleep Lean",
+                    "sitio oficial Sleep Lean",
+                    "comprar Sleep Lean",
+                    "oferta Sleep Lean",
+                    "descuento Sleep Lean",
+                    "suplementos para dormir",
+                    "mejores suplementos de sueño",
+                    "mejores suplementos para perder peso",
+                    "suplemento quema grasa nocturno",
+                    "perder peso mientras duermes"
+                ]
+            },
+            "productReviews": [
+                {
+                    "id": 1,
+                    "name": "Rahul S.",
+                    "location": "Mumbai, India",
+                    "rating": 5,
+                    "text": "Empecé a usar Sleep Lean porque mi ciclo de sueño estaba completamente alterado. En pocos días, estaba durmiendo más profundamente y despertando renovado. Después de unas semanas, noté menos antojos y una pérdida de peso gradual. Se siente como un suplemento de sueño limpio y natural.",
+                    "verified": true
+                },
+                {
+                    "id": 2,
+                    "name": "Emily R.",
+                    "location": "Austin, Texas, EE. UU.",
+                    "rating": 5,
+                    "text": "Sleep Lean me ayudó a conciliar el sueño más rápido sin hacerme sentir somnolienta por la mañana. Mis niveles de estrés bajaron y empecé a perder peso lentamente sin cambiar mucho mi rutina. Me gusta que no crea hábito.",
+                    "verified": true
+                },
+                {
+                    "id": 3,
+                    "name": "David M.",
+                    "location": "Londres, Reino Unido",
+                    "rating": 5,
+                    "text": "He probado múltiples suplementos para dormir, pero Sleep Lean funcionó mejor para mí. Mi calidad de sueño mejoró significativamente y dejé de picar comida por la noche. Definitivamente uno de los mejores suplementos que he usado.",
+                    "verified": true
+                }
+            ]
+        },
+        "bellyflush": {
+            "id": "bellyflush",
+            "name": "BellyFlush",
+            "subtitle": "Paquete Básico",
+            "price": 33,
+            "originalPrice": 149,
+            "perBottleSuffix": "/Por botella",
+            "supply": "Suministro para 30 días",
+            "rating": 4.9,
+            "reviews": 2847,
+            "image": "https://res.cloudinary.com/dpqnfjpdw/image/upload/v1766323113/bellyflush/BellyFlush-Bottle-Graphic-500px-1_lihmwp.png",
+            "gallery": [
+                "https://res.cloudinary.com/dpqnfjpdw/image/upload/v1766323113/bellyflush/BellyFlush-Bottle-Graphic-500px-1_lihmwp.png",
+                "https://res.cloudinary.com/dpqnfjpdw/image/upload/v1766323119/bellyflush/bellyflush-productmention_sjvf1p.png",
+                "https://res.cloudinary.com/dpqnfjpdw/image/upload/v1766323112/bellyflush/bellyflush-price_aikbkw.png",
+                "https://res.cloudinary.com/dpqnfjpdw/image/upload/v1766323112/bellyflush/bellyflush-aff-productimg02_zdbfdp.png",
+                "https://res.cloudinary.com/dpqnfjpdw/image/upload/v1766323112/bellyflush/bellyflush-aff-productimg03_ghepq7.png",
+                "https://res.cloudinary.com/dpqnfjpdw/image/upload/v1766323113/bellyflush/image_dlnofb.webp"
+            ],
+            "badges": [
+                {
+                    "text": "Básico",
+                    "color": "bg-blue-500"
+                },
+                {
+                    "text": "Garantía de 60 días",
+                    "color": "bg-emerald-600"
+                },
+                {
+                    "text": "Instalación registrada ante la FDA",
+                    "color": "bg-gray-900"
+                }
+            ],
+            "affiliateUrl": "https://4b196jnlxefz5qf6q5zov4fs8k.hop.clickbank.net/?&traffic_source=website",
+            "description": "BellyFlush es un suplemento natural de apoyo digestivo diseñado para ayudar a limpiar tu intestino, reducir la hinchazón abdominal rebelde y apoyar el control de peso saludable. Al enfocarse en la mala digestión y la acumulación de toxinas, los suplementos BellyFlush buscan mejorar la regularidad intestinal y promover un vientre más plano y ligero, sin laxantes agresivos ni métodos de desintoxicación extremos. En esta reseña detallada de BellyFlush, exploraremos cómo funciona, sus ingredientes, beneficios y si vale la pena comprarlo en el sitio web oficial.",
+            "whyChoose": [
+                "Limpieza intestinal suave y natural sin laxantes agresivos",
+                "Ataca la hinchazón, los gases y el malestar digestivo desde la raíz",
+                "Apoya la regularidad intestinal y la absorción de nutrientes",
+                "Ingredientes de origen vegetal, sin transgénicos (non-GMO) para uso diario",
+                "Garantía de devolución de dinero de 60 días del sitio oficial de BellyFlush"
+            ],
+            "whatIs": "BellyFlush es un suplemento de apoyo digestivo natural diseñado para limpiar el intestino, reducir la hinchazón y promover un vientre más plano. Funciona apoyando una digestión saludable, mejorando la regularidad intestinal y ayudando al cuerpo a eliminar desechos y toxinas que pueden contribuir a la grasa abdominal persistente y al malestar. A diferencia de los laxantes químicos, utiliza ingredientes botánicos que apoyan la salud intestinal sin causar dependencia.",
+            "howItWorks": [
+                "Apoya movimientos intestinales suaves y regulares",
+                "Reduce gases, hinchazón y retención de líquidos",
+                "Ayuda a eliminar desechos del tracto digestivo",
+                "Mejora la absorción de nutrientes y el metabolismo para un mejor control del peso"
+            ],
+            "benefits": [
+                "Reduce la hinchazón abdominal y los gases",
+                "Apoya la limpieza intestinal suave",
+                "Mejora la digestión y la regularidad intestinal",
+                "Ayuda a reducir el peso por retención de líquidos",
+                "Promueve una sensación de vientre más plano y ligero",
+                "Apoya el bienestar digestivo general"
+            ],
+            "ingredients": [
+                {
+                    "name": "Raíz de Malvavisco",
+                    "note": "Calma el tracto digestivo"
+                },
+                {
+                    "name": "Cáscara Sagrada",
+                    "note": "Apoya la regularidad intestinal"
+                },
+                {
+                    "name": "Triphala",
+                    "note": "Limpiador digestivo tradicional"
+                },
+                {
+                    "name": "Arcilla de Bentonita",
+                    "note": "Ayuda a atrapar toxinas"
+                },
+                {
+                    "name": "Semilla de Hinojo",
+                    "note": "Reduce gases e hinchazón"
+                },
+                {
+                    "name": "Raíz de Regaliz",
+                    "note": "Apoya la salud del revestimiento intestinal"
+                }
+            ],
+            "howToUse": [
+                "Tomar 1–2 cápsulas diarias con agua",
+                "Preferiblemente tomar antes de acostarse",
+                "Beber mucha agua durante todo el día",
+                "Mantener una dieta equilibrada para resultados óptimos"
+            ],
+            "bonuses": [
+                {
+                    "title": "Guía de Salud Intestinal (Digital)",
+                    "image": "/images/bonus-gut-guide.jpeg"
+                },
+                {
+                    "title": "Recetas para el alivio de la hinchazón (Digital)",
+                    "image": "/images/bonus-recipes.jpeg"
+                }
+            ],
+            "trust": [
+                {
+                    "image": "https://res.cloudinary.com/ddywjrr08/image/upload/v1758422484/fda-approved_jrawwr.webp",
+                    "alt": "Instalación registrada ante la FDA"
+                },
+                {
+                    "image": "https://res.cloudinary.com/ddywjrr08/image/upload/v1758422485/gmp-certified_z81hqh.webp",
+                    "alt": "Certificado GMP"
+                },
+                {
+                    "image": "https://res.cloudinary.com/ddywjrr08/image/upload/v1758422485/made-in-usa_go4j19.webp",
+                    "alt": "Hecho en EE. UU."
+                },
+                {
+                    "image": "https://res.cloudinary.com/ddywjrr08/image/upload/v1758422491/natural_dpkfxs.webp",
+                    "alt": "100% Natural"
+                }
+            ],
+            "pros": [
+                "Se enfoca en la salud intestinal para reducir la hinchazón y mejorar la digestión",
+                "Fórmula natural, no crea hábito, sin calambres ni dependencia",
+                "Las reseñas positivas destacan un alivio rápido de la hinchazón",
+                "Fabricado en instalaciones registradas ante la FDA y certificadas por GMP",
+                "Garantía de devolución de dinero de 60 días a través del sitio oficial de BellyFlush",
+                "Descuentos en paquetes que hacen asequible el uso prolongado"
+            ],
+            "cons": [
+                "Los resultados pueden tardar 2–4 semanas para beneficios digestivos completos",
+                "No es un quemador de grasa directo; apoya la pérdida de peso mediante la salud intestinal",
+                "Solo disponible en línea en el sitio web oficial de BellyFlush",
+                "Consultar al médico para condiciones digestivas graves",
+                "Puede causar ajustes leves inicialmente en algunos usuarios"
+            ],
+            "faqs": [
+                {
+                    "q": "¿Cuánto tarda BellyFlush en funcionar?",
+                    "a": "La mayoría de los usuarios notan una reducción en la hinchazón en pocos días, con beneficios completos tras 2–4 semanas."
+                },
+                {
+                    "q": "¿Es BellyFlush un laxante?",
+                    "a": "No, es un suplemento de apoyo digestivo suave, no un laxante agresivo."
+                },
+                {
+                    "q": "¿Puede BellyFlush ayudar a perder peso?",
+                    "a": "Apoya la salud intestinal y reduce la hinchazón, lo que puede ayudar a mejorar los resultados de pérdida de peso."
+                },
+                {
+                    "q": "¿Hay efectos secundarios?",
+                    "a": "Cuando se usa según las indicaciones, los efectos secundarios son raros y leves."
+                },
+                {
+                    "q": "¿Puedo usar BellyFlush con otros suplementos?",
+                    "a": "Sí, pero consulte a un proveedor de salud si no está seguro."
+                }
+            ],
+            "seo": {
+                "title": "Sitio Oficial BellyFlush | El Mejor Suplemento para la Pérdida de Peso",
+                "description": "Compra BellyFlush en el sitio web oficial – un suplemento natural que apoya la digestión, reduce la hinchazón y promueve un vientre más plano.",
+                "keywords": [
+                    "BellyFlush",
+                    "suplementos BellyFlush",
+                    "reseñas BellyFlush",
+                    "sitio oficial BellyFlush",
+                    "comprar BellyFlush",
+                    "oferta BellyFlush",
+                    "descuento BellyFlush",
+                    "mejores suplementos para perder peso"
+                ]
+            },
+            "productReviews": [
+                {
+                    "id": 1,
+                    "name": "Sarah M.",
+                    "location": "California, EE. UU.",
+                    "rating": 5,
+                    "text": "Después de una semana de usar BellyFlush, mi hinchazón casi había desaparecido. Mi estómago se siente más ligero y la digestión es mucho mejor.",
+                    "verified": true
+                },
+                {
+                    "id": 2,
+                    "name": "Daniel R.",
+                    "location": "Texas, EE. UU.",
+                    "rating": 5,
+                    "text": "He probado muchos productos de limpieza intestinal, pero BellyFlush funcionó suavemente sin calambres. Me siento más cómodo a diario.",
+                    "verified": true
+                },
+                {
+                    "id": 3,
+                    "name": "Anita K.",
+                    "location": "Nueva York, EE. UU.",
+                    "rating": 4,
+                    "text": "Gran suplemento para la digestión. Noté menos gases y mejor regularidad en pocos días.",
+                    "verified": true
+                }
+            ]
+        },
+        "citrusburn": {
+            "id": "citrusburn",
+            "name": "CitrusBurn",
+            "subtitle": "Paquete Básico",
+            "price": 49,
+            "originalPrice": 58,
+            "perBottleSuffix": "/Por Botella",
+            "supply": "Suministro de 30 Días",
+            "rating": 4.9,
+            "reviews": 2847,
+            "image": "/assets/citrusburn/citrusburn.webp",
+            "gallery": [
+                "/assets/citrusburn/citrusburn.webp",
+                "/assets/citrusburn/citrus-burn-buy.png",
+                "/assets/citrusburn/citrus-burn-offer.png"],
+            "badges": [
+                {
+                    "text": "Básico",
+                    "color": "bg-blue-500"
+                },
+                {
+                    "text": "Garantía de 60 Días",
+                    "color": "bg-emerald-600"
+                },
+                {
+                    "text": "Instalación Registrada en la FDA",
+                    "color": "bg-gray-900"
+                }
+            ],
+            "affiliateUrl": "https://b04f5nmuo7ky5sa4vh1hz42jq0.hop.clickbank.net/?&traffic_source=website",
+            "description": "El suplemento CitrusBurn apoya la quema natural de grasa y el metabolismo. Lea reseñas de CitrusBurn, precio y compre CitrusBurn de manera segura hoy. CitrusBurn - Suplemento Natural CitrusBurn para Soporte de Peso Saludable. La gestión del peso se ha vuelto cada vez más desafiante debido a las dietas modernas, el estrés y el metabolismo ralentizado. Muchas personas luchan por quemar grasa obstinada incluso con ejercicio y control de calorías. CitrusBurn es un suplemento premium CitrusBurn diseñado para apoyar la quema natural de grasa y la salud metabólica utilizando ingredientes a base de plantas.",
+            "whyChoose": [
+                "Apoya procesos naturales de quema de grasa",
+                "Promueve un metabolismo saludable",
+                "Apoya niveles de energía sin caídas",
+                "Ayuda con la gestión de peso a largo plazo",
+                "Complementa rutinas de dieta y ejercicio"
+            ],
+            "whatIs": "CitrusBurn es un suplemento dietético formulado para apoyar un metabolismo saludable y la gestión del peso. A diferencia de estimulantes fuertes o soluciones dietéticas extremas, CitrusBurn se enfoca en apoyar los procesos naturales de quema de grasa del cuerpo. La fórmula utiliza compuestos derivados de cítricos e ingredientes naturales para ayudar al cuerpo a quemar grasa de manera más eficiente, lo que lo hace atractivo para adultos en los Estados Unidos que prefieren un enfoque equilibrado y sostenible para el soporte de peso.",
+            "howItWorks": [
+                "Apoya la Quema Natural de Grasa: CitrusBurn ayuda a activar vías metabólicas que asisten al cuerpo en convertir la grasa almacenada en energía utilizable.",
+                "Mejora la Eficiencia Metabólica: Al apoyar el metabolismo, CitrusBurn puede ayudar al cuerpo a quemar calorías de manera más efectiva durante todo el día.",
+                "Soporte de Peso a Base de Plantas: La fórmula está diseñada para trabajar suavemente con el cuerpo, sin depender de estimulantes fuertes."
+            ],
+            "benefits": [
+                "Apoyar procesos naturales de quema de grasa",
+                "Promover un metabolismo saludable",
+                "Apoyar niveles de energía sin caídas",
+                "Ayudar con la gestión de peso a largo plazo",
+                "Complementar rutinas de dieta y ejercicio"
+            ],
+            "ingredients": [
+                {
+                    "name": "Compuestos derivados de cítricos",
+                    "note": "Conocidos por su soporte metabólico"
+                },
+                {
+                    "name": "Extractos de plantas naturales",
+                    "note": "Apoyan el metabolismo de la grasa"
+                },
+                {
+                    "name": "Ingredientes elegidos por seguridad",
+                    "note": "Para uso a largo plazo"
+                }
+            ],
+            "howToUse": [
+                "Tome la porción diaria recomendada",
+                "Úselo de manera consistente para mejores resultados",
+                "Combine con una dieta saludable y un estilo de vida activo"
+            ],
+            "bonuses": [
+                {
+                    "title": "Guía de Gestión de Peso (Digital)",
+                    "image": "/images/bonus-weight-guide.jpeg"
+                },
+                {
+                    "title": "Recetas Saludables (Digital)",
+                    "image": "/images/bonus-recipes.jpeg"
+                }
+            ],
+            "trust": [
+                {
+                    "image": "https://res.cloudinary.com/ddywjrr08/image/upload/v1758422484/fda-approved_jrawwr.webp",
+                    "alt": "Instalación Registrada en la FDA"
+                },
+                {
+                    "image": "https://res.cloudinary.com/ddywjrr08/image/upload/v1758422485/gmp-certified_z81hqh.webp",
+                    "alt": "Certificado GMP"
+                },
+                {
+                    "image": "https://res.cloudinary.com/ddywjrr08/image/upload/v1758422485/made-in-usa_go4j19.webp",
+                    "alt": "Hecho en EE.UU."
+                },
+                {
+                    "image": "https://res.cloudinary.com/ddywjrr08/image/upload/v1758422491/natural_dpkfxs.webp",
+                    "alt": "100% Natural"
+                }
+            ],
+            "pros": [
+                "Fórmula a base de plantas y libre de estimulantes",
+                "Apoya el metabolismo natural y la quema de grasa",
+                "Reseñas positivas de usuarios para energía y antojos",
+                "Garantía de devolución de dinero de 60 días",
+                "Fabricado en instalaciones registradas en la FDA",
+                "Opciones de paquetes para mejor valor"
+            ],
+            "cons": [
+                "Los resultados son graduales, no inmediatos",
+                "Solo disponible en el sitio web oficial",
+                "No es un reemplazo para dieta y ejercicio",
+                "Puede no funcionar para todos",
+                "Consulte al médico si está embarazada o con condiciones"
+            ],
+            "faqs": [
+                {
+                    "q": "¿Para qué se usa CitrusBurn?",
+                    "a": "CitrusBurn es un suplemento dietético diseñado para apoyar la quema natural de grasa y un metabolismo saludable."
+                },
+                {
+                    "q": "¿Es CitrusBurn un suplemento basado en estimulantes?",
+                    "a": "No, CitrusBurn se enfoca en ingredientes a base de plantas y no depende de estimulantes fuertes."
+                },
+                {
+                    "q": "¿Cuánto tiempo tarda CitrusBurn en funcionar?",
+                    "a": "La mayoría de los usuarios reportan resultados graduales dentro de 2–4 semanas cuando se usa de manera consistente."
+                },
+                {
+                    "q": "¿Dónde puedo comprar CitrusBurn de manera segura?",
+                    "a": "Para evitar productos falsificados, siempre compre CitrusBurn desde el sitio web oficial de CitrusBurn."
+                },
+                {
+                    "q": "¿Es CitrusBurn seguro para uso diario?",
+                    "a": "CitrusBurn es generalmente seguro para uso diario por adultos saludables cuando se toma según las indicaciones."
+                }
+            ],
+            "seo": {
+                "title": "CitrusBurn – Suplemento Natural para Quema de Grasa",
+                "description": "El suplemento CitrusBurn apoya la quema natural de grasa y el metabolismo. Lea reseñas de CitrusBurn, precio y compre CitrusBurn de manera segura hoy.",
+                "keywords": [
+                    "CitrusBurn",
+                    "Suplemento CitrusBurn",
+                    "Reseñas de CitrusBurn",
+                    "Sitio web oficial de CitrusBurn",
+                    "Comprar CitrusBurn",
+                    "Precio de CitrusBurn",
+                    "suplemento natural para quema de grasa",
+                    "suplementos para pérdida de peso"
+                ]
+            },
+            "productReviews": [
+                {
+                    "id": 1,
+                    "name": "Jason M.",
+                    "location": "California, EE.UU.",
+                    "rating": 5,
+                    "text": "Comencé a usar CitrusBurn para apoyar mi metabolismo, y después de unas semanas noté mejores niveles de energía y menos antojos. No se siente áspero como algunos suplementos para peso que he probado antes. Fácil de tomar y encaja bien con mi rutina diaria.",
+                    "verified": true
+                },
+                {
+                    "id": 2,
+                    "name": "Amanda L.",
+                    "location": "Texas, EE.UU.",
+                    "rating": 5,
+                    "text": "CitrusBurn ha sido una buena adición a mi plan de gestión de peso. Lo uso junto con dieta y caminatas, y me ayuda a mantenerme consistente. Me gusta que sea a base de plantas y no cause nerviosismo.",
+                    "verified": true
+                },
+                {
+                    "id": 3,
+                    "name": "Robert S.",
+                    "location": "Florida, EE.UU.",
+                    "rating": 5,
+                    "text": "He estado tomando CitrusBurn por aproximadamente un mes ahora. Los resultados fueron graduales, pero me siento más ligero y más en control de mi apetito. No es una píldora mágica, pero definitivamente apoya metas de peso saludable.",
+                    "verified": true
+                }
+            ]
+        },
+        "pineal-xt": {
+            "id": "pineal-xt",
+            "name": "Pineal XT",
+            "price": 69,
+            "originalPrice": 99,
+            "perBottleSuffix": "/Por botella",
+            "supply": "Suministro para 30 días",
+            "rating": 4.8,
+            "reviews": 3200,
+            "image": "https://pinealxt.supplelogic.com/assets/images/pinealxt-buy-460x411.webp",
+            "gallery": [
+                "https://pinealxt.supplelogic.com/assets/images/pinealxt-buy-460x411.webp"
+            ],
+            "badges": [
+                {
+                    "text": "Apoyo Cerebral",
+                    "color": "bg-purple-500"
+                },
+                {
+                    "text": "Garantía de 60 días",
+                    "color": "bg-emerald-600"
+                },
+                {
+                    "text": "Ingredientes Naturales",
+                    "color": "bg-gray-900"
+                }
+            ],
+            "affiliateUrl": "https://a5563qdql8gz3t9fam7hvs5z24.hop.clickbank.net/",
+            "description": "Si has estado luchando contra la niebla mental, la falta de concentración o la fatiga mental, no estás solo. Muchas personas hoy buscan formas naturales de apoyar la función cognitiva y la salud cerebral general. Pineal XT está diseñado para ayudar a apoyar la claridad mental, el enfoque y el bienestar cerebral a largo plazo utilizando una mezcla de ingredientes naturales.",
+            "whyChoose": [
+                "Formulado para apoyar la salud cerebral y la claridad mental",
+                "Contiene extractos vegetales naturales y antioxidantes",
+                "Apoya la actividad neuronal saludable",
+                "Mejora el flujo sanguíneo al cerebro",
+                "Elaborado con compuestos naturales cuidadosamente seleccionados"
+            ],
+            "whatIs": "Pineal XT es un suplemento dietético formulado para apoyar la salud cerebral, la claridad mental y el rendimiento cognitivo. Funciona combinando compuestos naturales cuidadosamente seleccionados que pueden ayudar a mejorar la concentración, apoyar la función cerebral saludable, promover la claridad mental y reducir el estrés oxidativo.",
+            "howItWorks": [
+                "Apoyando la actividad neuronal saludable para una mejor función cognitiva",
+                "Mejorando el flujo sanguíneo al cerebro para una mejor entrega de nutrientes",
+                "Mejorando el estado de alerta mental y la concentración durante todo el día",
+                "Apoyando la salud cognitiva a largo plazo con protección antioxidante"
+            ],
+            "benefits": [
+                "Mejor concentración y enfoque",
+                "Mayor claridad mental",
+                "Mejor apoyo a la memoria",
+                "Mayor energía mental",
+                "Apoyo a la salud cerebral a largo plazo",
+                "Reducción del estrés oxidativo en las células cerebrales"
+            ],
+            "ingredients": [
+                {
+                    "name": "Extractos Vegetales Naturales",
+                    "note": "Ayudan a apoyar la función cerebral y reducir el estrés"
+                },
+                {
+                    "name": "Antioxidantes",
+                    "note": "Protegen las células cerebrales del daño causado por los radicales libres"
+                },
+                {
+                    "name": "Compuestos Herbales",
+                    "note": "Apoyan la memoria, la concentración y la claridad mental"
+                }
+            ],
+            "howToUse": [
+                "Toma la dosis recomendada diariamente",
+                "Sigue las instrucciones de la etiqueta del producto",
+                "Consulta a un profesional de salud si tienes condiciones médicas"
+            ],
+            "trust": [
+                {
+                    "image": "https://res.cloudinary.com/ddywjrr08/image/upload/v1758422484/fda-approved_jrawwr.webp",
+                    "alt": "Instalación Registrada por la FDA"
+                },
+                {
+                    "image": "https://res.cloudinary.com/ddywjrr08/image/upload/v1758422491/natural_dpkfxs.webp",
+                    "alt": "100% Natural"
+                }
+            ],
+            "pros": [
+                "Ingredientes naturales para apoyo cerebral",
+                "Apoya la concentración, la claridad y la memoria",
+                "Adecuado para adultos de todas las edades",
+                "Sin químicos agresivos ni estimulantes"
+            ],
+            "cons": [
+                "Los resultados pueden variar según el individuo",
+                "Solo disponible en línea",
+                "Consultar al médico si toma medicamentos"
+            ],
+            "faqs": [
+                {
+                    "q": "¿Cuánto tiempo tarda Pineal XT en funcionar?",
+                    "a": "Los resultados pueden variar, pero algunos usuarios reportan mejoras notables en pocas semanas."
+                },
+                {
+                    "q": "¿Es seguro Pineal XT?",
+                    "a": "Está hecho con ingredientes naturales, pero se recomienda consultar a un profesional."
+                },
+                {
+                    "q": "¿Puedo tomarlo diariamente?",
+                    "a": "Sí, sigue las instrucciones de dosificación recomendadas."
+                },
+                {
+                    "q": "¿Dónde debo comprarlo?",
+                    "a": "Siempre compra en el sitio web oficial para seguridad y autenticidad."
+                }
+            ],
+            "officialSiteUrl": "https://pinealxt.supplelogic.com/",
+            "seo": {
+                "title": "Reseña de Pineal XT 2026 – Suplemento Natural de Apoyo Cerebral para Claridad y Enfoque",
+                "description": "Descubre Pineal XT, un suplemento natural diseñado para apoyar la claridad cerebral, el enfoque y la energía mental. Lee beneficios, ingredientes, reseñas y dónde comprar.",
+                "keywords": [
+                    "pineal xt",
+                    "pineal xt reseñas",
+                    "pineal xt suplemento",
+                    "comprar pineal xt",
+                    "pineal xt sitio oficial",
+                    "pineal xt ingredientes",
+                    "pineal xt beneficios"
+                ]
+            },
+            "productReviews": [
+                {
+                    "id": 1,
+                    "name": "David P.",
+                    "location": "Nueva York, EE. UU.",
+                    "rating": 5,
+                    "text": "Después de usar Pineal XT durante unas semanas, noté una gran mejora en mi concentración y claridad mental. La niebla mental desapareció y me siento más productivo.",
+                    "verified": true
+                },
+                {
+                    "id": 2,
+                    "name": "Jennifer L.",
+                    "location": "California, EE. UU.",
+                    "rating": 5,
+                    "text": "Pineal XT ha sido increíble para mi concentración. Como estudiante, necesito mantenerme enfocada durante muchas horas, y este suplemento realmente me ha ayudado.",
+                    "verified": true
+                },
+                {
+                    "id": 3,
+                    "name": "Marco T.",
+                    "location": "Texas, EE. UU.",
+                    "rating": 4,
+                    "text": "He estado tomando Pineal XT durante aproximadamente un mes y noté mejor claridad mental y mejor productividad en el trabajo. Definitivamente lo recomiendo.",
+                    "verified": true
+                }
+            ]
+        },
+        "prostavive": {
+            "id": "prostavive",
+            "name": "ProstaVive",
+            "price": 69,
+            "originalPrice": 99,
+            "perBottleSuffix": "/Por botella",
+            "supply": "Suministro para 30 días",
+            "rating": 4.8,
+            "reviews": 2900,
+            "image": "https://prostavive.supplelogic.com/assets/images/prostavive.webp",
+            "gallery": [
+                "https://prostavive.supplelogic.com/assets/images/prostavive.webp"
+            ],
+            "badges": [
+                {
+                    "text": "Apoyo Prostático",
+                    "color": "bg-blue-500"
+                },
+                {
+                    "text": "Garantía de 60 días",
+                    "color": "bg-emerald-600"
+                },
+                {
+                    "text": "Fórmula Natural",
+                    "color": "bg-gray-900"
+                }
+            ],
+            "affiliateUrl": "https://eed96gnfw7ikfncg3n-9w35z97.hop.clickbank.net/",
+            "description": "¿Luchas con la micción frecuente, el flujo débil o el sueño interrumpido por la noche? Estos son problemas comunes que muchos hombres enfrentan a medida que envejecen. ProstaVive es un suplemento natural diseñado para apoyar la salud de la próstata, mejorar la función urinaria y ayudar a restaurar la comodidad diaria utilizando ingredientes a base de plantas.",
+            "whyChoose": [
+                "Formulado específicamente para la salud de la próstata y el apoyo urinario",
+                "Contiene Saw Palmetto, Raíz de Ortiga y otros ingredientes probados",
+                "Apoya niveles hormonales saludables de forma natural",
+                "Fórmula de acción múltiple que combate la inflamación y mejora la circulación",
+                "Fácil de incorporar a la rutina diaria"
+            ],
+            "whatIs": "ProstaVive es un suplemento dietético natural formulado específicamente para apoyar la salud de la próstata y mejorar la función urinaria en hombres, especialmente los mayores de 40 años. A medida que los hombres envejecen, la glándula prostática a menudo comienza a agrandarse, lo que puede provocar síntomas incómodos como micción frecuente, flujo urinario débil y sueño interrumpido. Este suplemento está diseñado para abordar esas preocupaciones utilizando una mezcla de ingredientes a base de plantas, vitaminas y minerales que trabajan juntos para promover el bienestar prostático general.",
+            "howItWorks": [
+                "Mejorando la circulación en el área de la próstata para una mejor entrega de nutrientes",
+                "Apoyando niveles hormonales saludables para mantener el tamaño y función de la próstata",
+                "Reduciendo la inflamación con ingredientes antiinflamatorios para aliviar la presión de la vejiga",
+                "Fortaleciendo el sistema urinario para un mejor control de la vejiga"
+            ],
+            "benefits": [
+                "Mejor flujo urinario y reducción de molestias",
+                "Menos visitas nocturnas al baño para dormir mejor",
+                "Mayor resistencia y vitalidad",
+                "Reducción de la inflamación de la próstata",
+                "Apoyo a la salud prostática a largo plazo",
+                "Mayor energía y bienestar diario"
+            ],
+            "ingredients": [
+                {
+                    "name": "Saw Palmetto",
+                    "note": "Ayuda a reducir el agrandamiento de la próstata y mejorar el flujo urinario"
+                },
+                {
+                    "name": "Raíz de Ortiga",
+                    "note": "Apoya la salud del tracto urinario y reduce las molestias"
+                },
+                {
+                    "name": "Tongkat Ali",
+                    "note": "Apoya los niveles de energía, la resistencia y la vitalidad masculina"
+                },
+                {
+                    "name": "Raíz de Maca",
+                    "note": "Mejora el rendimiento físico y el bienestar"
+                },
+                {
+                    "name": "Zinc",
+                    "note": "Crucial para mantener la salud de la próstata y la función inmunológica"
+                }
+            ],
+            "howToUse": [
+                "Mezcla una porción con agua diariamente como se recomienda",
+                "Toma de forma constante para mejores resultados",
+                "Consulta a un profesional de salud si tienes condiciones médicas"
+            ],
+            "trust": [
+                {
+                    "image": "https://res.cloudinary.com/ddywjrr08/image/upload/v1758422484/fda-approved_jrawwr.webp",
+                    "alt": "Instalación Registrada por la FDA"
+                },
+                {
+                    "image": "https://res.cloudinary.com/ddywjrr08/image/upload/v1758422491/natural_dpkfxs.webp",
+                    "alt": "100% Natural"
+                }
+            ],
+            "pros": [
+                "Fórmula natural a base de plantas",
+                "Enfoque de acción múltiple para la salud de la próstata",
+                "Apoya la función urinaria y la calidad del sueño",
+                "Incluye ingredientes probados como Saw Palmetto",
+                "Fácil de usar diariamente"
+            ],
+            "cons": [
+                "Solo disponible en línea",
+                "Los resultados varían según el individuo",
+                "No apto para mujeres ni niños"
+            ],
+            "faqs": [
+                {
+                    "q": "¿Cuánto tiempo tarda ProstaVive en funcionar?",
+                    "a": "Los resultados pueden variar, pero algunos usuarios notan cambios en pocas semanas."
+                },
+                {
+                    "q": "¿Es seguro ProstaVive?",
+                    "a": "Sí, usa ingredientes naturales y es generalmente seguro para uso diario."
+                },
+                {
+                    "q": "¿Cómo lo tomo?",
+                    "a": "Mezcla una porción con agua diariamente como se recomienda."
+                },
+                {
+                    "q": "¿Puede reducir la micción nocturna?",
+                    "a": "Puede ayudar a mejorar el control de la vejiga y reducir las visitas frecuentes por la noche."
+                }
+            ],
+            "officialSiteUrl": "https://prostavive.supplelogic.com/",
+            "seo": {
+                "title": "Reseña de ProstaVive 2026 – Beneficios, Ingredientes y Dónde Comprar",
+                "description": "¿Buscas ProstaVive? Descubre cómo este suplemento natural para la próstata apoya el flujo urinario, la energía y la salud masculina. Lee la reseña completa, beneficios y guía de compra.",
+                "keywords": [
+                    "prostavive",
+                    "prostavive sitio oficial",
+                    "suplementos salud prostática",
+                    "prostavive reseña",
+                    "prostavive beneficios",
+                    "prostavive suplemento",
+                    "comprar prostavive"
+                ]
+            },
+            "productReviews": [
+                {
+                    "id": 1,
+                    "name": "Roberto M.",
+                    "location": "Florida, EE. UU.",
+                    "rating": 5,
+                    "text": "ProstaVive ha sido un cambio radical. Ya no me despierto varias veces por la noche. Mi flujo urinario ha mejorado significativamente y me siento con más energía durante el día.",
+                    "verified": true
+                },
+                {
+                    "id": 2,
+                    "name": "Guillermo K.",
+                    "location": "Ohio, EE. UU.",
+                    "rating": 5,
+                    "text": "Después de luchar con problemas de próstata durante años, ProstaVive me ha dado un alivio real. Mejor sueño, mayor comodidad y más energía durante todo el día.",
+                    "verified": true
+                },
+                {
+                    "id": 3,
+                    "name": "Tomás H.",
+                    "location": "Arizona, EE. UU.",
+                    "rating": 4,
+                    "text": "He estado usando ProstaVive durante aproximadamente un mes. Los resultados fueron graduales pero notables. Menos visitas al baño por la noche y mejor comodidad general.",
+                    "verified": true
+                }
+            ]
+        },
+        "leanbiome": {
+            "id": "leanbiome",
+            "name": "LeanBiome",
+            "price": 59,
+            "originalPrice": 99,
+            "perBottleSuffix": "/Por botella",
+            "supply": "Suministro para 30 días",
+            "rating": 4.8,
+            "reviews": 3100,
+            "image": "https://leanbiome.supplelogic.com/assets/images/lean-biome-front-478x501.webp",
+            "gallery": ["https://leanbiome.supplelogic.com/assets/images/lean-biome-front-478x501.webp"],
+            "badges": [{"text": "Salud Intestinal", "color": "bg-green-500"}, {"text": "Garantía de 60 días", "color": "bg-emerald-600"}, {"text": "Fórmula Natural", "color": "bg-gray-900"}],
+            "affiliateUrl": "https://41137ldox5cs6pd9t6z5ycy1cg.hop.clickbank.net/",
+            "description": "Perder peso no siempre se trata de comer menos o hacer más ejercicio. En muchos casos, el verdadero problema está más profundo — dentro de tu intestino. La mala salud intestinal puede ralentizar el metabolismo, aumentar los antojos y hacer que la pérdida de grasa sea mucho más difícil. LeanBiome es un suplemento a base de probióticos diseñado para apoyar el control de peso mejorando la salud intestinal, acelerando el metabolismo y reduciendo los antojos de forma natural.",
+            "whyChoose": ["Fórmula a base de probióticos dirigida al microbioma intestinal", "Contiene la cepa clínicamente estudiada Lactobacillus gasseri", "Incluye Greenselect Phytosome para quema de grasa sin cafeína", "Ingredientes no transgénicos y veganos", "Sin estimulantes ni químicos agresivos"],
+            "whatIs": "LeanBiome es un suplemento dietético formulado para apoyar la pérdida de peso saludable mejorando el equilibrio de bacterias en el microbioma intestinal. A diferencia de los quemadores de grasa tradicionales, LeanBiome se enfoca en restaurar el ecosistema natural dentro de tu sistema digestivo usando cepas probióticas beneficiosas junto con fibra prebiótica y extractos vegetales.",
+            "howItWorks": ["Restaurando el equilibrio de bacterias intestinales para aumentar las bacterias 'delgadas' beneficiosas", "Regulando las hormonas del hambre para reducir antojos y comer en exceso", "Apoyando la termogénesis con Greenselect Phytosome para quemar grasa natural", "Alimentando las bacterias buenas con fibra prebiótica para la salud intestinal a largo plazo"],
+            "benefits": ["Mejor salud intestinal y digestión", "Metabolismo acelerado para quemar calorías eficientemente", "Reducción de antojos y mejor control del apetito", "Menos hinchazón y mejor absorción de nutrientes", "Mayores niveles de energía", "Apoyo para pérdida de peso gradual y sostenible"],
+            "ingredients": [{"name": "Lactobacillus gasseri", "note": "Reduce la grasa abdominal y mejora el metabolismo"}, {"name": "Lactobacillus rhamnosus", "note": "Apoya la digestión y un ambiente intestinal saludable"}, {"name": "Greenselect Phytosome", "note": "Extracto de té verde sin cafeína para quemar grasa"}, {"name": "Inulina (Raíz de Achicoria)", "note": "Fibra prebiótica que alimenta las bacterias beneficiosas"}, {"name": "Sphaeranthus indicus", "note": "Apoya el control de peso y el equilibrio metabólico"}],
+            "howToUse": ["Toma 2 cápsulas diarias con agua", "Usa de forma constante para mejores resultados", "Consulta a un profesional de salud si tienes condiciones médicas"],
+            "trust": [{"image": "https://res.cloudinary.com/ddywjrr08/image/upload/v1758422484/fda-approved_jrawwr.webp", "alt": "Instalación Registrada por la FDA"}, {"image": "https://res.cloudinary.com/ddywjrr08/image/upload/v1758422491/natural_dpkfxs.webp", "alt": "100% Natural"}],
+            "pros": ["Fórmula natural a base de probióticos", "Apoya pérdida de peso y salud intestinal", "Ayuda a reducir antojos y mejorar digestión", "No transgénico, apto para veganos", "Sin estimulantes ni químicos agresivos"],
+            "cons": ["Solo disponible en línea", "Los resultados pueden variar", "Requiere uso constante para mejores resultados"],
+            "faqs": [{"q": "¿Para qué se usa LeanBiome?", "a": "Se usa para apoyar la pérdida de peso, salud intestinal y metabolismo."}, {"q": "¿Cuánto tarda en funcionar?", "a": "Algunos usuarios notan cambios en pocas semanas, pero los mejores resultados aparecen en 1-3 meses."}, {"q": "¿Es seguro LeanBiome?", "a": "Sí, está hecho con ingredientes naturales y es generalmente seguro."}, {"q": "¿Ayuda con la grasa abdominal?", "a": "Puede apoyar la pérdida de grasa mejorando el metabolismo y la salud intestinal."}, {"q": "¿Puede reducir antojos?", "a": "Sí, puede ayudar a controlar el apetito y reducir los antojos de azúcar."}],
+            "officialSiteUrl": "https://leanbiome.supplelogic.com/",
+            "seo": {"title": "Reseña de LeanBiome 2026 – Probiótico para Pérdida de Peso, Ingredientes y Beneficios", "description": "LeanBiome es un suplemento probiótico natural diseñado para apoyar la pérdida de peso, salud intestinal y metabolismo. Lee la reseña completa.", "keywords": ["leanbiome", "leanbiome comprar", "leanbiome precio", "leanbiome sitio oficial", "leanbiome reseñas"]},
+            "productReviews": [
+                {
+                    "id": 1,
+                    "name": "Michelle R.",
+                    "location": "California, EE. UU.",
+                    "rating": 5,
+                    "text": "LeanBiome ha sido increíble para mi digestión y pérdida de peso. Me siento más ligera y menos hinchada después de solo unas semanas.",
+                    "verified": true
+                },
+                {
+                    "id": 2,
+                    "name": "Kevin T.",
+                    "location": "Nueva York, EE. UU.",
+                    "rating": 5,
+                    "text": "Progreso lento pero constante con LeanBiome. Mis antojos se han reducido significativamente y estoy perdiendo peso naturalmente.",
+                    "verified": true
+                },
+                {
+                    "id": 3,
+                    "name": "Ana S.",
+                    "location": "Texas, EE. UU.",
+                    "rating": 4,
+                    "text": "Buen suplemento probiótico para control de peso. Noté mejor digestión y niveles de energía con uso constante.",
+                    "verified": true
+                }
+            ]
+        },
+        "glucoberry": {
+            "id": "glucoberry",
+            "name": "GlucoBerry",
+            "price": 59,
+            "originalPrice": 99,
+            "perBottleSuffix": "/Por botella",
+            "supply": "Suministro para 30 días",
+            "rating": 4.8,
+            "reviews": 2800,
+            "image": "https://glucoberry.supplelogic.com/assets/images/glucoberry-best-value-pack.webp",
+            "gallery": ["https://glucoberry.supplelogic.com/assets/images/glucoberry-best-value-pack.webp"],
+            "badges": [{"text": "Apoyo de Azúcar en Sangre", "color": "bg-red-500"}, {"text": "Garantía de 60 días", "color": "bg-emerald-600"}, {"text": "Fórmula Natural", "color": "bg-gray-900"}],
+            "affiliateUrl": "https://0d8a7jjswbgk9taemjrjpc5ece.hop.clickbank.net/",
+            "description": "Controlar los niveles de azúcar en sangre puede ser un desafío, especialmente con estilos de vida modernos llenos de alimentos procesados, estrés y rutinas irregulares. GlucoBerry es un suplemento natural diseñado para apoyar el equilibrio saludable del azúcar en sangre, mejorar los niveles de energía y ayudar al cuerpo a regular la glucosa de manera más efectiva usando ingredientes a base de plantas.",
+            "whyChoose": ["Enfoque único en el sistema de 'drenaje de azúcar' renal", "Contiene Baya de Maqui rica en delfinidinas", "Apoya la función de insulina con Cromo", "Reduce los antojos de azúcar con Gymnema Sylvestre", "Fórmula natural a base de plantas"],
+            "whatIs": "GlucoBerry es un suplemento dietético formulado para apoyar la regulación del azúcar en sangre y la salud metabólica general. Está diseñado para apoyar el sistema natural de gestión de glucosa del cuerpo, particularmente a través de las vías relacionadas con los riñones.",
+            "howItWorks": ["Apoyando la capacidad de los riñones para eliminar el exceso de glucosa", "Mejorando la sensibilidad a la insulina para mejor utilización de glucosa", "Reduciendo los antojos de azúcar a través de Gymnema", "Proporcionando apoyo antioxidante para reducir el estrés oxidativo"],
+            "benefits": ["Mejor estabilidad del azúcar en sangre", "Niveles de energía más consistentes", "Reducción de antojos de azúcar", "Apoyo a la filtración renal de glucosa", "Protección antioxidante", "Mejor equilibrio metabólico"],
+            "ingredients": [{"name": "Extracto de Baya de Maqui", "note": "Rica en delfinidinas para metabolismo de glucosa"}, {"name": "Cromo", "note": "Apoya la función de insulina y niveles estables de azúcar"}, {"name": "Gymnema Sylvestre", "note": "Reduce antojos de azúcar y apoya producción de insulina"}, {"name": "Biotina", "note": "Convierte alimentos en energía y apoya procesos metabólicos"}],
+            "howToUse": ["Toma la dosis recomendada diariamente con una comida", "Usa de forma constante para mejores resultados", "Consulta a un profesional si tomas medicamentos para diabetes"],
+            "trust": [{"image": "https://res.cloudinary.com/ddywjrr08/image/upload/v1758422484/fda-approved_jrawwr.webp", "alt": "Instalación Registrada por la FDA"}, {"image": "https://res.cloudinary.com/ddywjrr08/image/upload/v1758422491/natural_dpkfxs.webp", "alt": "100% Natural"}],
+            "pros": ["Fórmula natural a base de plantas", "Apoyo único de drenaje de azúcar renal", "Apoya azúcar en sangre y metabolismo", "Ayuda a reducir antojos"],
+            "cons": ["Solo disponible en línea", "Los resultados pueden variar", "Consultar médico si toma medicamentos para diabetes"],
+            "faqs": [{"q": "¿Para qué se usa GlucoBerry?", "a": "Para apoyar niveles saludables de azúcar en sangre y metabolismo."}, {"q": "¿Cuánto tarda en funcionar?", "a": "Algunos notan resultados en semanas, pero 1-2 meses es típico."}, {"q": "¿Es seguro?", "a": "Sí, está hecho con ingredientes naturales."}, {"q": "¿Reduce antojos de azúcar?", "a": "Sí, ingredientes como Gymnema pueden ayudar."}, {"q": "¿Puedo tomarlo con medicamentos?", "a": "Consulta a un médico antes de combinar con medicamentos."}],
+            "officialSiteUrl": "https://glucoberry.supplelogic.com/",
+            "seo": {"title": "Reseña de GlucoBerry 2026 – Apoyo de Azúcar en Sangre, Ingredientes y Beneficios", "description": "GlucoBerry es un suplemento natural diseñado para apoyar niveles saludables de azúcar en sangre. Lee la reseña completa.", "keywords": ["glucoberry", "glucoberry reseña", "glucoberry suplemento", "glucoberry sitio oficial"]},
+            "productReviews": [
+                {
+                    "id": 1,
+                    "name": "Patricia M.",
+                    "location": "Florida, EE. UU.",
+                    "rating": 5,
+                    "text": "GlucoBerry me ha ayudado a mantener niveles de energía más estables durante todo el día. Mis antojos de dulces han disminuido notablemente.",
+                    "verified": true
+                },
+                {
+                    "id": 2,
+                    "name": "Jorge H.",
+                    "location": "Ohio, EE. UU.",
+                    "rating": 5,
+                    "text": "Después de usar GlucoBerry por un mes, me siento más equilibrado. No más bajones de energía por la tarde.",
+                    "verified": true
+                },
+                {
+                    "id": 3,
+                    "name": "Linda K.",
+                    "location": "Arizona, EE. UU.",
+                    "rating": 4,
+                    "text": "Buen suplemento natural para apoyo de azúcar en sangre. Resultados graduales pero notables con uso constante.",
+                    "verified": true
+                }
+            ]
+        },
+        "joint-genesis": {
+            "id": "joint-genesis",
+            "name": "Joint Genesis",
+            "price": 59,
+            "originalPrice": 99,
+            "perBottleSuffix": "/Por botella",
+            "supply": "Suministro para 30 días",
+            "rating": 4.8,
+            "reviews": 3000,
+            "image": "https://jointgenesis.supplelogic.com/assets/images/joint-genesis-join.webp",
+            "gallery": ["https://jointgenesis.supplelogic.com/assets/images/joint-genesis-join.webp"],
+            "badges": [{"text": "Apoyo Articular", "color": "bg-orange-500"}, {"text": "Garantía de 60 días", "color": "bg-emerald-600"}, {"text": "Fórmula Natural", "color": "bg-gray-900"}],
+            "affiliateUrl": "https://f2809fqoldir9ud8p7rfs3swc9.hop.clickbank.net/",
+            "description": "El dolor articular, la rigidez y la flexibilidad reducida pueden hacer que las actividades cotidianas sean difíciles e incómodas. Joint Genesis es un suplemento natural diseñado para apoyar la salud articular, mejorar la movilidad y ayudar a reducir la rigidez usando ingredientes respaldados científicamente.",
+            "whyChoose": ["Apoya la producción de líquido sinovial", "Contiene compuestos antiinflamatorios naturales", "Ayuda a mantener la salud del cartílago", "Aborda las causas raíz de la rigidez", "Adecuado para estilos de vida activos y adultos mayores"],
+            "whatIs": "Joint Genesis es un suplemento dietético formulado para apoyar la función articular, la flexibilidad y la movilidad general. Está diseñado para personas que experimentan molestias articulares, rigidez o rango de movimiento reducido debido al envejecimiento o la actividad física.",
+            "howItWorks": ["Apoyando la producción de líquido sinovial para movimiento articular más suave", "Reduciendo la inflamación crónica con compuestos antiinflamatorios naturales", "Nutriendo y fortaleciendo el cartílago", "Mejorando la flexibilidad y el rango de movimiento"],
+            "benefits": ["Reducción de rigidez y molestias articulares", "Mejor flexibilidad y rango de movimiento", "Reducción de inflamación", "Apoyo a la salud del cartílago", "Mejor lubricación articular", "Mayor movilidad para actividades diarias"],
+            "ingredients": [{"name": "Compuestos de Apoyo al Líquido Sinovial", "note": "Mantiene las articulaciones lubricadas"}, {"name": "Agentes Antiinflamatorios Naturales", "note": "Reduce hinchazón y molestias"}, {"name": "Nutrientes de Apoyo al Cartílago", "note": "Mantiene el amortiguamiento del cartílago"}, {"name": "Antioxidantes", "note": "Protege tejidos articulares del daño oxidativo"}],
+            "howToUse": ["Toma la dosis recomendada diariamente", "Usa de forma constante para mejores resultados", "Consulta a un profesional si tienes condiciones articulares"],
+            "trust": [{"image": "https://res.cloudinary.com/ddywjrr08/image/upload/v1758422484/fda-approved_jrawwr.webp", "alt": "Instalación Registrada por la FDA"}, {"image": "https://res.cloudinary.com/ddywjrr08/image/upload/v1758422491/natural_dpkfxs.webp", "alt": "100% Natural"}],
+            "pros": ["Formulación natural para apoyo articular", "Enfoque integral para la movilidad", "Apoya lubricación, cartílago e inflamación", "Fácil de usar diariamente"],
+            "cons": ["Solo disponible en línea", "Los resultados pueden variar", "Requiere uso constante"],
+            "faqs": [{"q": "¿Para qué se usa Joint Genesis?", "a": "Para apoyar la salud articular, mejorar flexibilidad y reducir rigidez."}, {"q": "¿Cuánto tarda en funcionar?", "a": "Algunos notan mejoras en semanas, otros necesitan 1-2 meses."}, {"q": "¿Es seguro para uso diario?", "a": "Sí, está formulado con ingredientes naturales."}, {"q": "¿Ayuda con el dolor articular?", "a": "Puede ayudar a reducir molestias apoyando lubricación y reduciendo inflamación."}, {"q": "¿Quién debería tomar Joint Genesis?", "a": "Adultos con rigidez articular, movilidad reducida o mayores de 40."}],
+            "officialSiteUrl": "https://jointgenesis.supplelogic.com/",
+            "seo": {"title": "Reseña de Joint Genesis 2026 – Beneficios, Ingredientes y Dónde Comprar", "description": "Joint Genesis es un suplemento natural de apoyo articular diseñado para mejorar la movilidad y reducir la rigidez.", "keywords": ["joint genesis", "jointgenesis", "joint genesis sitio oficial", "joint genesis comprar", "joint genesis suplemento"]},
+            "productReviews": [
+                {
+                    "id": 1,
+                    "name": "Ricardo B.",
+                    "location": "California, EE. UU.",
+                    "rating": 5,
+                    "text": "Joint Genesis ha hecho una diferencia real en mi movilidad. Mis rodillas se sienten mucho mejor y puedo caminar sin rigidez.",
+                    "verified": true
+                },
+                {
+                    "id": 2,
+                    "name": "Margarita L.",
+                    "location": "Florida, EE. UU.",
+                    "rating": 5,
+                    "text": "Después de años de molestias articulares, este suplemento me ha ayudado a moverme más libremente.",
+                    "verified": true
+                },
+                {
+                    "id": 3,
+                    "name": "Jaime P.",
+                    "location": "Texas, EE. UU.",
+                    "rating": 4,
+                    "text": "Buen suplemento de apoyo articular. Mejora gradual en flexibilidad y reducción de rigidez.",
+                    "verified": true
+                }
+            ]
+        },
+        "sugar-defender": {
+            "id": "sugar-defender",
+            "name": "Sugar Defender",
+            "price": 69,
+            "originalPrice": 99,
+            "perBottleSuffix": "/Por botella",
+            "supply": "Suministro para 30 días",
+            "rating": 4.8,
+            "reviews": 2900,
+            "image": "https://sugardefender.supplelogic.com/assets/images/sugar-defender-1bottle-fruits.webp",
+            "gallery": ["https://sugardefender.supplelogic.com/assets/images/sugar-defender-1bottle-fruits.webp"],
+            "badges": [{"text": "Apoyo de Azúcar en Sangre", "color": "bg-red-500"}, {"text": "Garantía de 60 días", "color": "bg-emerald-600"}, {"text": "Fórmula Líquida", "color": "bg-gray-900"}],
+            "affiliateUrl": "https://bb13fmnrxfmyby2n98kgs3mr1n.hop.clickbank.net/",
+            "description": "Controlar los niveles de azúcar en sangre es cada vez más importante en el estilo de vida actual. Sugar Defender es un suplemento natural diseñado para ayudar a mantener el azúcar en sangre equilibrado, mejorar los niveles de energía y reducir los antojos de azúcar usando ingredientes a base de plantas.",
+            "whyChoose": ["Fórmula líquida para absorción más rápida", "Contiene Gymnema Sylvestre - el 'destructor de azúcar'", "Apoya la función de insulina con Cromo", "Incluye Ginseng para energía y regulación de glucosa", "Enfoque multifuncional para salud metabólica"],
+            "whatIs": "Sugar Defender es un suplemento dietético formulado para apoyar niveles saludables de azúcar en sangre y función metabólica general. Usa una combinación de extractos vegetales naturales, vitaminas y minerales. Su fórmula líquida permite una absorción más rápida.",
+            "howItWorks": ["Mejorando la función de insulina para mejor utilización de glucosa", "Reduciendo antojos de azúcar a través de Gymnema", "Apoyando metabolismo y procesamiento de grasas", "Proporcionando protección antioxidante contra inflamación"],
+            "benefits": ["Mejor equilibrio de azúcar en sangre", "Reducción de antojos de azúcar", "Niveles de energía sostenidos sin bajones", "Metabolismo mejorado", "Protección antioxidante", "Mejor salud metabólica general"],
+            "ingredients": [{"name": "Gymnema Sylvestre", "note": "El 'destructor de azúcar' - reduce antojos"}, {"name": "Cromo", "note": "Rol crucial en función de insulina y regulación de azúcar"}, {"name": "Ginseng", "note": "Mejora energía y apoya regulación de glucosa"}, {"name": "Raíz de Maca", "note": "Mejora resistencia y vitalidad"}, {"name": "Mango Africano", "note": "Apoya metabolismo y control de peso"}],
+            "howToUse": ["Toma la dosis recomendada diariamente", "Usa el gotero líquido para fácil medición", "Consulta a un profesional si tomas medicamentos para diabetes"],
+            "trust": [{"image": "https://res.cloudinary.com/ddywjrr08/image/upload/v1758422484/fda-approved_jrawwr.webp", "alt": "Instalación Registrada por la FDA"}, {"image": "https://res.cloudinary.com/ddywjrr08/image/upload/v1758422491/natural_dpkfxs.webp", "alt": "100% Natural"}],
+            "pros": ["Fórmula natural a base de plantas", "Formato líquido para absorción rápida", "Apoyo metabólico multifuncional", "Reduce antojos y mejora energía"],
+            "cons": ["Solo disponible en línea", "Los resultados pueden variar", "Consultar médico si toma medicamentos de glucosa"],
+            "faqs": [{"q": "¿Para qué se usa Sugar Defender?", "a": "Para apoyar niveles saludables de azúcar en sangre, reducir antojos y mejorar energía."}, {"q": "¿Cuánto tarda en funcionar?", "a": "Algunos notan cambios en semanas, pero se recomienda 1-2 meses de uso constante."}, {"q": "¿Es seguro?", "a": "Sí, está hecho con ingredientes naturales."}, {"q": "¿Puede reducir antojos de azúcar?", "a": "Sí, ingredientes como Gymnema pueden ayudar."}, {"q": "¿Puedo tomarlo con medicamentos?", "a": "Consulta a un médico si estás medicado."}],
+            "seo": {"title": "Reseña de Sugar Defender 2026 – Apoyo de Azúcar en Sangre, Ingredientes y Beneficios", "description": "Sugar Defender es un suplemento natural para apoyar niveles saludables de azúcar en sangre. Lee la reseña completa.", "keywords": ["sugar defender", "comprar sugar defender", "sugar defender suplemento", "sugar defender sitio oficial", "sugar defender reseñas"]},
+            "productReviews": [
+                {
+                    "id": 1,
+                    "name": "Carolina W.",
+                    "location": "Ohio, EE. UU.",
+                    "rating": 5,
+                    "text": "Sugar Defender me ha ayudado a mantener energía más estable durante el día. Mis antojos de dulces se han reducido definitivamente.",
+                    "verified": true
+                },
+                {
+                    "id": 2,
+                    "name": "Esteban M.",
+                    "location": "Florida, EE. UU.",
+                    "rating": 5,
+                    "text": "Gran suplemento para apoyo de azúcar en sangre. Me siento más equilibrado y con mejor concentración.",
+                    "verified": true
+                },
+                {
+                    "id": 3,
+                    "name": "Dorotea K.",
+                    "location": "Texas, EE. UU.",
+                    "rating": 4,
+                    "text": "Usando Sugar Defender por un mes. Mejora gradual en energía y menos bajones de azúcar. El formato líquido es conveniente.",
+                    "verified": true
+                }
+            ]
+        },
+        "zencortex": {
+            "id": "zencortex",
+            "name": "ZenCortex",
+            "price": 69,
+            "originalPrice": 99,
+            "perBottleSuffix": "/Por botella",
+            "supply": "Suministro para 30 días",
+            "rating": 4.8,
+            "reviews": 2700,
+            "image": "https://zencortex.supplelogic.com/assets/images/zencortex-order-500x578.webp",
+            "gallery": ["https://zencortex.supplelogic.com/assets/images/zencortex-order-500x578.webp"],
+            "badges": [{"text": "Apoyo Auditivo", "color": "bg-indigo-500"}, {"text": "Garantía de 60 días", "color": "bg-emerald-600"}, {"text": "Fórmula Líquida", "color": "bg-gray-900"}],
+            "affiliateUrl": "https://f12c7heg-5pnemeyifjk4lonb4.hop.clickbank.net/",
+            "description": "Los problemas de audición, el zumbido constante en los oídos y la claridad de sonido reducida pueden afectar la vida diaria más de lo que nos damos cuenta. ZenCortex es un suplemento natural diseñado para apoyar la salud auditiva, mejorar la claridad del sonido y mejorar el rendimiento cognitivo usando ingredientes a base de plantas.",
+            "whyChoose": ["Fórmula de doble acción para apoyo auditivo y cognitivo", "Contiene más de 20 ingredientes naturales", "Formato líquido para absorción más rápida", "Apoya flujo sanguíneo saludable al oído interno", "Fabricado en instalaciones certificadas GMP"],
+            "whatIs": "ZenCortex es un suplemento dietético líquido formulado para apoyar la audición saludable, la claridad auditiva y la función cerebral. Contiene una mezcla de más de 20 ingredientes naturales para proteger las células del oído y apoyar la comunicación nerviosa.",
+            "howItWorks": ["Apoyando flujo sanguíneo saludable al oído interno", "Proporcionando antioxidantes para proteger células auditivas delicadas", "Apoyando la función nerviosa para mejor comunicación cerebro-oído", "Mejorando claridad mental, concentración y rendimiento cognitivo"],
+            "benefits": ["Mejor claridad auditiva", "Reducción del zumbido en los oídos", "Mayor claridad mental y concentración", "Mejores niveles de energía", "Protección antioxidante", "Apoyo para función auditiva y cognitiva"],
+            "ingredients": [{"name": "Extracto de Semilla de Uva", "note": "Rico en antioxidantes para proteger células"}, {"name": "Extracto de Té Verde", "note": "Mejora circulación y apoya salud cerebral"}, {"name": "Panax Ginseng", "note": "Mejora energía, reduce fatiga, mejora claridad mental"}, {"name": "Capsicum Annuum", "note": "Apoya flujo sanguíneo saludable al sistema auditivo"}, {"name": "Gymnema Sylvestre", "note": "Apoya equilibrio metabólico y bienestar general"}],
+            "howToUse": ["Toma un gotero diariamente según instrucciones", "Usa de forma constante para mejores resultados", "Consulta a un profesional de salud si tienes condiciones médicas"],
+            "trust": [{"image": "https://res.cloudinary.com/ddywjrr08/image/upload/v1758422484/fda-approved_jrawwr.webp", "alt": "Instalación Registrada por la FDA"}, {"image": "https://res.cloudinary.com/ddywjrr08/image/upload/v1758422491/natural_dpkfxs.webp", "alt": "100% Natural"}],
+            "pros": ["Fórmula natural a base de plantas", "Doble apoyo auditivo y cognitivo", "Formato líquido para absorción rápida", "Más de 20 ingredientes seleccionados", "Sin químicos agresivos ni estimulantes"],
+            "cons": ["Solo disponible en línea", "Los resultados pueden variar", "Requiere uso constante para mejores resultados"],
+            "faqs": [{"q": "¿Para qué se usa ZenCortex?", "a": "Apoya la salud auditiva, reduce el zumbido en los oídos y mejora la claridad mental."}, {"q": "¿Cuánto tarda en funcionar?", "a": "Algunos notan cambios en semanas, pero los resultados completos pueden tomar 1-2 meses."}, {"q": "¿Es seguro?", "a": "Sí, está hecho con ingredientes naturales."}, {"q": "¿Puede reducir el tinnitus?", "a": "Puede ayudar a reducir el zumbido apoyando la función auditiva y la circulación."}, {"q": "¿Mejora la concentración?", "a": "Sí, puede mejorar la claridad mental y la concentración."}],
+            "officialSiteUrl": "https://zencortex.supplelogic.com/",
+            "seo": {"title": "Reseña de ZenCortex 2026 – Apoyo Auditivo, Ingredientes y Beneficios", "description": "ZenCortex es un suplemento natural de apoyo auditivo diseñado para mejorar la claridad, reducir el zumbido y mejorar la concentración.", "keywords": ["zencortex", "zencortex reseña", "zencortex suplemento", "zencortex alivio tinnitus", "zencortex comprar", "zencortex sitio oficial"]},
+            "productReviews": [
+                {
+                    "id": 1,
+                    "name": "Eduardo R.",
+                    "location": "Nueva York, EE. UU.",
+                    "rating": 5,
+                    "text": "ZenCortex ha ayudado a mejorar mi claridad auditiva. El ruido de fondo se siente menos intrusivo y puedo seguir conversaciones mejor.",
+                    "verified": true
+                },
+                {
+                    "id": 2,
+                    "name": "Susana M.",
+                    "location": "California, EE. UU.",
+                    "rating": 5,
+                    "text": "Después de unas semanas usando ZenCortex, el zumbido en mis oídos se ha reducido significativamente. También me siento más concentrada.",
+                    "verified": true
+                },
+                {
+                    "id": 3,
+                    "name": "Francisco T.",
+                    "location": "Arizona, EE. UU.",
+                    "rating": 4,
+                    "text": "Buen suplemento para apoyo auditivo. Mejora gradual en claridad de sonido y agudeza mental.",
+                    "verified": true
+                }
+            ]
+        }
+    },
+    "common": {
+        "productNotFound": "Producto no encontrado",
+        "mainImage": "imagen principal",
+        "viewImage": "Ver imagen",
+        "thumbnail": "Miniatura",
+        "reviews": "reseñas",
+        "youSave": "Tú ahorras",
+        "orderNow": "Pedir ahora",
+        "moneyBackGuarantee": "Garantía de devolución de dinero de 60 días",
+        "shipsFromUSA": "Se envía desde EE. UU.",
+        "ingredients": "Ingredientes",
+        "howToUse": "Modo de uso",
+        "freeBonuses": "Bonos gratuitos incluidos",
+        "faqs": "Preguntas Frecuentes",
+        "whyWeightLossSupplements": "¿Por qué considerar suplementos para perder peso?",
+        "whyWeightLossBenefits": [
+            "Apoyan el metabolismo y los niveles de energía",
+            "Controlan el apetito y reducen los antojos",
+            "Mejoran la quema de grasa para resultados visibles",
+            "Complementan una dieta saludable y actividad física"
+        ],
+        "whyWeightLossDescription": "Las fórmulas naturales como Mitolyn están diseñadas para apoyar tus objetivos, no para reemplazar una alimentación nutritiva y el ejercicio."
+    }
+}

@@ -1,0 +1,262 @@
+{
+  "weightLoss": {
+    "title": "Todo lo que necesitas saber para bajar de peso",
+    "summary": "Los suplementos de apoyo mitocondrial libres de estimulantes son una de las mejores opciones respaldadas por la ciencia en 2026. Con la confianza de miles de personas, optimizan la producción de energía celular, aceleran el metabolismo natural, mejoran la quema de grasa, restauran la energía diaria y promueven una pérdida de peso sostenible, todo ello sin nerviosismo, bajones de energía ni productos químicos agresivos.",
+    "knowMore": "Saber más",
+    "knowLess": "Mostrar menos",
+    "sections": [
+      {
+        "type": "text",
+        "heading": "Cómo funciona",
+        "content": "Estas fórmulas se enfocan en la función mitocondrial (las centrales energéticas de sus células) para mejorar la producción de energía (ATP) y la eficiencia metabólica. Al apoyar la salud mitocondrial, la biogénesis (formación de nuevas mitocondrias) y la protección contra el estrés oxidativo, ayudan a convertir la grasa almacenada en energía utilizable, reducen la fatiga y promueven la quema de grasa natural. Los resultados se construyen gradualmente, comenzando a menudo con una mejor energía y concentración durante todo el día antes de ver una pérdida de peso visible tras semanas o meses.",
+        "link": { "text": "Leer la ciencia", "href": "/blog" }
+      },
+      {
+        "type": "list",
+        "heading": "Ingredientes clave",
+        "content": "Las mejores fórmulas cuentan con compuestos naturales de origen vegetal centrados en el apoyo mitocondrial, incluyendo:",
+        "items": [
+          "Baya de Maqui: rica en antioxidantes para combatir el estrés oxidativo y apoyar la salud celular.",
+          "Rhodiola Rosea: un adaptógeno que ayuda a controlar el estrés, reducir la fatiga y mejorar la resiliencia metabólica.",
+          "PQQ (Pirroloquinolina quinona): promueve la biogénesis mitocondrial para una mejor producción de energía.",
+          "Astaxantina (de Haematococcus): potente antioxidante que protege las células y apoya la oxidación de las grasas.",
+          "Amla (Grosella espinosa de la India): favorece la digestión, reduce la inflamación y ayuda a la salud metabólica general.",
+          "CoQ10 o similar: apoya el transporte de electrones y la energía celular.",
+          "Baya de Schisandra: adaptógeno para la energía, la concentración y el equilibrio hormonal."
+        ],
+        "link": { "text": "Ver lista completa de ingredientes e investigación", "href": "/blog" }
+      },
+      {
+        "type": "stat",
+        "heading": "Resultados probados (Reseñas de 2026)",
+        "stats": [
+          { "value": "Miles", "label": "Usuarios satisfechos que informan mejor energía y control de peso" },
+          { "value": "4.8-4.9/5", "label": "Calificación promedio de los usuarios en diversas plataformas" },
+          { "value": "Gradual", "label": "Aumento de energía en 1-4 semanas, apoyo al peso sostenible en 3-6 meses" }
+        ]
+      },
+      {
+        "type": "table",
+        "heading": "Comparación frente a otros",
+        "table": {
+          "headers": ["Característica", "Fórmulas de apoyo mitocondrial", "Quemadores estimulantes típicos", "Pastillas de metabolismo genéricas"],
+          "rows": [
+            ["Mecanismo principal", "Optimización mitocondrial", "Basado en estimulantes", "Varía / Genérico"],
+            ["Libre de estimulantes", "Sí", "No", "Varía"],
+            ["Riesgo de bajón / nerviosismo", "Ninguno", "Alto", "Medio"],
+            ["Energía sostenible y apoyo a la grasa", "Sí", "Corto plazo", "Limitado"],
+            ["Garantía de 90 días (frecuente)", "Sí", "30 días o menos", "Varía"]
+          ]
+        }
+      },
+      {
+        "type": "quote",
+        "quote": "Después de años de cansancio constante y peso rebelde, este enfoque me dio primero una resistencia constante; luego, los kilos empezaron a desaparecer de forma natural. ¡Sin nerviosismo, solo un cambio real y duradero!",
+        "author": "Recopilación de reseñas de usuarios, 2026",
+        "rating": 5
+      },
+      {
+        "type": "faq",
+        "heading": "Preguntas frecuentes",
+        "faqs": [
+          {
+            "q": "¿Qué tan pronto veré resultados?",
+            "a": "Muchos notan una mejora en la energía, la concentración y una reducción de la fatiga en 1-4 semanas. Las mejoras metabólicas visibles y el apoyo al peso sostenible suelen aparecer entre las 4 y 12 semanas, con mejores resultados tras 3-6 meses de uso constante."
+          },
+          {
+            "q": "¿Es seguro para uso diario?",
+            "a": "Sí, utilizan ingredientes naturales de origen vegetal, se fabrican en instalaciones certificadas por GMP y no contienen estimulantes. Siempre consulte a un médico si tiene condiciones de salud o toma medicamentos."
+          },
+          {
+            "q": "¿Funciona sin cambios en la dieta o el ejercicio?",
+            "a": "Mejora los procesos naturales de su cuerpo para obtener mejores resultados, pero funciona mejor cuando se combina con una nutrición equilibrada, hidratación y actividad física ligera para un control de peso sostenible."
+          },
+          {
+            "q": "¿Dónde debería comprar en 2026?",
+            "a": "Elija sitios oficiales de buena reputación o minoristas de confianza para garantizar la autenticidad, calidad y cualquier garantía disponible. Evite vendedores externos no verificados."
+          }
+        ]
+      },
+      {
+        "type": "cta",
+        "heading": "¿Listo para acelerar tu metabolismo de forma natural?",
+        "content": "Únete a miles de personas que experimentan una mejor energía y un apoyo al peso sostenible en 2026. Explora hoy mismo las opciones mitocondriales sin estimulantes (consulta los sitios oficiales para ver detalles actuales).",
+        "button": { "text": "Saber más", "href": "/reviews" }
+      }
+    ]
+  },
+  "oralProbiotics": {
+    "title": "Los mejores probióticos para dientes y encías: mejora tu salud dental de forma natural",
+    "summary": "Mantener dientes fuertes, encías sanas y un aliento fresco va mucho más allá del cepillado y el uso de hilo dental. Investigaciones modernas demuestran que la verdadera base de la salud bucal reside en el microbioma de la boca: el equilibrio entre las bacterias beneficiosas y las dañinas. Si las bacterias dañinas dominan, puedes experimentar sangrado de encías, acumulación de placa, mal aliento, sensibilidad o caries. ¿La buena noticia? La solución es simple, natural y respaldada científicamente: los probióticos orales.",
+    "knowMore": "Saber más",
+    "knowLess": "Mostrar menos",
+    "sections": [
+      {
+        "type": "text",
+        "heading": "Por qué los probióticos orales son importantes para la salud dental",
+        "content": "Los probióticos orales son bacterias beneficiosas que trabajan dentro de la boca para restaurar el equilibrio bacteriano. Mientras que los probióticos intestinales mejoran la digestión, los probióticos de salud bucal se dirigen específicamente a: salud de las encías, formación de placa, mal aliento, fuerza del esmalte dental, blanqueamiento dental, caries e inflamación. Si has probado innumerables pastas dentales, enjuagues bucales o limpiezas dentales costosas y aún luchas con problemas dentales, los probióticos pueden ser el eslabón perdido.",
+        "link": { "text": "Leer la ciencia", "href": "/blog" }
+      },
+      {
+        "type": "list",
+        "heading": "¿Cuáles son los mejores probióticos para dientes y encías?",
+        "content": "No todos los probióticos están diseñados para la boca. Se ha demostrado que cepas específicas como Streptococcus salivarius K12 y M18 logran: reducir el mal aliento, fortalecer el esmalte, reducir la placa, apoyar la reparación de las encías y combatir las bacterias que causan caries. Otras cepas poderosas incluyen:",
+        "items": [
+          "Lactobacillus reuteri",
+          "Lactobacillus paracasei",
+          "Bifidobacterium lactis"
+        ],
+        "link": { "text": "Ver lista completa de ingredientes", "href": "/blog" }
+      },
+      {
+        "type": "stat",
+        "heading": "Resultados probados",
+        "stats": [
+          { "value": "91%", "label": "Informó un aliento más fresco" },
+          { "value": "88%", "label": "Notó dientes más blancos" },
+          { "value": "4.9/5", "label": "Calificación promedio" }
+        ]
+      },
+      {
+        "type": "table",
+        "heading": "Comparación de probióticos orales frente a otros",
+        "table": {
+          "headers": ["Característica", "Probióticos orales", "Marca X", "Marca Y"],
+          "rows": [
+            ["Equilibrio del microbioma bucal", "Sí", "No", "Parcial"],
+            ["Cepas estudiadas clínicamente", "Sí", "Parcial", "No"],
+            ["Formato masticable", "Sí", "No", "Sí"],
+            ["Garantía de 60 días", "Sí", "30 días", "No"]
+          ]
+        }
+      },
+      {
+        "type": "quote",
+        "quote": "Mis encías solían sangrar en cada cepillado. Después de un mes con probióticos orales, están sanas y ¡mi sonrisa es más brillante!",
+        "author": "Maria L., 38 años, enfermera",
+        "rating": 5
+      },
+      {
+        "type": "faq",
+        "heading": "Preguntas frecuentes",
+        "faqs": [
+          {
+            "q": "¿Son buenos los probióticos para los dientes y las encías?",
+            "a": "Sí. Reducen las bacterias dañinas, fortalecen las encías y apoyan el esmalte."
+          },
+          {
+            "q": "¿Pueden los probióticos blanquear los dientes?",
+            "a": "Indirectamente, sí, al eliminar las bacterias que causan el amarillamiento y las manchas."
+          },
+          {
+            "q": "¿Cuánto tiempo tardan en funcionar los probióticos orales?",
+            "a": "La mayoría de los usuarios ven resultados en 2 a 4 semanas."
+          },
+          {
+            "q": "¿Los probióticos orales reemplazan el cepillado?",
+            "a": "No. Mejoran el cepillado y el uso de hilo dental, no los reemplazan."
+          },
+          {
+            "q": "¿Quién debería tomar probióticos orales?",
+            "a": "Cualquier persona que lidie con placa, problemas de encías, mal aliento, esmalte débil o dientes amarillos."
+          }
+        ]
+      },
+      {
+        "type": "cta",
+        "heading": "¿Listo para una sonrisa más saludable?",
+        "content": "Ya sea que busques solucionar problemas de encías, blanquear tus dientes de forma natural, eliminar el mal aliento o fortalecer el esmalte, los probióticos orales ofrecen una forma poderosa y natural de restaurar la salud dental.",
+        "button": { "text": "Comprar ahora", "href": "/reviews" }
+      }
+    ]
+  },
+  "dietarySupplements": {
+    "title": "Todo lo que Necesitas Saber Sobre los Suplementos Dietéticos",
+    "summary": "Los suplementos dietéticos se han vuelto extremadamente populares en todo el mundo, ya que las personas buscan formas más fáciles de mejorar su salud, aumentar la energía y llenar las deficiencias nutricionales. Desde vitaminas y minerales hasta extractos herbales y probióticos, estos productos están diseñados para apoyar el bienestar general.",
+    "knowMore": "Saber Más",
+    "knowLess": "Mostrar Menos",
+    "sections": [
+      {
+        "type": "text",
+        "heading": "¿Qué Son los Suplementos Dietéticos?",
+        "content": "Los suplementos dietéticos son productos que se toman por vía oral para agregar nutrientes u otras sustancias beneficiosas a tu dieta diaria. Pueden incluir vitaminas, minerales, hierbas, aminoácidos, enzimas y otros compuestos que apoyan la salud. Disponibles en tabletas, cápsulas, polvos y líquidos, no están destinados a reemplazar los alimentos sino a complementar tu dieta cuando no obtienes suficientes nutrientes de las comidas regulares.",
+        "link": { "text": "Aprende más sobre suplementos", "href": "/dietary-supplements" }
+      },
+      {
+        "type": "list",
+        "heading": "Tipos de Suplementos Dietéticos",
+        "content": "Los suplementos dietéticos vienen en muchas categorías según su función e ingredientes:",
+        "items": [
+          "Vitaminas y Minerales – Apoyan funciones corporales básicas (ej. Vitamina D, Calcio)",
+          "Suplementos Herbales – Productos a base de plantas como Ashwagandha, Cúrcuma",
+          "Suplementos de Proteínas y Fitness – Para el crecimiento y recuperación muscular",
+          "Probióticos – Apoyan la salud intestinal y la digestión",
+          "Suplementos para Bajar de Peso – Diseñados para apoyar el metabolismo y la quema de grasa",
+          "Suplementos Especializados – Para objetivos de salud específicos (cerebro, articulaciones, azúcar en sangre)"
+        ],
+        "link": { "text": "Ver todos los tipos de suplementos", "href": "/dietary-supplements" }
+      },
+      {
+        "type": "stat",
+        "heading": "Por Qué la Gente Usa Suplementos Dietéticos",
+        "stats": [
+          { "value": "70%+", "label": "Adultos usan al menos un suplemento dietético" },
+          { "value": "4.8/5", "label": "Calificación promedio de los mejores suplementos" },
+          { "value": "Millones", "label": "Personas beneficiándose del apoyo nutricional dirigido" }
+        ]
+      },
+      {
+        "type": "table",
+        "heading": "Comparación de Seguridad de Suplementos",
+        "table": {
+          "headers": ["Característica", "Suplementos de Calidad", "Productos No Verificados", "Medicamentos Recetados"],
+          "rows": [
+            ["Ingredientes Naturales", "Sí", "Varía", "No"],
+            ["Probado por Terceros", "Sí", "Rara vez", "Sí"],
+            ["Dosis Recomendada", "Claramente Etiquetada", "A menudo Falta", "Prescrita por Médico"],
+            ["Efectos Secundarios", "Mínimos", "Desconocidos", "Comunes"],
+            ["Garantía de Devolución", "Frecuentemente Disponible", "Rara", "No"]
+          ]
+        }
+      },
+      {
+        "type": "quote",
+        "quote": "Desde que comencé a tomar suplementos específicos, mis niveles de energía han mejorado drásticamente y me siento más saludable en general. Es importante elegir marcas de calidad y seguir las dosis recomendadas.",
+        "author": "Comentarios de la comunidad de salud y bienestar, 2026",
+        "rating": 5
+      },
+      {
+        "type": "faq",
+        "heading": "Preguntas Frecuentes",
+        "faqs": [
+          {
+            "q": "¿Son necesarios los suplementos dietéticos?",
+            "a": "No siempre. Son útiles si tu dieta carece de ciertos nutrientes."
+          },
+          {
+            "q": "¿Pueden los suplementos reemplazar la comida?",
+            "a": "No, están destinados a apoyar, no a reemplazar, una dieta saludable."
+          },
+          {
+            "q": "¿Son seguros los suplementos naturales?",
+            "a": "No siempre. 'Natural' no garantiza seguridad. Siempre elige marcas de confianza."
+          },
+          {
+            "q": "¿Puedo tomar múltiples suplementos juntos?",
+            "a": "Sí, pero ten cuidado con las interacciones y sobredosis. Consulta a un profesional de salud."
+          },
+          {
+            "q": "¿Por cuánto tiempo debo tomar suplementos?",
+            "a": "Depende de tu objetivo de salud y el consejo de tu médico."
+          }
+        ]
+      },
+      {
+        "type": "cta",
+        "heading": "¿Listo para Apoyar tu Salud de Forma Natural?",
+        "content": "Explora nuestra selección curada de suplementos dietéticos que incluyen apoyo cerebral, salud prostática y opciones de bienestar general respaldadas por la ciencia y reseñas reales de clientes.",
+        "button": { "text": "Explorar Suplementos", "href": "/dietary-supplements" }
+      }
+    ]
+  }
+}

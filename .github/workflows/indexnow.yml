@@ -1,0 +1,46 @@
+name: IndexNow submit
+
+# Keeps search engines (Bing, Yandex, etc.) notified of the site's URLs via the
+# existing /api/indexnow endpoint. Without this the endpoint is never called, so
+# Search Console / Bing only ever saw the single manual test submission.
+#
+# Setup (one time):
+#   Repo → Settings → Secrets and variables → Actions → New repository secret
+#     Name:  INDEXNOW_TOKEN
+#     Value: <the same value as INDEXNOW_TOKEN in the site's environment>
+#
+# After deploying the PRIMARY_COUNTRIES change, `scope:"all"` submits only the
+# indexable primary-market URLs (the intended set), not all 246 countries.
+
+on:
+  schedule:
+    - cron: "0 6 * * *" # daily at 06:00 UTC
+  workflow_dispatch: # allow manual runs from the Actions tab
+
+jobs:
+  submit:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Submit all URLs to IndexNow
+        env:
+          INDEXNOW_TOKEN: ${{ secrets.INDEXNOW_TOKEN }}
+          ENDPOINT: https://www.supplelogic.com/api/indexnow
+        run: |
+          if [ -z "$INDEXNOW_TOKEN" ]; then
+            echo "::error::INDEXNOW_TOKEN secret is not set. Add it under Settings → Secrets and variables → Actions."
+            exit 1
+          fi
+          echo "Submitting scope=all to $ENDPOINT"
+          response=$(curl -sS -w $'\n%{http_code}' -X POST \
+            -H "Authorization: Bearer $INDEXNOW_TOKEN" \
+            -H "Content-Type: application/json" \
+            -d '{"scope":"all"}' \
+            "$ENDPOINT")
+          code=$(printf '%s' "$response" | tail -n1)
+          body=$(printf '%s' "$response" | sed '$d')
+          echo "HTTP $code"
+          echo "$body"
+          if [ "$code" != "200" ]; then
+            echo "::error::IndexNow submission failed (HTTP $code)"
+            exit 1
+          fi
