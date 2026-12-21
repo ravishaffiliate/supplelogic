@@ -32,6 +32,7 @@ export function isPrimaryCountry(country?: string | null): boolean {
 export const STATIC_PAGES = [
     "",
     "about",
+    "contact",
     "privacy",
     "reviews",
     "terms",
@@ -52,11 +53,9 @@ export const PRODUCT_HIERARCHY: Record<string, string[]> = {
         "leanbiome",
         "sleep-lean",
         "bellyflush",
-        "citrusburn",
     ],
     "dental-health-supplements": [
         "prodentim",
-        "dentolyn",
         "dentalprime",
         "provadent",
     ],

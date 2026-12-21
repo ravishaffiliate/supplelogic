@@ -6,6 +6,7 @@ import Logo from "../Logo/logo"
 import Link from "next/link"
 import LanguageSwitcher from "./LanguageSwitcher"
 import { LINK_BASE } from "@/lib/links"
+import { CONTACT_EMAIL } from "@/lib/links"
 import {
   PRODUCT_CATALOG,
   getProductInternalUrl,
@@ -33,6 +34,7 @@ export function Footer({ translations, country, locale }: FooterProps) {
   const t = translations
   // Internal nav links are pinned to the US/EN market on every country.
   const basePath = LINK_BASE
+  const contactLabel = t.footer?.contactUs || (locale === "es" ? "Contacto" : "Contact Us")
 
   return (
     <footer className="bg-gradient-to-r from-emerald-50 to-teal-50 text-gray-800">
@@ -86,6 +88,11 @@ export function Footer({ translations, country, locale }: FooterProps) {
                   {t.nav.about}
                 </Link>
               </li>
+              <li>
+                <Link href={`${basePath}/contact`} className="text-gray-600 hover:text-emerald-600 transition-colors">
+                  {contactLabel}
+                </Link>
+              </li>
             </ul>
           </div>
 
@@ -113,6 +120,9 @@ export function Footer({ translations, country, locale }: FooterProps) {
               <div className="flex items-center gap-2">
                 <LanguageSwitcher />
               </div>
+              <a href={`mailto:${CONTACT_EMAIL}`} className="block text-gray-600 hover:text-emerald-600 transition-colors">
+                {CONTACT_EMAIL}
+              </a>
             </div>
           </div>
 

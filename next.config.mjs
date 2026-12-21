@@ -38,6 +38,20 @@ const nextConfig = {
         destination: "https://www.supplelogic.com/:path*",
         permanent: true,
       },
+      // Dentolyn was discontinued: send its old review URLs (any market) to
+      // the dental health category instead of a 404.
+      {
+        source: "/:country/:locale/dental-health-supplements/dentolyn",
+        destination: "/:country/:locale/dental-health-supplements",
+        permanent: true,
+      },
+      // CitrusBurn was discontinued too: send its old review URLs to the
+      // weight loss category.
+      {
+        source: "/:country/:locale/weight-loss-supplements/citrusburn",
+        destination: "/:country/:locale/weight-loss-supplements",
+        permanent: true,
+      },
       // /best-value and /best-value-package were linked from CTAs and
       // structured data but never existed (404). Send them to the home page:
       // the bare form goes to "/" (the middleware then localizes it), and the

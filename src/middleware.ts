@@ -43,6 +43,16 @@ function isBot(req: NextRequest): boolean {
   return BOT_UA_REGEX.test(req.headers.get("user-agent") ?? "");
 }
 
+const HOME_LINK_HEADER = [
+  '</llms.txt>; rel="alternate"; type="text/plain"',
+  '</.well-known/mcp/server-card.json>; rel="service-desc"; type="application/json"',
+].join(", ");
+
+/** True when the client explicitly asks for Markdown (browsers never do). */
+function prefersMarkdown(req: NextRequest): boolean {
+  return /\btext\/markdown\b/i.test(req.headers.get("accept") ?? "");
+}
+
 /**
  * Get the browser language from the request headers
  * @param req NextRequest object
@@ -121,13 +131,27 @@ export async function middleware(req: NextRequest) {
 
   const remainingPath = pathParts.slice(pathIndex);
 
+  const isLocalizedPage = !!(urlCountry && urlLanguage && pathIndex === 2);
+  const isLocaleHome = isLocalizedPage && remainingPath.length === 0;
+
+  // Agents that ask for Markdown get a compact Markdown version of the
+  // homepage instead of the full HTML.
+  if (isLocaleHome && prefersMarkdown(req)) {
+    return NextResponse.rewrite(new URL(`/api/markdown/${urlCountry}/${urlLanguage}`, req.url));
+  }
+
   // Prepare the response
   const res = NextResponse.next();
   res.headers.set("x-next-url-path", req.nextUrl.pathname);
   res.headers.set("x-next-url-query", req.nextUrl.search);
+  if (isLocaleHome) {
+    // Point agents at the machine-readable versions of the site.
+    res.headers.set("Link", HOME_LINK_HEADER);
+    res.headers.set("Vary", "Accept");
+  }
 
   // If both country and language are valid at the start, continue
-  if (urlCountry && urlLanguage && pathIndex === 2) {
+  if (isLocalizedPage) {
     return res;
   }
 
@@ -181,6 +205,6 @@ export async function middleware(req: NextRequest) {
 
 export const config = {
   matcher: [
-    "/((?!_next/static|_next/image|assets|favicon-96x96.png|favicon-180x180.png|favicon.ico|favicon.svg|google059bd1b2c050b28b.html|robots.txt|sw.js|manifest.webmanifest|[^/]+\\.txt$|api|^app$|^app/|sitemap-index.xml|[a-zA-Z]{2}/sitemap.xml|[a-zA-Z]{2}/[a-zA-Z]{2}/sitemap.xml).*)",
+    "/((?!_next/static|_next/image|assets|favicon-96x96.png|favicon-180x180.png|favicon.ico|favicon.svg|google059bd1b2c050b28b.html|robots.txt|\\.well-known|sw.js|manifest.webmanifest|[^/]+\\.txt$|api|^app$|^app/|sitemap-index.xml|[a-zA-Z]{2}/sitemap.xml|[a-zA-Z]{2}/[a-zA-Z]{2}/sitemap.xml).*)",
   ],
 };

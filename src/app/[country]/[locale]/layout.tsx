@@ -11,6 +11,7 @@ import { countryNamesByISO } from "@/lib/country";
 import { SITE_ORIGIN, primaryHreflang, robotsFor } from "@/lib/seo";
 import { JsonLd } from "@/components/JsonLd";
 import { organizationSchema, websiteSchema } from "@/lib/structured-data";
+import { WebMcpTools } from "@/components/WebMcpTools";
 
 const spaceGrotesk = Space_Grotesk({
   subsets: ["latin"],
@@ -91,6 +92,18 @@ export default async function LocaleLayout({
   const { country, locale: rawLocale } = await params;
   const locale = rawLocale as Locale;
   const translations = await getTranslation(locale); // Ensure async if needed
+  // Header and Footer are client components, so every prop is serialized into
+  // the page. Pass only the strings they read: the full translation bundle
+  // (~150 KB of product copy) was being shipped on every page.
+  const chromeTranslations = {
+    nav: translations.nav,
+    footer: translations.footer,
+    categories: {
+      weightLoss: translations.categories?.weightLoss,
+      energy: translations.categories?.energy,
+      wellness: translations.categories?.wellness,
+    },
+  };
 
   return (
     <html lang={locale} className={`${spaceGrotesk.variable} ${dmSans.variable}`}>
@@ -98,11 +111,12 @@ export default async function LocaleLayout({
         {/* Site-wide identity for search engines (same JSON-LD approach the blog
             post page uses). */}
         <JsonLd data={[organizationSchema(), websiteSchema()]} />
-        <Header country={country} locale={locale} translations={translations} />
+        <Header country={country} locale={locale} translations={chromeTranslations} />
         <main className="flex-grow">
           <TranslationProvider locale={locale}>{children}</TranslationProvider>
         </main>
-        <Footer country={country} locale={locale} translations={translations} />
+        <Footer country={country} locale={locale} translations={chromeTranslations} />
+        <WebMcpTools />
       </body>
     </html>
   );

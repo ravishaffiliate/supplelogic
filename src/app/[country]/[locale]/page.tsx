@@ -4,7 +4,10 @@ import { HomeHeroCarousel } from "@/components/home/homecarouse"
 import { ReviewsSection } from "@/components/home/ReviewsSection"
 import { TrustSection } from "@/components/home/TrustSection"
 import { getTranslation } from "@/lib/i18n"
-import { ProductknowMoreSection } from "@/components/productKnowMore" 
+import { ProductknowMoreSection } from "@/components/productKnowMore"
+import { JsonLd } from "@/components/JsonLd"
+import { itemListSchema } from "@/lib/structured-data"
+import { PRODUCT_CATALOG, getProductInternalUrl } from "@/lib/products-catalog"
 
 export default async function HomePage({ params }: { params: Promise<{ locale: string; country: string }> }) {
   const { locale, country } = await params
@@ -228,10 +231,22 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
 
   return (
     <div>
-      <HomeHeroCarousel translations={translations} locale={locale} country={country} />
-      <CategoriesSection translations={translations} locale={locale} country={country} />
-      <TrustSection translations={translations} />
-      <ReviewsSection translations={translations} />
+      <JsonLd
+        data={itemListSchema(
+          "Supplement reviews",
+          PRODUCT_CATALOG.map((p) => ({
+            name: `${p.displayName} Review`,
+            path: getProductInternalUrl(p),
+          }))
+        )}
+      />
+      {/* These sections are client components: pass each one only the
+          translation keys it reads, so the page doesn't serialize the whole
+          translation bundle into its HTML. */}
+      <HomeHeroCarousel translations={{ hero: translations.hero, common: translations.common }} locale={locale} country={country} />
+      <CategoriesSection translations={{ categories: translations.categories, common: translations.common }} locale={locale} country={country} />
+      <TrustSection translations={{ trust: translations.trust }} />
+      <ReviewsSection translations={{ reviews: translations.reviews }} />
       <ProductknowMoreSection translations={{ productKnowMore: combinedKnowMoreData }} />
     </div>
   )

@@ -76,17 +76,6 @@ export const PRODUCT_CATALOG: ProductCatalogEntry[] = [
     aliases: ["belly flush", "belly-flush"],
     image: null,
   },
-  {
-    slug: "citrusburn",
-    displayName: "CitrusBurn",
-    category: "weight-loss-supplements",
-    aliases: ["citrus burn", "citrus-burn"],
-    image: {
-      src: "/assets/citrusburn/citrusburn.webp",
-      width: 800,
-      height: 800,
-    },
-  },
 
   // ─── dental-health-supplements ───────────────────────────────────
   {
@@ -96,17 +85,6 @@ export const PRODUCT_CATALOG: ProductCatalogEntry[] = [
     aliases: ["pro dentim", "pro-dentim", "prodentim probiotic"],
     image: {
       src: "/assets/Prodentim/prodentim-supplement.webp",
-      width: 800,
-      height: 800,
-    },
-  },
-  {
-    slug: "dentolyn",
-    displayName: "Dentolyn",
-    category: "dental-health-supplements",
-    aliases: [],
-    image: {
-      src: "/assets/Dentolyn/dentolyn.png",
       width: 800,
       height: 800,
     },
