@@ -45,23 +45,9 @@
         "reviews": 2847,
         "learnMoreUrl": "https://bellyflush-official.com/learn-more",
         "buyNow": "Buy Now",
-        "buyUrl": "https://4b196jnlxefz5qf6q5zov4fs8k.hop.clickbank.net/?&traffic_source=website",
+        "buyUrl": "https://004faooip7cx7v51r8nou71p0n.hop.clickbank.net/?&traffic_source=website",
         "isNew": true,
         "slug": "bellyflush"
-      },
-      {
-        "category": "Weight Loss Supplements",
-        "categorySlug": "weight-loss-supplements",
-        "name": "CitrusBurn Weight Loss Supplements",
-        "image": "https://supplelogic.com/assets/citrusburn/citrus-burn-offer.png",
-        "supply": "30 Days Supply",
-        "rating": 4.9,
-        "reviews": 2847,
-        "learnMoreUrl": "https://citrusburn-official.com/learn-more",
-        "buyNow": "Buy Now",
-        "buyUrl": "https://b04f5nmuo7ky5sa4vh1hz42jq0.hop.clickbank.net/?&traffic_source=website",
-        "isNew": true,
-        "slug": "citrusburn"
       },
       {
         "category": "Oral Health Supplements",
@@ -227,28 +213,13 @@
             "discount": "16% off",
             "image": "https://res.cloudinary.com/dpqnfjpdw/image/upload/v1766323113/bellyflush/BellyFlush-Bottle-Graphic-500px-1_lihmwp.png",
             "supply": "30 Days Supply",
-            "link": "https://4b196jnlxefz5qf6q5zov4fs8k.hop.clickbank.net/?&traffic_source=website",
+            "link": "https://004faooip7cx7v51r8nou71p0n.hop.clickbank.net/?&traffic_source=website",
             "buyNow": "Buy Now",
             "rating": 4.9,
             "reviews": 2847,
             "premiumPrice": "$25",
             "id": 10,
             "slug": "bellyflush"
-          },
-          {
-            "name": "CitrusBurn ",
-            "price": "$49",
-            "originalPrice": "$58",
-            "discount": "16% off",
-            "image": "/assets/citrusburn/citrus-burn-offer.png",
-            "supply": "30 Days Supply",
-            "link": "https://b04f5nmuo7ky5sa4vh1hz42jq0.hop.clickbank.net/?&traffic_source=website",
-            "buyNow": "Buy Now",
-            "rating": 4.9,
-            "reviews": 2847,
-            "premiumPrice": "$39",
-            "id": 11,
-            "slug": "citrusburn"
           },
           {
             "name": "LeanBiome ",
@@ -479,30 +450,6 @@
         "location": "Mumbai, India",
         "rating": 5,
         "text": "I started using Sleep Lean because my sleep cycle was completely disturbed. Within a few days, I was sleeping deeper and waking up refreshed.",
-        "verified": true
-      },
-      {
-        "id": 6,
-        "name": "Jason M.",
-        "location": "California, USA",
-        "rating": 5,
-        "text": "I started using CitrusBurn to support my metabolism, and after a few weeks I noticed better energy levels and fewer cravings. It doesn’t feel harsh like some weight supplements I’ve tried before. Easy to take and fits well with my daily routine.",
-        "verified": true
-      },
-      {
-        "id": 7,
-        "name": "Amanda L.",
-        "location": "Texas, USA",
-        "rating": 5,
-        "text": "CitrusBurn has been a nice addition to my weight management plan. I use it along with diet and walking, and it helps me stay consistent. I like that it’s plant-based and doesn’t cause jitters.",
-        "verified": true
-      },
-      {
-        "id": 8,
-        "name": "Robert S.",
-        "location": "Florida, USA",
-        "rating": 5,
-        "text": "I’ve been taking CitrusBurn for about a month now. The results were gradual, but I feel lighter and more in control of my appetite. It’s not a magic pill, but it definitely supports healthy weight goals.",
         "verified": true
       }
     ]

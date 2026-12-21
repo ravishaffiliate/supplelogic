@@ -45,6 +45,13 @@ const nextConfig = {
         destination: "/:country/:locale/dental-health-supplements",
         permanent: true,
       },
+      // CitrusBurn was discontinued too: send its old review URLs to the
+      // weight loss category.
+      {
+        source: "/:country/:locale/weight-loss-supplements/citrusburn",
+        destination: "/:country/:locale/weight-loss-supplements",
+        permanent: true,
+      },
     ];
   },
 

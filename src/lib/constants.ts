@@ -53,7 +53,6 @@ export const PRODUCT_HIERARCHY: Record<string, string[]> = {
         "leanbiome",
         "sleep-lean",
         "bellyflush",
-        "citrusburn",
     ],
     "dental-health-supplements": [
         "prodentim",

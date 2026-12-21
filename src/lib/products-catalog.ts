@@ -76,17 +76,6 @@ export const PRODUCT_CATALOG: ProductCatalogEntry[] = [
     aliases: ["belly flush", "belly-flush"],
     image: null,
   },
-  {
-    slug: "citrusburn",
-    displayName: "CitrusBurn",
-    category: "weight-loss-supplements",
-    aliases: ["citrus burn", "citrus-burn"],
-    image: {
-      src: "/assets/citrusburn/citrusburn.webp",
-      width: 800,
-      height: 800,
-    },
-  },
 
   // ─── dental-health-supplements ───────────────────────────────────
   {
