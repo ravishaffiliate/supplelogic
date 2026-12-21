@@ -57,7 +57,6 @@ export const PRODUCT_HIERARCHY: Record<string, string[]> = {
     ],
     "dental-health-supplements": [
         "prodentim",
-        "dentolyn",
         "dentalprime",
         "provadent",
     ],

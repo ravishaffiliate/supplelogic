@@ -38,6 +38,13 @@ const nextConfig = {
         destination: "https://www.supplelogic.com/:path*",
         permanent: true,
       },
+      // Dentolyn was discontinued: send its old review URLs (any market) to
+      // the dental health category instead of a 404.
+      {
+        source: "/:country/:locale/dental-health-supplements/dentolyn",
+        destination: "/:country/:locale/dental-health-supplements",
+        permanent: true,
+      },
     ];
   },
 

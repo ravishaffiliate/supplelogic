@@ -301,21 +301,6 @@
             "slug": "provadent"
           },
           {
-            "name": "Dentolyn",
-            "price": "$49",
-            "originalPrice": "$58",
-            "discount": "16% off",
-            "image": "/assets/Dentolyn/dentolyn.png",
-            "supply": "30 Days Supply",
-            "link": "https://abcc6nqix6iueubzii0cww2p6p.hop.clickbank.net/?&traffic_source=website",
-            "buyNow": "Buy Now",
-            "rating": 4.8,
-            "reviews": 90000,
-            "premiumPrice": "$39",
-            "id": 18,
-            "slug": "dentolyn"
-          },
-          {
             "name": "DentalPrime",
             "price": "$49",
             "originalPrice": "$58",

@@ -101,17 +101,6 @@ export const PRODUCT_CATALOG: ProductCatalogEntry[] = [
     },
   },
   {
-    slug: "dentolyn",
-    displayName: "Dentolyn",
-    category: "dental-health-supplements",
-    aliases: [],
-    image: {
-      src: "/assets/Dentolyn/dentolyn.png",
-      width: 800,
-      height: 800,
-    },
-  },
-  {
     slug: "dentalprime",
     displayName: "DentalPrime",
     category: "dental-health-supplements",
