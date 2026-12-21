@@ -7,6 +7,7 @@ import { getAllPosts, type BlogListItem } from "@/lib/blog";
 import { countryNamesByISO } from "@/lib/country";
 import { SITE_ORIGIN, primaryHreflang, robotsFor } from "@/lib/seo";
 import { LINK_BASE } from "@/lib/links";
+import { DentalHub } from "@/components/blog/DentalHub";
 
 export const revalidate = 60;
 
@@ -152,6 +153,9 @@ export default async function BlogIndexPage({
               </div>
             </section>
           )}
+
+          {/* DENTAL HEALTH HUB — topic clusters + dental product reviews */}
+          <DentalHub />
 
           {/* CATEGORY FILTER + GRID */}
           {rest.length > 0 && (

@@ -11,6 +11,8 @@ import {
   Tag,
   ShoppingBag,
   ShieldCheck,
+  HelpCircle,
+  BookOpenCheck,
 } from "lucide-react";
 
 import {
@@ -207,6 +209,23 @@ export default async function BlogPostPage({
     keywords: post.keywords.join(", "),
   };
 
+  const faqs = post.faqs ?? [];
+  const faqSchema =
+    faqs.length > 0
+      ? {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          mainEntity: faqs.map((f) => ({
+            "@type": "Question",
+            name: f.question,
+            acceptedAnswer: { "@type": "Answer", text: f.answer },
+          })),
+        }
+      : null;
+  if (faqs.length > 0) {
+    tocItems.push({ id: "faq", label: "Frequently asked questions" });
+  }
+
   const breadcrumb = breadcrumbSchema([
     { name: "Home", path: `/${country}/${locale}` },
     { name: "Blog", path: `/${country}/${locale}/blog` },
@@ -226,6 +245,12 @@ export default async function BlogPostPage({
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumb) }}
         />
+        {faqSchema && (
+          <script
+            type="application/ld+json"
+            dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+          />
+        )}
 
         {/* HERO */}
         <header className="relative overflow-hidden border-b border-stone-200 bg-white">
@@ -327,6 +352,10 @@ export default async function BlogPostPage({
               <TableOfContents items={tocItems} variant="mobile" />
 
               <ProseBody post={post} country={country} locale={locale} />
+
+              {faqs.length > 0 && <FaqBlock faqs={faqs} />}
+
+              {faqs.length > 0 && <ReviewMethodBlock />}
 
               {/* Inline products */}
               {post.products.length > 0 && (
@@ -453,6 +482,9 @@ function ProseBody({
         prose-ul:my-5 prose-ol:my-5
         prose-img:rounded-xl prose-img:shadow-sm prose-img:border prose-img:border-stone-200
         prose-hr:border-stone-200 prose-hr:my-12
+        prose-table:my-8 prose-table:text-sm prose-thead:border-stone-300
+        prose-th:bg-stone-100 prose-th:px-3 prose-th:py-2 prose-th:text-left prose-th:font-semibold prose-th:text-stone-900
+        prose-td:px-3 prose-td:py-2 prose-td:align-top prose-td:text-stone-700
         prose-code:rounded prose-code:bg-stone-100 prose-code:px-1.5 prose-code:py-0.5 prose-code:text-stone-800 prose-code:before:content-none prose-code:after:content-none
         [&_section:first-of-type_p:first-of-type]:first-letter:font-serif
         [&_section:first-of-type_p:first-of-type]:first-letter:text-7xl
@@ -510,6 +542,61 @@ function ProseBody({
         </section>
       ))}
     </div>
+  );
+}
+
+function FaqBlock({ faqs }: { faqs: NonNullable<BlogPostFull["faqs"]> }) {
+  return (
+    <section
+      id="faq"
+      className="not-prose mt-16 scroll-mt-24 rounded-2xl border border-stone-200 bg-white p-6 md:p-8 shadow-sm"
+    >
+      <h2 className="flex items-center gap-2 font-serif text-2xl md:text-3xl font-semibold text-stone-900">
+        <HelpCircle className="size-5 text-emerald-700" />
+        Frequently asked questions
+      </h2>
+      <div className="mt-6 divide-y divide-stone-200">
+        {faqs.map((f) => (
+          <details key={f.question} className="group py-4" open>
+            <summary className="cursor-pointer list-none font-semibold text-stone-900 marker:hidden">
+              <span className="mr-2 text-emerald-700 group-open:hidden">+</span>
+              <span className="mr-2 hidden text-emerald-700 group-open:inline">−</span>
+              {f.question}
+            </summary>
+            <p className="mt-2 text-[0.98rem] leading-relaxed text-stone-700">
+              {f.answer}
+            </p>
+          </details>
+        ))}
+      </div>
+    </section>
+  );
+}
+
+function ReviewMethodBlock() {
+  return (
+    <aside className="not-prose mt-10 rounded-2xl border border-amber-200 bg-amber-50/60 p-6 text-sm leading-relaxed text-stone-700">
+      <h2 className="flex items-center gap-2 font-serif text-lg font-semibold text-stone-900">
+        <BookOpenCheck className="size-4 text-amber-700" />
+        How we researched this article
+      </h2>
+      <p className="mt-2">
+        SuppleLogic editors build each guide from primary sources — peer-reviewed
+        studies indexed on PubMed, American Dental Association (ADA) guidance,
+        the National Institute of Dental and Craniofacial Research (NIDCR) and
+        U.S. FDA documentation — and link to them in the text. Product mentions
+        are affiliate links: we may earn a commission at no extra cost to you,
+        and that never changes what the evidence says.
+      </p>
+      <p className="mt-2">
+        <strong className="text-stone-900">Medical disclaimer:</strong> this
+        content is educational and is not a substitute for diagnosis or
+        treatment by a dentist or physician. Supplements are not intended to
+        diagnose, treat, cure or prevent any disease. See a dental professional
+        for bleeding that lasts more than two weeks, loose teeth, swelling or
+        pain.
+      </p>
+    </aside>
   );
 }
 

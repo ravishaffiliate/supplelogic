@@ -1,5 +1,11 @@
 import { unstable_cache } from "next/cache";
 import { prisma } from "@/lib/prisma";
+import {
+  STATIC_POST_LIST,
+  STATIC_POST_SLUGS,
+  getStaticPost,
+  isStaticPostSlug,
+} from "@/lib/static-blog";
 
 // Cross-request cache so multiple components rendering the same blog data
 // (e.g. blog index page + related-posts on a post page) hit the DB once
@@ -49,11 +55,15 @@ export type BlogListItem = {
   keywords: string[];
 };
 
+export type BlogFaq = { question: string; answer: string };
+
 export type BlogPostFull = BlogListItem & {
   sections: BlogSection[];
   products: BlogProduct[];
   internal_links: BlogInternalLink[];
   images: BlogImage[];
+  /** Only repository-hosted posts carry FAQs (rendered with FAQPage schema). */
+  faqs?: BlogFaq[];
 };
 
 // Show all posts regardless of status. The automation pipeline currently
@@ -107,7 +117,7 @@ function toListItem(p: {
   };
 }
 
-export const getAllPosts = unstable_cache(
+const dbGetAllPosts = unstable_cache(
   async (): Promise<BlogListItem[]> => {
     const posts = await prisma.post.findMany({
       where: PUBLISHED_FILTER,
@@ -124,7 +134,7 @@ export const getAllPosts = unstable_cache(
   { revalidate: CACHE_REVALIDATE_SECONDS, tags: [BLOG_CACHE_TAG] }
 );
 
-export const getPublishedSlugs = unstable_cache(
+const dbGetPublishedSlugs = unstable_cache(
   async (): Promise<string[]> => {
     const posts = await prisma.post.findMany({
       where: PUBLISHED_FILTER,
@@ -136,7 +146,7 @@ export const getPublishedSlugs = unstable_cache(
   { revalidate: CACHE_REVALIDATE_SECONDS, tags: [BLOG_CACHE_TAG] }
 );
 
-export const getPostBySlug = unstable_cache(
+const dbGetPostBySlug = unstable_cache(
   async (slug: string): Promise<BlogPostFull | null> => {
     const post = await prisma.post.findFirst({
       where: { slug, ...PUBLISHED_FILTER },
@@ -184,7 +194,7 @@ export const getPostBySlug = unstable_cache(
   { revalidate: CACHE_REVALIDATE_SECONDS, tags: [BLOG_CACHE_TAG] }
 );
 
-export const getRelatedPosts = unstable_cache(
+const dbGetRelatedPosts = unstable_cache(
   async (
     slug: string,
     categories: string[],
@@ -211,3 +221,83 @@ export const getRelatedPosts = unstable_cache(
   ["blog:getRelatedPosts"],
   { revalidate: CACHE_REVALIDATE_SECONDS, tags: [BLOG_CACHE_TAG] }
 );
+
+// ─── Public API: repository posts merged with DB posts ──────────────────────
+//
+// Repository posts (src/content/blog) never depend on the database, so the DB
+// part is time-boxed and any failure degrades to "static posts only" instead
+// of an empty blog. A DB post whose slug matches a repository post is hidden:
+// the repository version wins.
+
+const DB_TIMEOUT_MS = 6000;
+
+async function safeDb<T>(promise: Promise<T>, fallback: T, label: string): Promise<T> {
+  let timer: ReturnType<typeof setTimeout> | undefined;
+  try {
+    return await Promise.race([
+      promise,
+      new Promise<never>((_, reject) => {
+        timer = setTimeout(
+          () => reject(new Error(`${label} timed out after ${DB_TIMEOUT_MS}ms`)),
+          DB_TIMEOUT_MS
+        );
+      }),
+    ]);
+  } catch (err) {
+    console.error(`[blog] ${label} failed:`, err);
+    return fallback;
+  } finally {
+    if (timer) clearTimeout(timer);
+  }
+}
+
+function sortByDate(posts: BlogListItem[]): BlogListItem[] {
+  const t = (p: BlogListItem) => new Date(p.published_at ?? p.created_at).getTime();
+  return [...posts].sort((a, b) => t(b) - t(a));
+}
+
+export async function getAllPosts(): Promise<BlogListItem[]> {
+  const db = await safeDb(dbGetAllPosts(), [], "getAllPosts");
+  return sortByDate([
+    ...STATIC_POST_LIST,
+    ...db.filter((p) => !isStaticPostSlug(p.slug)),
+  ]);
+}
+
+export async function getPublishedSlugs(): Promise<string[]> {
+  const db = await safeDb(dbGetPublishedSlugs(), [], "getPublishedSlugs");
+  return Array.from(new Set([...STATIC_POST_SLUGS, ...db]));
+}
+
+export async function getPostBySlug(slug: string): Promise<BlogPostFull | null> {
+  const local = getStaticPost(slug);
+  if (local) return local;
+  return dbGetPostBySlug(slug);
+}
+
+export async function getRelatedPosts(
+  slug: string,
+  categories: string[],
+  take = 3
+): Promise<BlogListItem[]> {
+  const matches = (p: BlogListItem) =>
+    p.slug !== slug &&
+    (categories.length === 0 || p.categories.some((c) => categories.includes(c)));
+
+  const local = STATIC_POST_LIST.filter(matches);
+  if (local.length >= take) {
+    // Prefer posts sharing the most categories, then newest.
+    const score = (p: BlogListItem) =>
+      p.categories.filter((c) => categories.includes(c)).length;
+    return [...local]
+      .sort((a, b) => score(b) - score(a))
+      .slice(0, take);
+  }
+
+  const db = await safeDb(
+    dbGetRelatedPosts(slug, categories, take),
+    [],
+    "getRelatedPosts"
+  );
+  return [...local, ...db.filter((p) => !isStaticPostSlug(p.slug))].slice(0, take);
+}
