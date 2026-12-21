@@ -12,6 +12,10 @@
  * Kept dependency-free so it is safe to import from client components.
  */
 
+// Public contact address: shown on the contact page, in the footer and in the
+// Organization JSON-LD so people and agents can reach us.
+export const CONTACT_EMAIL = "contact@supplelogic.com";
+
 export const LINK_COUNTRY = "us";
 export const LINK_LOCALE = "en";
 

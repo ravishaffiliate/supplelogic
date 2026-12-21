@@ -13,6 +13,7 @@
  */
 
 import { SITE_ORIGIN } from "@/lib/seo";
+import { CONTACT_EMAIL } from "@/lib/links";
 
 const ORG_NAME = "SuppleLogic";
 const ORG_LOGO = `${SITE_ORIGIN}/favicon-180x180.png`;
@@ -26,9 +27,20 @@ export function organizationSchema() {
   return {
     "@context": "https://schema.org",
     "@type": "Organization",
+    "@id": `${SITE_ORIGIN}/#organization`,
     name: ORG_NAME,
     url: SITE_ORIGIN,
     logo: ORG_LOGO,
+    description:
+      "Independent, research-driven reviews of weight loss, dental health and dietary supplements.",
+    email: CONTACT_EMAIL,
+    contactPoint: {
+      "@type": "ContactPoint",
+      contactType: "customer support",
+      email: CONTACT_EMAIL,
+      url: `${SITE_ORIGIN}/us/en/contact`,
+      availableLanguage: ["English", "Spanish"],
+    },
   };
 }
 
@@ -38,6 +50,7 @@ export function websiteSchema() {
     "@type": "WebSite",
     name: ORG_NAME,
     url: SITE_ORIGIN,
+    publisher: { "@id": `${SITE_ORIGIN}/#organization` },
   };
 }
 
@@ -108,6 +121,21 @@ export function faqPageSchema(items: FaqItem[]) {
       "@type": "Question",
       name: f.question,
       acceptedAnswer: { "@type": "Answer", text: f.answer },
+    })),
+  };
+}
+
+/** ItemList of review pages, e.g. the product reviews linked from the homepage. */
+export function itemListSchema(name: string, items: { name: string; path: string }[]) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    name,
+    itemListElement: items.map((item, i) => ({
+      "@type": "ListItem",
+      position: i + 1,
+      name: item.name,
+      url: abs(item.path),
     })),
   };
 }

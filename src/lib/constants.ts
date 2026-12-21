@@ -32,6 +32,7 @@ export function isPrimaryCountry(country?: string | null): boolean {
 export const STATIC_PAGES = [
     "",
     "about",
+    "contact",
     "privacy",
     "reviews",
     "terms",
