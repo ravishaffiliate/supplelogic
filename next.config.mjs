@@ -52,6 +52,21 @@ const nextConfig = {
         destination: "/:country/:locale/weight-loss-supplements",
         permanent: true,
       },
+      // /best-value and /best-value-package were linked from CTAs and
+      // structured data but never existed (404). Send them to the home page:
+      // the bare form goes to "/" (the middleware then localizes it), and the
+      // localized form the middleware already produced goes to that locale's
+      // home page.
+      {
+        source: "/:page(best-value|best-value-package)",
+        destination: "/",
+        permanent: true,
+      },
+      {
+        source: "/:country([a-zA-Z]{2})/:locale(en|es)/:page(best-value|best-value-package)",
+        destination: "/:country/:locale",
+        permanent: true,
+      },
     ];
   },
 
