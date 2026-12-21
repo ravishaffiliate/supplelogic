@@ -173,5 +173,60 @@
         "verified": true
       }
     ]
+  },
+  "reviewsPage": {
+    "title": "Customer Reviews - MITOLYN | Real Results & Testimonials",
+    "description": "Read authentic reviews and success stories from MITOLYN users. Discover how our premium supplements have transformed lives.",
+    "hero": {
+      "badge": "Customer Reviews",
+      "title": "What Our Customers Say",
+      "description": "Real results from real people"
+    },
+    "stats": [
+      {
+        "icon": "Users",
+        "value": "50,000+",
+        "label": "Satisfied Customers"
+      },
+      {
+        "icon": "Star",
+        "value": "4.8/5",
+        "label": "Average Rating"
+      },
+      {
+        "icon": "TrendingUp",
+        "value": "92%",
+        "label": "Success Rate"
+      },
+      {
+        "icon": "Award",
+        "value": "15,000+",
+        "label": "5-Star Reviews"
+      }
+    ],
+    "categories": {
+      "title": "Explore Reviews by Category",
+      "description": "Switch categories to see customer testimonials for the products in each one.",
+      "tabs": [
+        {
+          "value": "weight-loss",
+          "label": "Weight Loss"
+        },
+        {
+          "value": "dental-health",
+          "label": "Dental Health"
+        },
+        {
+          "value": "dietary",
+          "label": "Dietary Supplements"
+        }
+      ]
+    },
+    "cta": {
+      "title": "Ready to Start Your Transformation?",
+      "description": "Join thousands of satisfied customers who have reached their weight loss goals with MITOLYN.",
+      "button": "Shop Now",
+      "url": "https://supplelogic.com/best-value"
+    }
   }
 }

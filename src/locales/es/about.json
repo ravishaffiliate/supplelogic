@@ -101,7 +101,7 @@
       ]
     }
   },
-  "reviews": {
+  "reviewsPage": {
     "title": "Reseñas de Clientes - MITOLYN | Resultados Reales y Testimonios",
     "description": "Lee reseñas auténticas y historias de éxito de usuarios de MITOLYN. Descubre cómo nuestros suplementos premium han transformado vidas.",
     "hero": {
@@ -133,19 +133,19 @@
     ],
     "categories": {
       "title": "Explora Reseñas por Categoría",
-      "description": "El mismo tema confiable que en la página de inicio. Cambia de categoría para ver testimonios relevantes.",
+      "description": "Cambia de categoría para ver testimonios de clientes sobre los productos de cada una.",
       "tabs": [
         {
           "value": "weight-loss",
-          "label": "Suplementos para la Pérdida de Peso"
+          "label": "Bajar de Peso"
         },
         {
-          "value": "energy",
-          "label": "Suplementos de Energía"
+          "value": "dental-health",
+          "label": "Salud Dental"
         },
         {
-          "value": "wellness",
-          "label": "Productos de Bienestar"
+          "value": "dietary",
+          "label": "Suplementos Dietéticos"
         }
       ]
     },
@@ -154,68 +154,6 @@
       "description": "Únete a miles de clientes satisfechos que han alcanzado sus objetivos de pérdida de peso con MITOLYN.",
       "button": "Comprar Ahora",
       "url": "https://supplelogic.com/best-value"
-    },
-    "reviews": [
-      {
-        "name": "Sarah Johnson",
-        "location": "Mumbai, India",
-        "rating": 5,
-        "date": "2 semanas atrás",
-        "title": "¡Resultados Increíbles en Solo 30 Días!",
-        "content": "He probado innumerables suplementos para la pérdida de peso, pero MITOLYN es diferente. En 30 días, perdí 8 kg y me siento más enérgica que nunca. ¡Los ingredientes naturales hacen toda la diferencia!",
-        "verified": true,
-        "product": "Paquete de Mejor Valor MITOLYN"
-      },
-      {
-        "name": "Rajesh Kumar",
-        "location": "Delhi, India",
-        "rating": 5,
-        "date": "1 mes atrás",
-        "title": "Experiencia que Cambia la Vida",
-        "content": "Después de luchar con el peso durante años, MITOLYN me ayudó a perder 15 kg en 3 meses. Mi confianza ha regresado, y me siento más saludable que en décadas. ¡Altamente recomendado!",
-        "verified": true,
-        "product": "Paquete Popular MITOLYN"
-      },
-      {
-        "name": "Priya Sharma",
-        "location": "Bangalore, India",
-        "rating": 5,
-        "date": "3 semanas atrás",
-        "title": "Natural y Efectivo",
-        "content": "Lo que amo de MITOLYN es que es completamente natural. Sin efectos secundarios, solo una pérdida de peso constante y mayor energía. ¡Perdí 6 kg en mi primer mes!",
-        "verified": true,
-        "product": "Paquete Básico MITOLYN"
-      },
-      {
-        "name": "Amit Patel",
-        "location": "Ahmedabad, India",
-        "rating": 4,
-        "date": "2 meses atrás",
-        "title": "Progreso Constante",
-        "content": "MITOLYN ha sido un cambio de juego en mi viaje de pérdida de peso. Los resultados son graduales pero consistentes. He perdido 12 kg en 4 meses y me siento fantástico.",
-        "verified": true,
-        "product": "Paquete de Mejor Valor MITOLYN"
-      },
-      {
-        "name": "Neha Gupta",
-        "location": "Pune, India",
-        "rating": 5,
-        "date": "1 semana atrás",
-        "title": "Superó las Expectativas",
-        "content": "Al principio era escéptica, pero MITOLYN superó mis expectativas. No solo perdí peso, sino que mi salud general mejoró significativamente. ¡Gracias MITOLYN!",
-        "verified": true,
-        "product": "Paquete Popular MITOLYN"
-      },
-      {
-        "name": "Vikram Singh",
-        "location": "Jaipur, India",
-        "rating": 5,
-        "date": "5 días atrás",
-        "title": "Perfecto para Profesionales Ocupados",
-        "content": "Como profesional ocupado, necesitaba algo que funcionara sin interrumpir mi rutina. MITOLYN encajó perfectamente en mi estilo de vida y me ayudó a perder 10 kg sin esfuerzo.",
-        "verified": true,
-        "product": "Paquete Básico MITOLYN"
-      }
-    ]
+    }
   }
 }

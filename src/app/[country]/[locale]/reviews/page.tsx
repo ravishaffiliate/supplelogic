@@ -18,8 +18,8 @@ export async function generateMetadata({ params }: { params: Promise<{ country: 
   const { country, locale } = await params
   const translations = getTranslation(locale)
   return {
-    title: translations.reviews.title,
-    description: translations.reviews.description,
+    title: translations.reviewsPage.title,
+    description: translations.reviewsPage.description,
     metadataBase: new URL(SITE_ORIGIN),
     alternates: {
       canonical: `/${country}/${locale}/reviews`,
@@ -27,18 +27,18 @@ export async function generateMetadata({ params }: { params: Promise<{ country: 
     },
     robots: robotsFor(country),
     openGraph: {
-      title: translations.reviews.title,
-      description: translations.reviews.description,
+      title: translations.reviewsPage.title,
+      description: translations.reviewsPage.description,
       url: `${SITE_ORIGIN}/${country}/${locale}/reviews`,
       siteName: "Mitolyn Official",
-      images: [{ url: "https://res.cloudinary.com/ddywjrr08/image/upload/v1758422485/mitolyn-bottle_dj1mxc.webp", width: 1200, height: 630, alt: translations.reviews.title }],
+      images: [{ url: "https://res.cloudinary.com/ddywjrr08/image/upload/v1758422485/mitolyn-bottle_dj1mxc.webp", width: 1200, height: 630, alt: translations.reviewsPage.title }],
       locale: locale === "es" ? "es_ES" : "en_US",
       type: "website",
     },
     twitter: {
       card: "summary_large_image",
-      title: translations.reviews.title,
-      description: translations.reviews.description,
+      title: translations.reviewsPage.title,
+      description: translations.reviewsPage.description,
       images: ["https://res.cloudinary.com/ddywjrr08/image/upload/v1758422485/mitolyn-bottle_dj1mxc.webp"],
     },
   }
@@ -47,7 +47,7 @@ export async function generateMetadata({ params }: { params: Promise<{ country: 
 export default async function ReviewsPage({ params }: { params: Promise<{ country: string; locale: Locale }> }) {
   const { locale } = await params
   const translations = getTranslation(locale)
-  const t = translations.reviews
+  const t = translations.reviewsPage
 
   return (
     <main className="pt-8">
