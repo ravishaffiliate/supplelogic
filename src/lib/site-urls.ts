@@ -21,6 +21,7 @@ import {
 // no point advertising it or pinging IndexNow about it.
 const COUNTRIES = PRIMARY_COUNTRIES;
 import { prisma } from "@/lib/prisma";
+import { STATIC_POST_SLUGS } from "@/lib/static-blog";
 
 const root = BASE_URL.replace(/\/$/, "");
 
@@ -92,14 +93,22 @@ export const getBlogIndexUrls = cache((): string[] => {
 // submissions don't both pay the Prisma cold-start cost.
 export const getBlogPostUrls = unstable_cache(
   async (): Promise<string[]> => {
-    const posts = await prisma.post.findMany({
-      select: { slug: true },
-    });
+    let dbSlugs: string[] = [];
+    try {
+      const posts = await prisma.post.findMany({
+        select: { slug: true },
+      });
+      dbSlugs = posts.map((p) => p.slug);
+    } catch (err) {
+      // Repository posts must still be submitted when the DB is unreachable.
+      console.error("[site-urls] blog post DB query failed:", err);
+    }
+    const slugs = Array.from(new Set([...STATIC_POST_SLUGS, ...dbSlugs]));
     const urls: string[] = [];
     for (const country of COUNTRIES) {
       for (const locale of LANGUAGES) {
-        for (const post of posts) {
-          urls.push(`${root}/${country}/${locale}/blog/${post.slug}`);
+        for (const slug of slugs) {
+          urls.push(`${root}/${country}/${locale}/blog/${slug}`);
         }
       }
     }

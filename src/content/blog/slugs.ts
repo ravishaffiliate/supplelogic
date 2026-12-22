@@ -1,0 +1,30 @@
+/** Slugs of the 25-article dental series, keyed by topic number. */
+export const S = {
+  t1: "gingivitis-vs-periodontitis",
+  t2: "swollen-gums-causes",
+  t3: "receding-gums-causes-can-they-grow-back",
+  t4: "gums-bleeding-when-flossing",
+  t5: "how-to-reduce-gum-inflammation",
+  t6: "how-to-rebuild-tooth-enamel",
+  t7: "sensitive-teeth-causes-and-relief",
+  t8: "white-spots-on-teeth",
+  t9: "foods-that-damage-tooth-enamel",
+  t10: "fluoride-vs-fluoride-free-toothpaste",
+  t11: "morning-breath-vs-chronic-bad-breath",
+  t12: "white-tongue-causes",
+  t13: "bad-breath-after-brushing",
+  t14: "metallic-taste-in-mouth",
+  t15: "dry-mouth-and-bad-breath",
+  t16: "electric-vs-manual-toothbrush",
+  t17: "how-long-should-you-brush-your-teeth",
+  t18: "tongue-scraping-benefits",
+  t19: "flossing-vs-water-flossing-braces",
+  t20: "oil-pulling-for-teeth",
+  t21: "what-is-the-oral-microbiome",
+  t22: "oral-probiotics-vs-regular-probiotics",
+  t23: "are-dental-supplements-fda-approved",
+  t24: "xylitol-for-teeth",
+  t25: "best-time-to-take-oral-probiotics",
+} as const;
+
+export type DraftPost = Omit<import("./types").StaticBlogPost, "published_at">;

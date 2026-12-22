@@ -8,6 +8,7 @@ import {
   isPrimaryCountry,
 } from '@/lib/constants';
 import { prisma } from '@/lib/prisma';
+import { STATIC_POST_LIST } from '@/lib/static-blog';
 import { NextResponse } from 'next/server';
 
 function escapeXml(value: string): string {
@@ -56,6 +57,18 @@ export async function GET(
     console.error('[sitemap] post fetch failed:', err);
     blogPosts = [];
   }
+
+  // Repository-hosted posts (src/content/blog) are always listed, even when the
+  // DB is down; a DB post with the same slug is dropped in their favour.
+  const staticSlugs = new Set(STATIC_POST_LIST.map((p) => p.slug));
+  blogPosts = [
+    ...STATIC_POST_LIST.map((p) => ({
+      slug: p.slug,
+      published_at: p.published_at ? new Date(p.published_at) : null,
+      created_at: new Date(p.created_at),
+    })),
+    ...blogPosts.filter((p) => !staticSlugs.has(p.slug)),
+  ];
 
   for (const locale of LANGUAGES) {
     // Static top-level pages (home + about/privacy/reviews/terms)
